@@ -1,10 +1,10 @@
 # Working on this library
 
-Read README.md and LICENSE first. Keep this project focused on skills and prompts.
+Read README.md and LICENSE first. This is Productside's primary Playbook library, private for now. Keep this project focused on approachable skills and prompts. Preserve its separate history and `psk-` identifiers. Advanced source work and experiments belong in the internal advanced workspace; promote changes selectively and validate this library independently. Do not change repository visibility without explicit authorization.
 
 - Preserve Productside frameworks, distinctions, templates, examples, guided mode, and human decision ownership.
 - Keep the `psk-` skill names. One folder serves one coherent job.
-- Each `skills/psk-.../` folder contains only `SKILL.md`. Keep the working template, essential usage notes, compact examples, and quality checks inside that file. Standalone prompts belong in the top-level `prompts/` collection; supporting source material stays in the original project.
+- Each `skills/psk-.../` folder contains only `SKILL.md`. Keep the working template, essential usage notes, compact examples, and quality checks inside that file. Standalone prompts belong in the top-level `prompts/` collection; supporting source material stays in the internal advanced workspace.
 - Keep Playbook prompt text verbatim. Label authored prompts and inferred details honestly.
 - Use Guided, Expert (context dump), and Discovery (spitball) as the three interaction modes. Keep the compact capture contract in `projects/project-instructions.md` aligned with all skill Guided Mode blocks and prompt wrappers. A wrapper is library-authored; preserve the underlying Playbook prompt verbatim in its labeled section. Discovery never supplies invented evidence or team decisions.
 - Guided teaches while completing the work with context-relevant best-guess recommendations. Expert acts on supplied context and offers guidance on any step without restarting intake. Discovery synthesizes missing context and quickly sketches or simulates a walkthrough with just enough guidance; keep synthesized assumptions and simulated outcomes distinct from real evidence.
@@ -21,4 +21,4 @@ Read README.md and LICENSE first. Keep this project focused on skills and prompt
 - Keep the full `projects/project-instructions.md` reference. Use `project-instructions-compact.txt` for the Project Instructions box, with a maximum of 7,700 characters including whitespace and newlines. Keep the two versions behaviorally consistent; the build enforces the compact version's size.
 - Do not commit or publish unless the user asks.
 
-Maintenance standards and source tracking live in the [original project](https://github.com/Productside/Productside-Playbook-Skills). This copy intentionally omits the original project's authoring system, eval suite, and planning documents. Local scripts build the shared references and downloadable packages.
+Maintenance standards and source tracking live in the [internal advanced workspace](https://github.com/Productside/productside-playbook-skills-advanced). This primary library intentionally omits the original project's authoring system, eval suite, and planning documents. Local scripts build the shared references and downloadable packages.

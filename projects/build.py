@@ -331,7 +331,7 @@ def build():
     guide.extend(["## Evidence, ownership, and missing references\n",
                   "AI-generated customer details are hypotheses, not research. People conduct real interviews, experiments, and team sessions, and own decisions. Record only evidence you have and distinguish it from assumptions. If the assistant cannot locate a needed source or section, it should name what is missing and ask for it, not invent Productside instructions. Keep unrelated clients or products in separate Projects.\n",
                   "## Source and updates\n", snapshot + "\n",
-                  "This kit is generated from deanpeters/ps-playbook-skills. Changes on GitHub do not update uploaded sources. Replace all three together and update Project instructions when changed. Full decks, PDF excerpts, and external maintenance documents are outside this kit; their mentions in skill text are provenance. Test actual reference use and sharing access before wider distribution.\n",
+                  "This kit is generated from Productside/Productside-Playbook-Skills. Changes on GitHub do not update uploaded sources. Replace all three together and update Project instructions when changed. Full decks, PDF excerpts, and external maintenance documents are outside this kit; their mentions in skill text are provenance. Test actual reference use and sharing access before wider distribution.\n",
                   attribution + "\n", "## License\n",
                   "The complete license text follows unchanged.\n\n````markdown\n" + (ROOT / "LICENSE").read_text().rstrip() + "\n````\n"])
     return {GUIDE: "\n".join(guide).rstrip() + "\n",

@@ -2,6 +2,8 @@
 
 Practical help for product discovery, strategy, planning, and learning, based on the Productside Playbook.
 
+**This is Productside's primary Playbook library.** Access is private for now. If GitHub asks you to sign in, use an account with access through Productside. Nothing to install to try a prompt.
+
 You can use this library from your browser. You do not need to write code, use Terminal, or learn GitHub first. Start with one task and one AI conversation.
 
 A **Play** is an exercise that helps you work through a product question. A **prompt** is text you copy into your AI chat. A **skill** gives the assistant a Play's full method and template.
@@ -108,3 +110,5 @@ The library complements Productside's **Optimal Product Management (OPM)** and *
 Content follows the November 2026 work-in-progress Playbook. Treat AI-generated customer details and numbers as assumptions to validate.
 
 Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. See [LICENSE](LICENSE) for permissions and restrictions.
+
+For Productside contributors: source analysis, expanded methods, and experiments live in the separate [internal advanced workspace](https://github.com/Productside/productside-playbook-skills-advanced). Changes there are reviewed and adapted before entering this library.

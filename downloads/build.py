@@ -13,7 +13,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 VERSION = "0.1.0"
-REPOSITORY = "https://github.com/deanpeters/ps-playbook-skills"
+REPOSITORY = "https://github.com/Productside/Productside-Playbook-Skills"
 COLLECTIONS = {
     "context": "Context",
     "discover-investigate": "Discover + Investigate",

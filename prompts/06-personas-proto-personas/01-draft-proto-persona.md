@@ -25,6 +25,34 @@ next_prompt: 02-review-research-based-persona.md
 interaction: guided-context-capture
 ---
 
+# Draft a proto-persona
+
+Describe one person your product serves and make your assumptions visible. A proto-persona is a first draft to investigate, built from what you currently believe about your customer.
+
+## Get started
+
+Bring your target customer group, what that person is trying to accomplish, and any notes you already have. Choose one person who uses, buys, or influences the purchase of your product. You can describe these in plain language; you do not need completed Playbook templates.
+
+1. Copy the text in **Copy this prompt** below into a new ChatGPT or Claude chat.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach a screenshot where requested. If something is unknown, write "I don't know yet."
+3. Send it and work through one field at a time. Save the draft you decide to keep in your persona template or notes, with the labels showing which ideas came from you and which AI suggested.
+
+## Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to change how the conversation works.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me build this one question at a time. If I get stuck, offer a few examples for my customer and help me develop my answer." |
+| **Expert: use my materials** | "Here are my notes: [paste notes]. Summarize what you understand about this person, separate evidence from assumptions, and ask about the most important gap first." |
+| **Discovery: explore possibilities** | "Help me explore a few possible goals or pains for this person. Label every suggestion as an assumption to validate, then help me choose what to investigate." |
+
+**Getting critique when you need help?** Say: "Help me develop this field before you critique it. Ask me one question and offer a few possible answers to react to."
+
+Your own beliefs still need checking. The prompt's "FROM YOU" label identifies where a line came from; it does not make it evidence. AI-generated quotes are invented examples, never customer findings.
+
+## Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -68,3 +96,20 @@ Hold one discipline throughout: a segment defines WHO I target based on data; a 
 
 Constraints: Do not present any of you suggestions as fact. Keep every field tagged so I can see what is mine and what is a guess. Ask one question at a time.
 ```
+
+
+## What next?
+
+Investigate your assumptions with real customers. After you have research, use [Review a Research-Based Persona](02-review-research-based-persona.md). It is a later step, not a second prompt to run immediately.
+
+## Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions for guiding you through the Productside Playbook's exercise. Open the skill, choose **Download raw file**, and attach it to your chat. The download guide explains other setup options.
+
+[Open the Persona skill](../../skills/psk-proto-persona/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.

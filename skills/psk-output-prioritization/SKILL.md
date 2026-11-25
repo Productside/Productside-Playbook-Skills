@@ -419,4 +419,4 @@ Illustrative and fictional, not customer evidence.
 
 ## References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-output-prioritization) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-output-prioritization) for supporting source material and expanded examples.

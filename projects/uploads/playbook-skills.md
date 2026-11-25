@@ -1,6 +1,6 @@
 # Productside Playbook: full skill references
 
-Source snapshot: `295c5e4130ceb605`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
+Source snapshot: `45c8ffdc4b2d3995`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
 
 Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. Full license: playbook-plays.md, License appendix.
 
@@ -376,7 +376,7 @@ The advisor surfaces these when relevant but never asserts them as canonical. Th
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-blueprint-advisor) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-blueprint-advisor) for supporting source material and expanded examples.
 
 
 ## Context
@@ -750,7 +750,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-outcome-strategy-discussion) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-outcome-strategy-discussion) for supporting source material and expanded examples.
 
 
 ### Play 02: Stakeholder Alignment
@@ -1082,7 +1082,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-stakeholder-alignment) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-stakeholder-alignment) for supporting source material and expanded examples.
 
 
 ### Play 03: Outcome Tree, Section One
@@ -1702,7 +1702,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-outcome-tree) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-outcome-tree) for supporting source material and expanded examples.
 
 
 ### Play 04: Market Selection & Sizing
@@ -2060,7 +2060,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-market-selection-sizing) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-market-selection-sizing) for supporting source material and expanded examples.
 
 
 ## Discover + Investigate
@@ -2612,7 +2612,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-jobs-to-be-done) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-jobs-to-be-done) for supporting source material and expanded examples.
 
 
 ### Play 06: Personas & Proto-Personas
@@ -3105,7 +3105,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-proto-persona) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-proto-persona) for supporting source material and expanded examples.
 
 
 ### Play 07: Empathy Interviews
@@ -3717,7 +3717,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-empathy-interviews) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-empathy-interviews) for supporting source material and expanded examples.
 
 
 ### Play 08: Affinity Mapping
@@ -4130,7 +4130,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-affinity-mapping) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-affinity-mapping) for supporting source material and expanded examples.
 
 
 ### Play 09: Problem Identification
@@ -4533,7 +4533,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-problem-identification) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-problem-identification) for supporting source material and expanded examples.
 
 
 ### Play 10: Framing the Problem
@@ -4962,7 +4962,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-framing-the-problem) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-framing-the-problem) for supporting source material and expanded examples.
 
 
 ## Discover + Define
@@ -5570,7 +5570,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-exploring-solution-space) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-exploring-solution-space) for supporting source material and expanded examples.
 
 
 ### Play 12: Solution Hypothesis
@@ -6000,7 +6000,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-solution-hypothesis) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-solution-hypothesis) for supporting source material and expanded examples.
 
 
 ### Play 13: Positioning Statement
@@ -6488,7 +6488,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-positioning-statement) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-positioning-statement) for supporting source material and expanded examples.
 
 
 ### Play 14: Lo-fi Experimentation
@@ -6928,7 +6928,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-lofi-experimentation) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-lofi-experimentation) for supporting source material and expanded examples.
 
 
 ### Unnumbered: Storyboarding
@@ -7355,7 +7355,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-storyboarding) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-storyboarding) for supporting source material and expanded examples.
 
 
 ### Play 15: Risk Assessment
@@ -7764,7 +7764,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-risk-assessment) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-risk-assessment) for supporting source material and expanded examples.
 
 
 ### Play 16: Product Outcome Canvas
@@ -8290,7 +8290,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-product-outcome-canvas) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-product-outcome-canvas) for supporting source material and expanded examples.
 
 
 ## Create
@@ -8792,7 +8792,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-outcome-roadmap) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-outcome-roadmap) for supporting source material and expanded examples.
 
 
 ### Play 18: Tiny Acts of Discovery
@@ -9224,7 +9224,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-tiny-acts-discovery) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-tiny-acts-discovery) for supporting source material and expanded examples.
 
 
 ### Play 19: Output Prioritization
@@ -9628,7 +9628,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-output-prioritization) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-output-prioritization) for supporting source material and expanded examples.
 
 
 ### Play 20: Go-to-Market Enablement
@@ -10115,7 +10115,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-go-to-market) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-go-to-market) for supporting source material and expanded examples.
 
 
 ### Play 21: Product Readiness Testing
@@ -10575,7 +10575,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-product-readiness) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-product-readiness) for supporting source material and expanded examples.
 
 
 ## Deliver
@@ -10924,7 +10924,7 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-measuring-outcomes) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-measuring-outcomes) for supporting source material and expanded examples.
 
 
 ### Play 23: Outcome Tree, Section Two
@@ -11344,4 +11344,4 @@ Illustrative and fictional, not customer evidence.
 
 ##### References
 
-Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/Productside-Playbook-Skills/tree/main/reusable-agent-skills/ps-process-retrospective) for supporting source material and expanded examples.
+Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. November 2026 B2B work-in-progress Playbook; not yet ratified. See the [original Play reference](https://github.com/Productside/productside-playbook-skills-advanced/tree/main/reusable-agent-skills/ps-process-retrospective) for supporting source material and expanded examples.

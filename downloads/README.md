@@ -4,7 +4,7 @@ Get help with customer discovery, strategy, planning, and learning. A **Play** i
 
 **New here? Start with a [copy-and-paste prompt](../prompts/README.md).** Nothing to install and no coding required.
 
-**Start with a ZIP:** [full skills-and-prompts bundle](https://github.com/deanpeters/ps-playbook-skills/raw/main/downloads/bundles/psk-bundle-full-library.zip), [shared Project kit](https://github.com/deanpeters/ps-playbook-skills/raw/main/downloads/bundles/psk-project-kit.zip), or [Claude plugin choices](plugins/README.md). Choose a bundle if you want files to open and use yourself. Choose a plugin if you want to add skills through Claude's Plugins page.
+**Start with a ZIP:** [full skills-and-prompts bundle](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/bundles/psk-bundle-full-library.zip), [shared Project kit](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/bundles/psk-project-kit.zip), or [Claude plugin choices](plugins/README.md). Choose a bundle if you want files to open and use yourself. Choose a plugin if you want to add skills through Claude's Plugins page.
 
 ## Download and open a ZIP
 

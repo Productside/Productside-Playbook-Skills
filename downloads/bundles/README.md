@@ -2,7 +2,7 @@
 
 A bundle collects related Productside Playbook skills and prompts in one ZIP file. You unpack it and choose the files you want to use. Each skill is one `SKILL.md` containing the method, working template, examples, and quality checks.
 
-**Recommended first download:** [Full library ZIP](https://github.com/deanpeters/ps-playbook-skills/raw/main/downloads/bundles/psk-bundle-full-library.zip). For a reusable Claude/ChatGPT Project, Copilot Notebook or Agent, or Gemini Skill, get the [Project kit ZIP](https://github.com/deanpeters/ps-playbook-skills/raw/main/downloads/bundles/psk-project-kit.zip) and follow its platform setup guide.
+**Recommended first download:** [Full library ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/bundles/psk-bundle-full-library.zip). For a reusable Claude/ChatGPT Project, Copilot Notebook or Agent, or Gemini Skill, get the [Project kit ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/bundles/psk-project-kit.zip) and follow its platform setup guide.
 
 ## Download a collection
 
@@ -10,12 +10,12 @@ Start with the Blueprint phase that matches the work in front of you. You do not
 
 | Collection | What it helps you do | Skills | Prompts | Download |
 |---|---|---:|---:|---|
-| Context | Agree on outcomes, stakeholders, and your market | 4 | 8 | [ZIP](https://github.com/deanpeters/ps-playbook-skills/raw/main/downloads/bundles/psk-bundle-context.zip) |
-| Discover + Investigate | Understand customers and frame their problems | 6 | 9 | [ZIP](https://github.com/deanpeters/ps-playbook-skills/raw/main/downloads/bundles/psk-bundle-discover-investigate.zip) |
-| Discover + Define | Explore solutions and test assumptions | 7 | 11 | [ZIP](https://github.com/deanpeters/ps-playbook-skills/raw/main/downloads/bundles/psk-bundle-discover-define.zip) |
-| Create | Plan work, prioritize, and prepare for launch | 5 | 7 | [ZIP](https://github.com/deanpeters/ps-playbook-skills/raw/main/downloads/bundles/psk-bundle-create.zip) |
-| Deliver | Measure outcomes and learn from delivery | 2 | 2 | [ZIP](https://github.com/deanpeters/ps-playbook-skills/raw/main/downloads/bundles/psk-bundle-deliver.zip) |
-| Full library | Use every phase plus the Blueprint navigator | 25 | 38 | [ZIP](https://github.com/deanpeters/ps-playbook-skills/raw/main/downloads/bundles/psk-bundle-full-library.zip) |
+| Context | Agree on outcomes, stakeholders, and your market | 4 | 8 | [ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/bundles/psk-bundle-context.zip) |
+| Discover + Investigate | Understand customers and frame their problems | 6 | 9 | [ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/bundles/psk-bundle-discover-investigate.zip) |
+| Discover + Define | Explore solutions and test assumptions | 7 | 11 | [ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/bundles/psk-bundle-discover-define.zip) |
+| Create | Plan work, prioritize, and prepare for launch | 5 | 7 | [ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/bundles/psk-bundle-create.zip) |
+| Deliver | Measure outcomes and learn from delivery | 2 | 2 | [ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/bundles/psk-bundle-deliver.zip) |
+| Full library | Use every phase plus the Blueprint navigator | 25 | 38 | [ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/bundles/psk-bundle-full-library.zip) |
 
 The Outcome Tree skill includes Sections One and Two and is included in Context and the full library; Section Two also supports Deliver work. The Blueprint navigator is included in the full library. Each bundle includes matching prompts, the license, and a short usage guide. Context includes both Outcome Tree prompts, including the Section Two prompt used later in Deliver.
 
@@ -46,7 +46,7 @@ If you want to install several skills together in Claude, use a [Claude plugin Z
 
 ### Claude Projects, ChatGPT, Copilot, and Gemini
 
-For repeated use, download the [Project kit ZIP](https://github.com/deanpeters/ps-playbook-skills/raw/main/downloads/bundles/psk-project-kit.zip). It contains the three reference documents, compact instructions, full Markdown instructions, setup guide, and trial checklist. Follow the [platform-specific setup](../../projects/README.md) for Claude Projects, ChatGPT Projects, Microsoft 365 Copilot Notebooks or Agents, and Gemini Skills (formerly Gems). Adding sources and setting instructions are separate steps. Microsoft Agent uploads use plain-text copies as explained in that guide.
+For repeated use, download the [Project kit ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/bundles/psk-project-kit.zip). It contains the three reference documents, compact instructions, full Markdown instructions, setup guide, and trial checklist. Follow the [platform-specific setup](../../projects/README.md) for Claude Projects, ChatGPT Projects, Microsoft 365 Copilot Notebooks or Agents, and Gemini Skills (formerly Gems). Adding sources and setting instructions are separate steps. Microsoft Agent uploads use plain-text copies as explained in that guide.
 
 ### Cursor
 

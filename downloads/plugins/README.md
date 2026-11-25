@@ -2,7 +2,7 @@
 
 A plugin is an installable package for a particular AI assistant. These Claude packages bring a collection of Productside Playbook skills into Claude so you can ask for the work by skill name.
 
-**Start with the [full-library Claude plugin ZIP](https://github.com/deanpeters/ps-playbook-skills/raw/main/downloads/plugins/psk-plugin-full-library.zip)**, or choose a phase below. Download the ZIP to your computer, then follow **Add a package to Claude** below. Keep the ZIP closed for upload. For a no-install route, [paste a prompt](../../prompts/README.md).
+**Start with the [full-library Claude plugin ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/plugins/psk-plugin-full-library.zip)**, or choose a phase below. Download the ZIP to your computer, then follow **Add a package to Claude** below. Keep the ZIP closed for upload. For a no-install route, [paste a prompt](../../prompts/README.md).
 
 ## Is a plugin the right choice?
 
@@ -20,12 +20,12 @@ Claude supports custom plugin uploads and plugin use across its supported chat, 
 
 | Collection | Skills | Download |
 |---|---:|---|
-| Context | 4 | [ZIP](https://github.com/deanpeters/ps-playbook-skills/raw/main/downloads/plugins/psk-plugin-context.zip) |
-| Discover + Investigate | 6 | [ZIP](https://github.com/deanpeters/ps-playbook-skills/raw/main/downloads/plugins/psk-plugin-discover-investigate.zip) |
-| Discover + Define | 7 | [ZIP](https://github.com/deanpeters/ps-playbook-skills/raw/main/downloads/plugins/psk-plugin-discover-define.zip) |
-| Create | 5 | [ZIP](https://github.com/deanpeters/ps-playbook-skills/raw/main/downloads/plugins/psk-plugin-create.zip) |
-| Deliver | 2 | [ZIP](https://github.com/deanpeters/ps-playbook-skills/raw/main/downloads/plugins/psk-plugin-deliver.zip) |
-| Full library | 25 | [ZIP](https://github.com/deanpeters/ps-playbook-skills/raw/main/downloads/plugins/psk-plugin-full-library.zip) |
+| Context | 4 | [ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/plugins/psk-plugin-context.zip) |
+| Discover + Investigate | 6 | [ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/plugins/psk-plugin-discover-investigate.zip) |
+| Discover + Define | 7 | [ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/plugins/psk-plugin-discover-define.zip) |
+| Create | 5 | [ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/plugins/psk-plugin-create.zip) |
+| Deliver | 2 | [ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/plugins/psk-plugin-deliver.zip) |
+| Full library | 25 | [ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/plugins/psk-plugin-full-library.zip) |
 
 Each package includes the selected skills, license, and a short guide. The full library adds the Blueprint navigator to help you choose a Play. Skill names begin with `psk-` so you can recognize them in Claude. Claude may show a package name alongside them.
 

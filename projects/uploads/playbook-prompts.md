@@ -1,6 +1,6 @@
 # Productside Playbook: coaching prompts
 
-Source snapshot: `295c5e4130ceb605`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
+Source snapshot: `45c8ffdc4b2d3995`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
 
 Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. Full license: playbook-plays.md, License appendix.
 
@@ -845,6 +845,34 @@ next_prompt: 02-review-research-based-persona.md
 interaction: guided-context-capture
 ```
 
+#### Draft a proto-persona
+
+Describe one person your product serves and make your assumptions visible. A proto-persona is a first draft to investigate, built from what you currently believe about your customer.
+
+##### Get started
+
+Bring your target customer group, what that person is trying to accomplish, and any notes you already have. Choose one person who uses, buys, or influences the purchase of your product. You can describe these in plain language; you do not need completed Playbook templates.
+
+1. Copy the text in **Copy this prompt** below into a new ChatGPT or Claude chat.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach a screenshot where requested. If something is unknown, write "I don't know yet."
+3. Send it and work through one field at a time. Save the draft you decide to keep in your persona template or notes, with the labels showing which ideas came from you and which AI suggested.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to change how the conversation works.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me build this one question at a time. If I get stuck, offer a few examples for my customer and help me develop my answer." |
+| **Expert: use my materials** | "Here are my notes: [paste notes]. Summarize what you understand about this person, separate evidence from assumptions, and ask about the most important gap first." |
+| **Discovery: explore possibilities** | "Help me explore a few possible goals or pains for this person. Label every suggestion as an assumption to validate, then help me choose what to investigate." |
+
+**Getting critique when you need help?** Say: "Help me develop this field before you critique it. Ask me one question and offer a few possible answers to react to."
+
+Your own beliefs still need checking. The prompt's "FROM YOU" label identifies where a line came from; it does not make it evidence. AI-generated quotes are invented examples, never customer findings.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -890,6 +918,23 @@ Constraints: Do not present any of you suggestions as fact. Keep every field tag
 ```
 
 
+##### What next?
+
+Investigate your assumptions with real customers. After you have research, use [Review a Research-Based Persona](playbook-prompts.md#deck--06-personas-proto-personas--02-review-research-based-personamd). It is a later step, not a second prompt to run immediately.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions for guiding you through the Productside Playbook's exercise. Open the skill, choose **Download raw file**, and attach it to your chat. The download guide explains other setup options.
+
+[Open the Persona skill](playbook-skills.md#psk-proto-persona--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
+
+
 #### Deck / 06-personas-proto-personas / 02-review-research-based-persona.md
 
 **Underlying prompt source: Deck. Interaction layer: library-added guided capture.**
@@ -925,6 +970,36 @@ instructions:
 previous_prompt: 01-draft-proto-persona.md
 interaction: guided-context-capture
 ```
+
+#### Review a research-based persona
+
+Make a persona easier for your stakeholders to understand and use in product decisions. This prompt reviews a profile you built from real customer research.
+
+##### Get started
+
+Bring your persona profile, the research behind it, and the people who will use it, such as sales, design, or leadership. Identify whether the persona uses the product, makes the buying decision, or influences that decision.
+
+If you have assumptions but no customer research yet, start with [Draft a Proto-Persona](playbook-prompts.md#deck--06-personas-proto-personas--01-draft-proto-personamd).
+
+1. Copy the text in **Copy this prompt** below into a new ChatGPT or Claude chat, or your existing persona conversation.
+2. Replace the square-bracketed placeholders with your context. Paste or attach your profile and relevant research notes.
+3. Send it. Review the suggested changes and save those you accept in your persona template or notes. Keep each change tied to your research.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to change how the conversation works.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Review one part with me at a time. Explain what works, help me improve the wording, and ask one question before moving on." |
+| **Expert: use my materials** | "Here are my profile and research notes: [paste materials]. Summarize the person they describe, flag unsupported claims, and ask about the most important gap first." |
+| **Discovery: explore possibilities** | "Offer a few ways to communicate the findings already in my research. Explore wording and emphasis without adding attributes, quotes, or data." |
+
+**Getting critique without useful help?** Say: "Show me one concrete improvement using only my research, explain why it helps, and let me react before continuing."
+
+Rewording a finding does not validate it. If the review exposes a research gap, record it for follow-up with real customers.
+
+##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
@@ -963,6 +1038,25 @@ worth my time.
 
 Constraints: your suggestions may sharpen wording, structure, and emphasis, but must not add attributes, quotes, or data my research did not produce. Improving how a real finding is communicated is fair; inventing new substance is not. Aim to drive stakeholder empathy, not a perfect document. Ask one question at a time.
 ```
+
+
+##### What next?
+
+Save the changes that make this person clearer to your stakeholders. Record any unanswered research questions. When the profile is fit for that purpose, use it rather than polishing indefinitely.
+
+[Back to Draft a Proto-Persona](playbook-prompts.md#deck--06-personas-proto-personas--01-draft-proto-personamd)
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions for guiding you through the Productside Playbook's exercise. Open the skill, choose **Download raw file**, and attach it to your chat. The download guide explains other setup options.
+
+[Open the Persona skill](playbook-skills.md#psk-proto-persona--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 ### Play 07: Empathy Interviews
@@ -1774,6 +1868,38 @@ instructions:
 interaction: guided-context-capture
 ```
 
+#### Pressure-test your positioning
+
+Sharpen a draft that explains who your product is for, why it matters to them, and why they would choose it over an alternative.
+
+##### Get started
+
+Bring one target persona, their customer group, their problem, your solution, and your draft positioning statement. Include a competitor comparison if you have one. Plain-language notes are fine; completed Playbook templates are optional.
+
+Need a starting structure? Write your own rough draft using:
+
+> For [target customer] who [need or opportunity], the [product name] is a [product category] that [key benefit]. Unlike [primary alternative], our product [primary differentiation].
+
+1. Copy the text in **Copy this prompt** below into a new ChatGPT or Claude chat, or a conversation with the relevant customer context.
+2. Replace the square-bracketed placeholders with your context and draft. Paste notes or attach screenshots where requested.
+3. Send it and work through one point at a time. Save the version you can defend in your positioning template or notes. Repeat separately for another persona.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to change how the conversation works.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Work through my draft one question at a time. Explain the issue in plain language and help me improve that part before moving on." |
+| **Expert: use my materials** | "Here are my persona, draft, and supporting notes: [paste materials]. Summarize what you understand and ask about the most important gap before proposing rewrites." |
+| **Discovery: explore possibilities** | "Help me explore a few ways to express the benefits and differentiation in my draft. Keep the same persona, label unverified claims, and help me choose what I can defend." |
+
+**Getting critique when you need help?** Say: "Help me develop this part before you critique it further. Ask me one question, then offer a few possible phrasings based on my answer."
+
+You supply the first draft and decide which revisions hold up. Check any competitor claims AI adds before relying on them. A polished sentence is not proof that customers care.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -1809,6 +1935,23 @@ Task, working through my draft with me:
 
 Constraints: do not invent a persona, segment, or customer evidence I did not give you. Treat competitor details you add as general knowledge for me to verify, not fact. Keep this persona fixed; I will rerun this for other personas. Work one point at a time, and wait for my answers before you rewrite.
 ```
+
+
+##### What next?
+
+Record the statement you can defend and the claims you still need to check. Use a separate statement for each additional persona.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions for guiding you through the Productside Playbook's exercise. Open the skill, choose **Download raw file**, and attach it to your chat. The download guide explains other setup options.
+
+[Open the Positioning skill](playbook-skills.md#psk-positioning-statement--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 ### Play 14: Lo-fi Experimentation

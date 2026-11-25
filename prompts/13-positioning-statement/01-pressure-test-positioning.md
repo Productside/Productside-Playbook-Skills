@@ -28,6 +28,38 @@ instructions:
 interaction: guided-context-capture
 ---
 
+# Pressure-test your positioning
+
+Sharpen a draft that explains who your product is for, why it matters to them, and why they would choose it over an alternative.
+
+## Get started
+
+Bring one target persona, their customer group, their problem, your solution, and your draft positioning statement. Include a competitor comparison if you have one. Plain-language notes are fine; completed Playbook templates are optional.
+
+Need a starting structure? Write your own rough draft using:
+
+> For [target customer] who [need or opportunity], the [product name] is a [product category] that [key benefit]. Unlike [primary alternative], our product [primary differentiation].
+
+1. Copy the text in **Copy this prompt** below into a new ChatGPT or Claude chat, or a conversation with the relevant customer context.
+2. Replace the square-bracketed placeholders with your context and draft. Paste notes or attach screenshots where requested.
+3. Send it and work through one point at a time. Save the version you can defend in your positioning template or notes. Repeat separately for another persona.
+
+## Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to change how the conversation works.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Work through my draft one question at a time. Explain the issue in plain language and help me improve that part before moving on." |
+| **Expert: use my materials** | "Here are my persona, draft, and supporting notes: [paste materials]. Summarize what you understand and ask about the most important gap before proposing rewrites." |
+| **Discovery: explore possibilities** | "Help me explore a few ways to express the benefits and differentiation in my draft. Keep the same persona, label unverified claims, and help me choose what I can defend." |
+
+**Getting critique when you need help?** Say: "Help me develop this part before you critique it further. Ask me one question, then offer a few possible phrasings based on my answer."
+
+You supply the first draft and decide which revisions hold up. Check any competitor claims AI adds before relying on them. A polished sentence is not proof that customers care.
+
+## Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -63,3 +95,20 @@ Task, working through my draft with me:
 
 Constraints: do not invent a persona, segment, or customer evidence I did not give you. Treat competitor details you add as general knowledge for me to verify, not fact. Keep this persona fixed; I will rerun this for other personas. Work one point at a time, and wait for my answers before you rewrite.
 ```
+
+
+## What next?
+
+Record the statement you can defend and the claims you still need to check. Use a separate statement for each additional persona.
+
+## Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions for guiding you through the Productside Playbook's exercise. Open the skill, choose **Download raw file**, and attach it to your chat. The download guide explains other setup options.
+
+[Open the Positioning skill](../../skills/psk-positioning-statement/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.

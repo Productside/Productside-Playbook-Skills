@@ -6,7 +6,7 @@ Keep the Productside Playbook alongside your product work in a **Claude Project*
 
 ## Get the files first
 
-1. [Download the Project kit ZIP](https://github.com/deanpeters/ps-playbook-skills/raw/main/downloads/bundles/psk-project-kit.zip). A ZIP holds several files in one download.
+1. [Download the Project kit ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/bundles/psk-project-kit.zip). A ZIP holds several files in one download.
 2. Open your Downloads folder. On a Mac, double-click the ZIP. On Windows, right-click it and choose **Extract All**.
 3. Open the extracted folder, then `projects`. The three reference documents are inside its `uploads` folder. Leave their filenames unchanged.
 4. Open `project-instructions-compact.txt` and copy all its text. You will paste it into your AI tool in the steps below.
@@ -143,4 +143,4 @@ Keep unrelated clients and products in separate setups. Before sharing, check wh
 
 Replace all three reference files together and update the instructions when changed. Downloading a newer kit does not replace files you already uploaded to your assistant. Remove the older reference documents when you add the new set.
 
-[Back to the main guide](../README.md) · [For people maintaining these files](https://github.com/deanpeters/ps-playbook-skills/blob/main/downloads/MAINTAINING.md)
+[Back to the main guide](../README.md) · [For people maintaining these files](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/MAINTAINING.md)

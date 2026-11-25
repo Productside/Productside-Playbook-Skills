@@ -28,6 +28,36 @@ previous_prompt: 01-draft-proto-persona.md
 interaction: guided-context-capture
 ---
 
+# Review a research-based persona
+
+Make a persona easier for your stakeholders to understand and use in product decisions. This prompt reviews a profile you built from real customer research.
+
+## Get started
+
+Bring your persona profile, the research behind it, and the people who will use it, such as sales, design, or leadership. Identify whether the persona uses the product, makes the buying decision, or influences that decision.
+
+If you have assumptions but no customer research yet, start with [Draft a Proto-Persona](01-draft-proto-persona.md).
+
+1. Copy the text in **Copy this prompt** below into a new ChatGPT or Claude chat, or your existing persona conversation.
+2. Replace the square-bracketed placeholders with your context. Paste or attach your profile and relevant research notes.
+3. Send it. Review the suggested changes and save those you accept in your persona template or notes. Keep each change tied to your research.
+
+## Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to change how the conversation works.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Review one part with me at a time. Explain what works, help me improve the wording, and ask one question before moving on." |
+| **Expert: use my materials** | "Here are my profile and research notes: [paste materials]. Summarize the person they describe, flag unsupported claims, and ask about the most important gap first." |
+| **Discovery: explore possibilities** | "Offer a few ways to communicate the findings already in my research. Explore wording and emphasis without adding attributes, quotes, or data." |
+
+**Getting critique without useful help?** Say: "Show me one concrete improvement using only my research, explain why it helps, and let me react before continuing."
+
+Rewording a finding does not validate it. If the review exposes a research gap, record it for follow-up with real customers.
+
+## Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -65,3 +95,22 @@ worth my time.
 
 Constraints: your suggestions may sharpen wording, structure, and emphasis, but must not add attributes, quotes, or data my research did not produce. Improving how a real finding is communicated is fair; inventing new substance is not. Aim to drive stakeholder empathy, not a perfect document. Ask one question at a time.
 ```
+
+
+## What next?
+
+Save the changes that make this person clearer to your stakeholders. Record any unanswered research questions. When the profile is fit for that purpose, use it rather than polishing indefinitely.
+
+[Back to Draft a Proto-Persona](01-draft-proto-persona.md)
+
+## Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions for guiding you through the Productside Playbook's exercise. Open the skill, choose **Download raw file**, and attach it to your chat. The download guide explains other setup options.
+
+[Open the Persona skill](../../skills/psk-proto-persona/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
