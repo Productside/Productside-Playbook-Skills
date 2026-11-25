@@ -1,6 +1,6 @@
 # Productside Playbook: coaching prompts
 
-Source snapshot: `45c8ffdc4b2d3995`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
+Source snapshot: `f3e11a72854b3169`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
 
 Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. Full license: playbook-plays.md, License appendix.
 
@@ -71,9 +71,35 @@ instructions:
 interaction: guided-context-capture
 ```
 
-**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
+#### Choose Your Next Play
 
-Bring your immediate decision, what you know, and where you are stuck. Record the next Play and the question it should help you answer. Copy the text in the box into your AI chat and replace the bracketed placeholders with your own context.
+Find a useful Productside Playbook exercise for the decision in front of you.
+
+##### Get started
+
+Bring your product, who it serves, the immediate decision, what you know, and where you feel stuck. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the Play you choose next and the question it should help you answer.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me choose a useful next step without a long intake, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Use my rough situation to suggest a provisional next Play. Label inferred context, explain the recommendation, and let me choose." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+You can bring equivalent work from anywhere. Naming a Play does not install it or mean the assistant has its full instructions.
+
+##### Copy this prompt
+
+**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying coaching prompt is preserved in the labeled section below.
 
@@ -115,6 +141,22 @@ Task:
 Constraints: do not invent customer learning or treat my assumptions as validated. Do not claim a Play is installed or that you have read instructions I have not supplied. If you need its detailed format, ask me to paste or attach its reference. Keep the choice with me. Ask one question at a time.
 ```
 
+##### What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Blueprint navigator skill](playbook-skills.md#psk-blueprint-advisor--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
+
 
 ## Context
 
@@ -150,9 +192,35 @@ instructions:
 interaction: guided-context-capture
 ```
 
-**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
+#### Prepare Your Outcome and Strategy Discussion
 
-Bring your business context and draft questions. Rehearse, hold the real discussion, then record what was agreed and what remains open. Copy the text in the box into your AI chat and replace the bracketed placeholders with your own context.
+Prepare a useful conversation with your manager or executive sponsor about the business result your product should support.
+
+##### Get started
+
+Bring your product, customer, business goals, the person you will meet, and any draft questions or constraints. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save your discussion questions and open issues before the meeting; afterward, record what your sponsor actually agreed to.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me prepare one discussion question, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Rehearse a possible sponsor conversation with me. Label every simulated answer as practice, and leave actual agreement and targets open." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Rehearsal prepares you for the meeting. It cannot establish your sponsor's priorities or agreement.
+
+##### Copy this prompt
+
+**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying coaching prompt is preserved in the labeled section below.
 
@@ -188,6 +256,22 @@ Before we finish, have me record my questions, known constraints, and unresolved
 Constraints: do not answer for my sponsor, invent targets, fill the agreed-outcome section before the meeting, or declare alignment from rehearsal. Keep gaps visible. Work one area at a time and ask one question at a time.
 ```
 
+##### What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Outcome & Strategy Discussion skill](playbook-skills.md#psk-outcome-strategy-discussion--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
+
 
 ### Play 02: Stakeholder Alignment
 
@@ -219,9 +303,35 @@ instructions:
 interaction: guided-context-capture
 ```
 
-**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
+#### Pressure-Test Your Stakeholder Map
 
-Draft your stakeholder table and placements first. After the critique, record the placements and engagement actions you can justify. Copy the text in the box into your AI chat and replace the bracketed placeholders with your own context.
+Check whether you have involved the right people and can explain your plan for engaging them.
+
+##### Get started
+
+Bring your initiative, draft stakeholder table, proposed interest and influence placements, and observations behind them. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the placements and engagement actions you can justify, with unanswered questions left visible.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain one stakeholder placement, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Use a fictional stakeholder example to show how to reason about interest and influence. Do not rate or place the real people on my map." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+You know these people. AI can question your reasoning and suggest roles to consider; it cannot establish their influence or feelings.
+
+##### Copy this prompt
+
+**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying coaching prompt is preserved in the labeled section below.
 
@@ -258,6 +368,22 @@ After the critique, have me revise the table, choose any changed placements myse
 Constraints: do not invent people, relationships, sentiment, or evidence. Do not rate or move stakeholders for me. Unknown is an acceptable entry until I investigate. Ask one question at a time.
 ```
 
+##### What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Stakeholder Alignment skill](playbook-skills.md#psk-stakeholder-alignment--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
+
 
 ### Play 03: Outcome Tree, Section One
 
@@ -290,9 +416,35 @@ instructions:
 interaction: guided-context-capture
 ```
 
-**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
+#### Check Your Outcome Tree Before Discovery
 
-Draft Section One first. Bring your strategy context and tree, then record revisions and assumptions you will investigate. Copy the text in the box into your AI chat and replace the bracketed placeholders with your own context.
+Check how your intended business result connects to customer progress and the measures you will use to track both.
+
+##### Get started
+
+Bring your business context and draft Outcome Tree, including business outcomes, customer outcomes, success measures, and product health measures. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save your revised tree and the assumptions, unsupported targets, and evidence gaps you still need to investigate.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain one connection between customer progress and the business result, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Walk me through a fictional outcome tree so I can practice separating business results, customer progress, and product health. Label it as an example." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+A clear tree expresses your reasoning. It does not establish customer needs, baselines, or agreed targets.
+
+##### Copy this prompt
+
+**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying coaching prompt is preserved in the labeled section below.
 
@@ -328,6 +480,22 @@ Have me revise the tree in my own words and record the assumptions and missing m
 
 Constraints: do not invent baselines, targets, or customer evidence. A number without support stays an open entry. Offer a generic example if I am stuck, then ask me to try. Work one item at a time and ask one question at a time.
 ```
+
+##### What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Outcome Tree, Section One skill](playbook-skills.md#psk-outcome-tree--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 ### Play 04: Market Selection & Sizing
@@ -379,6 +547,34 @@ next_prompt: 02-build-the-pestel-together.md
 interaction: guided-context-capture
 ```
 
+#### Pressure Test the Market
+
+Define the market you want to explore before investing in a detailed analysis.
+
+##### Get started
+
+Bring the problem people are trying to solve, who experiences it, and what they do today. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the market definition you agree with in your market analysis or notes.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me describe the market at a useful level of detail, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Help me explore a few possible ways to define this market. Keep unverified possibilities separate from sourced findings, and help me choose what to investigate." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Review the sources behind market claims. Leave missing information open rather than filling it with plausible facts.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -408,6 +604,22 @@ Ask me, one question at a time:
 
 After my answers, attempt to define my market and ask me to confirm if your definition is good or needs iterating. After a definition is locked, pause and ask me if we should move to Prompt #2 – Build the PESTEL together.
 ```
+
+##### What next?
+
+[Next: Build the PESTEL together](playbook-prompts.md#deck--04-market-selection-sizing--02-build-the-pestel-togethermd)
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Market Selection & Sizing skill](playbook-skills.md#psk-market-selection-sizing--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 #### Deck / 04-market-selection-sizing / 02-build-the-pestel-together.md
@@ -455,6 +667,34 @@ next_prompt: 03-segment-the-market.md
 interaction: guided-context-capture
 ```
 
+#### Build the PESTEL together
+
+Explore the outside forces that could affect your market: political, economic, social, technological, environmental, and legal. Together, these are called PESTEL.
+
+##### Get started
+
+Bring your market definition and any forces you already know should be included or excluded. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the relevant forces, their sources, and unanswered research questions in your analysis or notes.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me examine one external force and why it matters, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Suggest research questions for each external force. Keep possible effects separate from verified findings, and help me identify sources to check." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+A complete grid is less useful than relevant evidence. Check sources and keep uncertainty visible.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -480,6 +720,24 @@ Before you do research, ask me if there are any market forces that I should, or 
 
 By the end, you should deliver me a summary of a PESTEL analysis of my market, cite your sources, and never fabricate information or make assumptions of your own.
 ```
+
+##### What next?
+
+[Previous: Pressure Test the Market](playbook-prompts.md#deck--04-market-selection-sizing--01-pressure-test-the-marketmd)
+
+[Next: Segment the Market](playbook-prompts.md#deck--04-market-selection-sizing--03-segment-the-marketmd)
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Market Selection & Sizing skill](playbook-skills.md#psk-market-selection-sizing--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 #### Deck / 04-market-selection-sizing / 03-segment-the-market.md
@@ -527,6 +785,34 @@ next_prompt: 04-first-pass-market-sizing.md
 interaction: guided-context-capture
 ```
 
+#### Segment the Market
+
+Find distinct customer groups within your market and examine which ones deserve further investigation.
+
+##### Get started
+
+Bring your market definition, external-force analysis, and what you know about customer needs, goals, and behavior. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the segments you choose to explore, their user and buyer roles, and the evidence behind your choices.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain what makes one customer group distinct, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Explore a few possible customer groups based on needs and behavior. Label unsupported possibilities as hypotheses and identify evidence needed to compare them." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Treat suggested segments and attractive opportunities as candidates. Verify role descriptions and evidence before making a market choice.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -554,6 +840,24 @@ This will help me move beyond simple industries or demographics as segments.
 
 Suggest two high-potential segments I can explore for opportunities. High-potential segments are those with strong underserved needs and have potential problems worth solving to validate. Justify your recommendations with evidence. Encourage me to challenge you and add my own market and segment knowledge to refine the recommendations.
 ```
+
+##### What next?
+
+[Previous: Build the PESTEL together](playbook-prompts.md#deck--04-market-selection-sizing--02-build-the-pestel-togethermd)
+
+[Next: First Pass Market Sizing](playbook-prompts.md#deck--04-market-selection-sizing--04-first-pass-market-sizingmd)
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Market Selection & Sizing skill](playbook-skills.md#psk-market-selection-sizing--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 #### Deck / 04-market-selection-sizing / 04-first-pass-market-sizing.md
@@ -600,6 +904,34 @@ previous_prompt: 03-segment-the-market.md
 interaction: guided-context-capture
 ```
 
+#### First Pass Market Sizing
+
+Plan a quick first estimate of your market size using several approaches you can compare.
+
+##### Get started
+
+Bring your market definition, chosen segments, available sources, and whether you already have a product in market. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save your sizing approaches, sourced inputs, ranges, and open questions in your analysis or notes.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain one sizing approach and the inputs it needs, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Sketch the sizing logic with named variables and missing inputs. Show how I could research each input without supplying invented numbers." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+TAM is the total market; SAM is the portion you can serve; SOM is the portion you might realistically capture. Explore SOM for an existing product; otherwise return to it after considering solutions. The investment judgment remains yours.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -625,6 +957,24 @@ NOTE: We will continue to iterate on this market sizing; we are looking for a fi
 
 If I have an existing product, we can explore the SOM; if I don’t, we’ll skip it until I have ideated solutions.
 ```
+
+##### What next?
+
+[Previous: Segment the Market](playbook-prompts.md#deck--04-market-selection-sizing--03-segment-the-marketmd)
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Market Selection & Sizing skill](playbook-skills.md#psk-market-selection-sizing--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 ## Discover + Investigate
@@ -670,6 +1020,34 @@ instructions:
 next_prompt: 02-check-product-outcomes.md
 interaction: guided-context-capture
 ```
+
+#### Check Job Statements
+
+Check that your job statements describe what customers are trying to accomplish, how they want to feel, and how they want others to see them.
+
+##### Get started
+
+Bring one customer role, their customer group, and your draft functional, emotional, and social job statements. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the statements you revise and the customer assumptions you still need to investigate.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me revise one job statement, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Use a fictional example to help me distinguish functional, emotional, and social jobs. Then ask me to try a statement for my customer and label any assumptions." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Keep jobs separate from solutions and success measures. An AI example can teach the format; it cannot establish your customer's actual job.
+
+##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
@@ -720,6 +1098,22 @@ It is important to always think beyond functional and include emotional and soci
 It is important to NOT include outcomes and solutions in a job-to-be-done statement. If we mix outcomes and solutions into the job statement, we lose clarity and bias our thinking towards a specific product or feature. A clean job statement ensures we stay focused on the customer’s goal, not our assumptions.
 ```
 
+##### What next?
+
+[Next: Check Product Outcomes](playbook-prompts.md#deck--05-jobs-to-be-done-outcomes--02-check-product-outcomesmd)
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Jobs-to-Be-Done & Outcomes skill](playbook-skills.md#psk-jobs-to-be-done--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
+
 
 #### Deck / 05-jobs-to-be-done-outcomes / 02-check-product-outcomes.md
 
@@ -756,6 +1150,34 @@ instructions:
 previous_prompt: 01-check-job-statements.md
 interaction: guided-context-capture
 ```
+
+#### Check Product Outcomes
+
+Check that your outcome statements describe the progress a customer wants to make and how that progress could be measured.
+
+##### Get started
+
+Bring one customer role, their job statements, and your draft product outcomes. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the outcomes you revise, keeping desired direction and measurable progress clear.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me make one outcome statement more specific, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Show a fictional job and several possible outcome statements so I can learn the distinction. Keep examples separate from findings about my customer." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Customer outcomes describe progress, not features. Do not treat a suggested outcome or measure as customer evidence.
+
+##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
@@ -805,6 +1227,24 @@ What Are Good Product Outcomes?
 - Linked to Satisfaction: Outcomes reflect what makes customers satisfied or dissatisfied when trying to achieve a goal.
 - Reveal Unmet or Overserved Needs: Outcomes help us see where customers struggle or where they have more capability than they need.
 ```
+
+##### What next?
+
+[Previous: Check Job Statements](playbook-prompts.md#deck--05-jobs-to-be-done-outcomes--01-check-job-statementsmd)
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Jobs-to-Be-Done & Outcomes skill](playbook-skills.md#psk-jobs-to-be-done--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 ### Play 06: Personas & Proto-Personas
@@ -870,6 +1310,18 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me develop this field before you critique it. Ask me one question and offer a few possible answers to react to."
 
 Your own beliefs still need checking. The prompt's "FROM YOU" label identifies where a line came from; it does not make it evidence. AI-generated quotes are invented examples, never customer findings.
+
+##### Your working template
+
+Copy this table into your notes, or paste it into your AI chat with the prompt. Replace the `{{placeholders}}` as you work.
+
+| Name | Bio & Demographics | Quotes |
+|---|---|---|
+| {{name and role}} | {{short backstory and relevant demographics}} | {{quotes}} |
+| **Portrait** | **Desired Outcomes &#124; Goals** | **Needs &#124; Pains** |
+| {{photo or portrait description}} | {{what this person wants to achieve}} | {{needs, frustrations, and barriers}} |
+
+Keep each field short. In a working draft, mark supplied beliefs, research, and AI suggestions separately. Invented quotes are assumptions, never customer evidence.
 
 ##### Copy this prompt
 
@@ -999,6 +1451,18 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 Rewording a finding does not validate it. If the review exposes a research gap, record it for follow-up with real customers.
 
+##### Your working template
+
+Copy this table into your notes, or paste it into your AI chat with the prompt. Replace the `{{placeholders}}` as you work.
+
+| Name | Bio & Demographics | Quotes |
+|---|---|---|
+| {{name and role}} | {{short backstory and relevant demographics}} | {{quotes}} |
+| **Portrait** | **Desired Outcomes &#124; Goals** | **Needs &#124; Pains** |
+| {{photo or portrait description}} | {{what this person wants to achieve}} | {{needs, frustrations, and barriers}} |
+
+Keep each field short. In a working draft, mark supplied beliefs, research, and AI suggestions separately. Invented quotes are assumptions, never customer evidence.
+
 ##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
@@ -1102,6 +1566,34 @@ next_prompt: 02-rehearse-your-technique.md
 interaction: guided-context-capture
 ```
 
+#### Prepare interview guide
+
+Prepare topic areas for a customer conversation that helps you understand goals, pains, and the reasons behind them.
+
+##### Get started
+
+Bring the person you want to interview, what you already believe about them, and what you need to learn. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save your topic areas and your own open-ended questions in your interview guide or notes.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me develop one interview topic and a question in my own words, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Explore possible interview topics and show example open-ended questions to learn from. Leave the final questions to me and label assumptions about the customer." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+AI can help you prepare. What customers actually say and do must come from real conversations.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -1131,6 +1623,22 @@ Suggest 4-5 topic areas for me to explore during the interview. This will allow 
 
 Constraints: do not write my questions for me. But offer some examples of open-ended questions so I know what good looks like.
 ```
+
+##### What next?
+
+[Next: Rehearse your technique](playbook-prompts.md#deck--07-empathy-interviews--02-rehearse-your-techniquemd)
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Empathy Interviews skill](playbook-skills.md#psk-empathy-interviews--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 #### Deck / 07-empathy-interviews / 02-rehearse-your-technique.md
@@ -1171,6 +1679,34 @@ previous_prompt: 01-prepare-interview-guide.md
 interaction: guided-context-capture
 ```
 
+#### Rehearse your technique
+
+Practice listening, asking open questions, and following a customer's story before a real interview.
+
+##### Get started
+
+Bring the customer role you plan to interview and the listening or questioning habit you want to practice. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save your practice feedback and the interviewing habits you will try in the real conversation.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me practice one interview moment, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Simulate a few difficult interview situations, one at a time. Label them as practice, let me respond, and help me notice leading questions or missed follow-ups." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Simulated replies are practice, never research findings. If your chat supports voice, speaking the drill aloud can help you practice pauses and follow-up questions.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -1202,6 +1738,24 @@ Task:
 
 Constraints: These are practice situations, not data, and nothing here goes in my findings. We may run this out loud in voice mode. Always remind me to go talk to a real customer and not use what I learned from you as the truth.
 ```
+
+##### What next?
+
+When you finish, ask for feedback on your technique. Then conduct the real interview.
+
+[Previous: Prepare interview guide](playbook-prompts.md#deck--07-empathy-interviews--01-prepare-interview-guidemd)
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Empathy Interviews skill](playbook-skills.md#psk-empathy-interviews--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 ### Play 08: Affinity Mapping
@@ -1244,6 +1798,34 @@ instructions:
     Record your grouped, labeled themes in the template, each one you can explain and defend.
 interaction: guided-context-capture
 ```
+
+#### Learn Affinity Mapping
+
+Learn to turn scattered interview observations into groups and themes you can explain.
+
+##### Get started
+
+Bring your real interview notes and space to arrange individual observations, such as a board or document. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the groupings and theme labels you decide on, with links back to the observations that support them.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me learn one step of grouping observations, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Teach the method using a small fictional set of notes. Let me practice grouping and naming themes, then help me apply the method to my own research." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+You group the notes, name the themes, and draw the conclusions. AI teaches and questions; invented notes stay outside your actual research.
+
+##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
@@ -1290,6 +1872,22 @@ see. Do not invent observations or quotes. Work one step at a time and ask one
 question at a time. Keep me encouraged; this is a skill I am building.
 ```
 
+##### What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Affinity Mapping skill](playbook-skills.md#psk-affinity-mapping--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
+
 
 ### Play 09: Problem Identification
 
@@ -1332,6 +1930,34 @@ instructions:
 interaction: guided-context-capture
 ```
 
+#### Refine Problem Statements
+
+Turn your research into clearer statements of the problems blocking customer progress.
+
+##### Get started
+
+Bring your customer role, interview and research insights, customer jobs and outcomes, the pains you heard, and your first explanation of their causes. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the refined problem statements and any explanations that still need evidence.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain the cause behind one customer pain, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Use an unrelated fictional example to show the difference between a pain, its possible cause, and a solution. Then help me examine my own explanation without supplying it for me." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+You diagnose the cause from your research. Clear wording cannot turn a guessed cause into a validated problem.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -1370,6 +1996,22 @@ sharpen what I bring; do not replace my diagnosis. A clean problem statement is 
 hypothesis until my evidence backs it. Keep me in the problem space, not solutions. Ask one question at a time.
 ```
 
+##### What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Problem Identification skill](playbook-skills.md#psk-problem-identification--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
+
 
 ### Play 10: Framing the Problem
 
@@ -1401,9 +2043,35 @@ instructions:
 interaction: guided-context-capture
 ```
 
-**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
+#### Pressure-Test Your Problem Frame
 
-Bring your research and draft five-stem frame. Record the revised frame, constraints, and final problem statement you can defend. Copy the text in the box into your AI chat and replace the bracketed placeholders with your own context.
+Clarify a problem from the customer's perspective before committing to a solution.
+
+##### Get started
+
+Bring your customer and situation, research findings, draft problem frame, and relevant constraints. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save your revised problem frame, concise problem statement, and remaining evidence gaps.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me develop one part of the problem frame, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Walk through a fictional problem frame to show the role, desired outcome, barrier, cause, and emotion. Keep that illustration separate from my customer evidence." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Keep customer observations distinct from your interpretation. Unsupported causes and emotions remain assumptions.
+
+##### Copy this prompt
+
+**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying coaching prompt is preserved in the labeled section below.
 
@@ -1446,6 +2114,22 @@ Have me record the revised frame, final statement, and remaining evidence gaps. 
 
 Constraints: do not invent root causes, quotes, emotions, or validation. Do not rewrite the frame before I have worked through your critique. Teach with generic examples when helpful. Ask one question at a time.
 ```
+
+##### What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Framing the Problem skill](playbook-skills.md#psk-framing-the-problem--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 ## Discover + Define
@@ -1496,6 +2180,34 @@ alternate_of: 01-scope-how-might-we-questions.md
 interaction: guided-context-capture
 ```
 
+#### Scope How Might We Questions
+
+This is the alternate source-slide version of the How Might We prompt. It helps you scope a question for a solution brainstorm.
+
+##### Get started
+
+Bring your validated problem statement, the customer it affects, the outcome it blocks, and any draft How Might We questions. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the questions you choose to bring into your brainstorm.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me adjust the scope of one How Might We question, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Explore different ways to phrase a How Might We question around my supplied problem. Help me hear which possibilities each wording opens without inventing a new problem." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+A useful question makes room for ideas without hiding a preferred solution inside the wording.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -1529,6 +2241,24 @@ Task, one question at a time:
 
 Constraints: Do not invent a problem statement I did not give you. A good HMW opens the space without choosing what goes in it. Ask one question at a time.
 ```
+
+##### What next?
+
+Use [the main How Might We prompt](playbook-prompts.md#deck--11-exploring-the-solution-space--01-scope-how-might-we-questionsmd) for the standard sequence. This alternate is available for comparison; you do not need to run both.
+
+[Next: Plan an Ideation Session](playbook-prompts.md#deck--11-exploring-the-solution-space--02-plan-ideation-sessionmd)
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Exploring the Solution Space skill](playbook-skills.md#psk-exploring-solution-space--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 #### Deck / 11-exploring-the-solution-space / 01-scope-how-might-we-questions.md
@@ -1571,6 +2301,34 @@ source_note: Slide 53 repeats this prompt with "kick of" instead of "kick off". 
 interaction: guided-context-capture
 ```
 
+#### Scope How Might We Questions
+
+Write a How Might We question that opens useful possibilities while staying focused on your customer's problem.
+
+##### Get started
+
+Bring your validated problem statement, the customer it affects, the outcome it blocks, and any draft How Might We questions. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the questions you choose to bring into your brainstorm.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me adjust the scope of one How Might We question, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Explore different ways to phrase a How Might We question around my supplied problem. Help me hear which possibilities each wording opens without inventing a new problem." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+A useful question makes room for ideas without hiding a preferred solution inside the wording.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -1604,6 +2362,22 @@ Task, one question at a time:
 
 Constraints: Do not invent a problem statement I did not give you. A good HMW opens the space without choosing what goes in it. Ask one question at a time.
 ```
+
+##### What next?
+
+[Next: Plan an Ideation Session](playbook-prompts.md#deck--11-exploring-the-solution-space--02-plan-ideation-sessionmd)
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Exploring the Solution Space skill](playbook-skills.md#psk-exploring-solution-space--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 #### Deck / 11-exploring-the-solution-space / 02-plan-ideation-session.md
@@ -1644,6 +2418,34 @@ next_prompt: 03-sharpen-solution-summary.md
 interaction: guided-context-capture
 ```
 
+#### Plan an Ideation Session
+
+Prepare to facilitate a brainstorm where people can generate ideas safely before narrowing the options.
+
+##### Get started
+
+Bring your scoped How Might We questions, participants, available time and materials, and any facilitation concerns. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the agenda, methods, and facilitation rules you decide to use.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me plan one part of the brainstorm, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Rehearse a difficult facilitation moment with me, such as silence or one person dominating. Explore ways to respond without generating the team's solution ideas." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Build and justify the agenda yourself. The team generates and prioritizes ideas in the actual session.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -1675,6 +2477,24 @@ Task:
 
 Constraints: do not produce the ideas, that is the team's job in the room. Do not set the agenda for me. Build it with me and make me justify each choice. Ask one question at a time.
 ```
+
+##### What next?
+
+[Previous: Scope How Might We Questions](playbook-prompts.md#deck--11-exploring-the-solution-space--01-scope-how-might-we-questionsmd)
+
+[Next: Sharpen a Solution Summary](playbook-prompts.md#deck--11-exploring-the-solution-space--03-sharpen-solution-summarymd)
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Exploring the Solution Space skill](playbook-skills.md#psk-exploring-solution-space--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 #### Deck / 11-exploring-the-solution-space / 03-sharpen-solution-summary.md
@@ -1713,6 +2533,34 @@ instructions:
 previous_prompt: 02-plan-ideation-session.md
 interaction: guided-context-capture
 ```
+
+#### Sharpen a Solution Summary
+
+Explain the benefits, risks, and value of a solution your team has prioritized.
+
+##### Get started
+
+Bring your customer, problem statement, chosen solution, and your draft benefits, risks, and value summary. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save your revised solution summary and the weak links you need to investigate.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain one benefit, risk, or link to business value, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Use an unrelated fictional example to show how customer benefit connects to business value. Then question my own draft without supplying my benefits, risks, or value story." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Your team's choice is a starting point for a testable hypothesis. It is not evidence that the solution will work.
+
+##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
@@ -1753,6 +2601,24 @@ write a testable hypothesis next, in Play 12. It is not the test. Ask one
 question at a time.
 ```
 
+##### What next?
+
+Use your revised summary to prepare a testable solution hypothesis.
+
+[Previous: Plan an Ideation Session](playbook-prompts.md#deck--11-exploring-the-solution-space--02-plan-ideation-sessionmd)
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Exploring the Solution Space skill](playbook-skills.md#psk-exploring-solution-space--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
+
 
 ### Play 12: Solution Hypothesis
 
@@ -1785,9 +2651,35 @@ instructions:
 interaction: guided-context-capture
 ```
 
-**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
+#### Pressure-Test Your Solution Hypothesis
 
-Draft your solution summary, benefits, assumptions, and two hypotheses. Record the revised bet and the uncertainty a test must settle. Copy the text in the box into your AI chat and replace the bracketed placeholders with your own context.
+Check the reasoning from your proposed solution to customer benefit and then to a business result.
+
+##### Get started
+
+Bring your customer problem, solution summary, benefits, risks, assumptions, and two draft If/Then statements: one for customer benefit and one for the business result. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save your revised hypotheses and the unresolved assumption a small test most needs to settle.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain one link in my hypothesis, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Show a fictional pair of customer and business hypotheses, with assumptions labeled. Then help me question the causal links in my draft without choosing my solution or targets." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+A clear hypothesis is a bet to test. AI cannot supply customer evidence, business figures, or test results.
+
+##### Copy this prompt
+
+**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying coaching prompt is preserved in the labeled section below.
 
@@ -1825,6 +2717,22 @@ After the critique, have me revise the solution summary, benefits, assumptions, 
 
 Constraints: do not invent customer behavior, business figures, or test results. A well-written hypothesis is still a hypothesis. Do not treat my preference as validation. Offer examples to help me reason, not as a replacement for my bet. Ask one question at a time.
 ```
+
+##### What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Solution Hypothesis skill](playbook-skills.md#psk-solution-hypothesis--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 ### Play 13: Positioning Statement
@@ -1897,6 +2805,35 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me develop this part before you critique it further. Ask me one question, then offer a few possible phrasings based on my answer."
 
 You supply the first draft and decide which revisions hold up. Check any competitor claims AI adds before relying on them. A polished sentence is not proof that customers care.
+
+##### Your working template
+
+Copy this table into your notes, or paste it into your AI chat with the prompt. Replace the `{{placeholders}}` as you work.
+
+###### Competitive matrix
+
+**X axis:** {{differentiating factor}}
+
+**Y axis:** {{differentiating factor}}
+
+| | Low X | High X |
+|---|---|---|
+| **High Y** | {{product or alternatives}} | {{product or alternatives}} |
+| **Low Y** | {{product or alternatives}} | {{product or alternatives}} |
+
+###### Positioning statement
+
+| | Your statement |
+|---|---|
+| **For** | {{target customer}} |
+| **Who** | {{statement of opportunity}} |
+| **The** | {{product name}} |
+| **Is a** | {{product category}} |
+| **That** | {{key benefit}} |
+| **Unlike** | {{primary competitive alternative}} |
+| **Our product gives** | {{primary differentiation}} |
+
+Use one persona per statement. Keep benefits and differentiation about customer outcomes. Leave unsupported claims open for checking.
 
 ##### Copy this prompt
 
@@ -1996,6 +2933,34 @@ next_prompt: 02-design-lean-experiment.md
 interaction: guided-context-capture
 ```
 
+#### Define the Riskiest Assumption
+
+Examine what must be true for your solution to work and choose the assumption that most needs a test.
+
+##### Get started
+
+Bring your customer problem, proposed solution, benefits, risks, and your own list of assumptions. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the assumption you choose, the decision it informs, and the behavior you would need to observe for a pass or failure.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain why one assumption could make or break the solution, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Offer candidate questions about behavior, adoption, and business value for me to consider. Label possibilities, and leave the risk ranking and pass condition to me." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+You choose the riskiest assumption and the finish line. Suggested possibilities are prompts for your judgment, not evidence.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -2031,6 +2996,22 @@ Task, in this order:
 
 Constraints: do not rank the assumptions for me or declare a winner. Do not invent evidence or customer reactions. A candidate assumption you raise is mine to accept or reject. Ask one question at a time.
 ```
+
+##### What next?
+
+[Next: Design a Lean Experiment](playbook-prompts.md#deck--14-lo-fi-experimentation--02-design-lean-experimentmd)
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Lo-fi Experimentation skill](playbook-skills.md#psk-lofi-experimentation--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 #### Deck / 14-lo-fi-experimentation / 02-design-lean-experiment.md
@@ -2070,6 +3051,34 @@ previous_prompt: 01-define-riskiest-assumption.md
 interaction: guided-context-capture
 ```
 
+#### Design a Lean Experiment
+
+Design the smallest test that can return a useful signal about one risky assumption.
+
+##### Get started
+
+Bring your chosen assumption, the decision it informs, and what success and failure would look like. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save your test hypothesis, audience, method, measure, time window, and decision rule.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me design one part of the smallest useful test, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Compare a few lightweight test methods for my supplied assumption. Explain their tradeoffs without setting my metric, time window, or decision rule." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+The experiment produces the evidence. You choose the test rules before running it; AI does not invent results.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -2103,6 +3112,24 @@ Constraints: do not set my metric, time window, or decision rule, those are mine
 question at a time.
 ```
 
+##### What next?
+
+[Previous: Define the Riskiest Assumption](playbook-prompts.md#deck--14-lo-fi-experimentation--01-define-riskiest-assumptionmd)
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Lo-fi Experimentation skill](playbook-skills.md#psk-lofi-experimentation--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
+
 
 ### Unnumbered: Storyboarding
 
@@ -2135,9 +3162,35 @@ instructions:
 interaction: guided-context-capture
 ```
 
-**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
+#### Pressure-Test Your Customer Storyboard
 
-Draft your six frames first, or sketch the customer, conflict, and resolution to get started. Record your revised story and plan to test it with real customers. Copy the text in the box into your AI chat and replace the bracketed placeholders with your own context.
+Check whether a six-frame customer story explains your hypothesis clearly enough to test with real people.
+
+##### Get started
+
+Bring your customer, problem, solution hypothesis, and six draft captions or a screenshot; if you have no draft, describe the character, conflict, and resolution. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the six captions you revise and how you will test the story with real customers.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me develop one frame in my own words, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Illustrate the six-frame method with an unrelated fictional story. Then help me examine my own captions without inventing reactions from my customers." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+A storyboard communicates a hypothesis. Hypothetical scenes and reactions are not evidence that a solution works.
+
+##### Copy this prompt
+
+**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying coaching prompt is preserved in the labeled section below.
 
@@ -2177,6 +3230,22 @@ Then help me plan a test: which real target customers I will show it to, what I 
 Constraints: do not invent customer reactions or present the storyboard as proof that the hypothesis works. Keep hypothetical scenes labeled as such. Aim for roughly 20-35 words per caption, allowing 25-40 for the crisis frame. Work one frame at a time and ask one question at a time.
 ```
 
+##### What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Storyboarding skill](playbook-skills.md#psk-storyboarding--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
+
 
 ### Play 15: Risk Assessment
 
@@ -2209,9 +3278,35 @@ instructions:
 interaction: guided-context-capture
 ```
 
-**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
+#### Widen and Pressure-Test Your Risk Assessment
 
-Bring brainstormed risks and draft responses. Record the team's revisions, named owners, and unresolved judgments after the critique. Copy the text in the box into your AI chat and replace the bracketed placeholders with your own context.
+Challenge your team's risk assessment and check whether the proposed responses address the actual concerns.
+
+##### Get started
+
+Bring your product and upcoming decision, draft risks, severity and likelihood judgments, proposed responses, and accountable contacts. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the changes your team accepts, unresolved risks, and when you will revisit them.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain one risk and the evidence behind its rating, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "After asking what risk areas we have considered, offer candidate questions about gaps for us to examine. Do not rate risks, invent probabilities, or assign owners." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+A mitigation reduces the chance or impact of a risk. A contingency is the response if it occurs. Ratings and accountable owners stay with your team.
+
+##### Copy this prompt
+
+**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying coaching prompt is preserved in the labeled section below.
 
@@ -2249,6 +3344,22 @@ Have me record accepted changes and unresolved risks in the assessment, then cho
 Constraints: do not invent probabilities, business impacts, agreement, or owners. Do not make the team's priority decision. Keep risks distinct from observed incidents and assumptions that still need testing. Work one risk at a time and ask one question at a time.
 ```
 
+##### What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Risk Assessment skill](playbook-skills.md#psk-risk-assessment--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
+
 
 ### Play 16: Product Outcome Canvas
 
@@ -2281,9 +3392,35 @@ instructions:
 interaction: guided-context-capture
 ```
 
-**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
+#### Review Your Product Outcome Canvas Before Go/No Go
 
-Assemble the canvas from your actual work first. After the review, record corrections, open gaps, and the decision you will request from leadership. Copy the text in the box into your AI chat and replace the bracketed placeholders with your own context.
+Prepare a concise, defensible case for a leadership decision using your Product Outcome Canvas.
+
+##### Get started
+
+Bring your draft canvas, supporting customer and business evidence, risk assessment, and the specific decision you need from leadership. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save your revised canvas, evidence gaps, and the decision and resources you will ask for.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain one section of my case, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Rehearse a difficult leadership question based on my supplied canvas. Let me answer, then help me see where evidence or a decision is still missing." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Rehearsal is preparation, not approval. Leave unsupported figures, commitments, and customer claims visible as gaps.
+
+##### Copy this prompt
+
+**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying coaching prompt is preserved in the labeled section below.
 
@@ -2322,6 +3459,22 @@ Have me revise the canvas and record the remaining gaps and specific Ask. Keep i
 Constraints: do not invent numbers, customer proof, resource commitments, or leadership approval. Do not make the Go/No Go call or rewrite the canvas before I have addressed the critique. Ask one question at a time.
 ```
 
+##### What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Product Outcome Canvas skill](playbook-skills.md#psk-product-outcome-canvas--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
+
 
 ## Create
 
@@ -2357,9 +3510,35 @@ instructions:
 interaction: guided-context-capture
 ```
 
-**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
+#### Pressure-Test Your Outcome-Based Roadmap
 
-Bring your draft roadmap and release plan with the evidence behind them. Record the revisions and horizon choices you can justify. Copy the text in the box into your AI chat and replace the bracketed placeholders with your own context.
+Check whether your roadmap reflects customer outcomes and what you actually know about achieving them.
+
+##### Get started
+
+Bring your outcome tree, draft roadmap and release plan, and evidence behind your confidence in each item. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the customer outcomes, horizon choices, and release-plan revisions you can justify.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain why one outcome belongs in Now, Next, or Later, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Use a fictional example to show how evidence affects Now, Next, and Later. Help me apply the reasoning without placing my real items or promising dates." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+The roadmap shows customer outcomes and confidence. The release plan describes outputs; dates and team commitments need real agreement.
+
+##### Copy this prompt
+
+**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying coaching prompt is preserved in the labeled section below.
 
@@ -2395,6 +3574,22 @@ After the critique, have me revise the outcome wording, output links, discovery 
 
 Constraints: do not invent validation, customer value, dates, or team commitments. Do not replace customer outcomes with financial goals or make prioritization decisions for me. If I am stuck, illustrate the distinction with a generic example, then have me revise my own item. Ask one question at a time.
 ```
+
+##### What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Outcome-Based Roadmap & Release Plan skill](playbook-skills.md#psk-outcome-roadmap--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 ### Play 18: Tiny Acts of Discovery
@@ -2439,6 +3634,34 @@ next_prompt: 02-design-tiny-act.md
 interaction: guided-context-capture
 ```
 
+#### Prioritize Assumptions
+
+Turn opportunities and ideas into clear assumptions, then examine their impact and the evidence you hold.
+
+##### Get started
+
+Bring your opportunities, ideas, signals, and your first guess at the assumption behind each. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save your assumptions, your impact and certainty judgments, and the priority order you choose.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me state one assumption and explain the evidence behind my certainty, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Use a fictional assumption to demonstrate impact and certainty. Then ask me to judge my own items rather than scoring or sorting them for me." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Certainty depends on the evidence you actually have. You rate and order the assumptions; AI challenges the reasoning.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -2469,6 +3692,22 @@ Task:
 
 Constraints: do not assign my scores or sort the backlog. The certainty rating is mine, because only I know my evidence. Do not invent signals or confidence I did not give you. Ask one question at a time.
 ```
+
+##### What next?
+
+[Next: Design a Tiny Act of Discovery](playbook-prompts.md#deck--18-tiny-acts-of-discovery--02-design-tiny-actmd)
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Tiny Acts of Discovery skill](playbook-skills.md#psk-tiny-acts-discovery--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 #### Deck / 18-tiny-acts-of-discovery / 02-design-tiny-act.md
@@ -2508,6 +3747,34 @@ previous_prompt: 01-prioritize-assumptions.md
 interaction: guided-context-capture
 ```
 
+#### Design a Tiny Act of Discovery
+
+Find a fast, inexpensive action that can return a real signal about one assumption.
+
+##### Get started
+
+Bring one assumption and a sentence about what you would do differently depending on the answer. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the act you choose, the signal you will look for, and an agreed owner.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me compare one possible action against the learning I need, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Explore a range of small actions for my supplied assumption. Compare the signal, speed, and cost of each, and leave the choice to me." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Choose the smallest useful signal rather than a comprehensive study. An owner and any results must come from real people and action.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -2542,6 +3809,24 @@ Task:
 
 Constraints: do not pick the act for me, and do not invent results. Bias every suggestion toward speed and low cost over completeness. The goal is a signal, not a report. Ask one question at a time.
 ```
+
+##### What next?
+
+[Previous: Prioritize Assumptions](playbook-prompts.md#deck--18-tiny-acts-of-discovery--01-prioritize-assumptionsmd)
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Tiny Acts of Discovery skill](playbook-skills.md#psk-tiny-acts-discovery--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 ### Play 19: Output Prioritization
@@ -2585,6 +3870,34 @@ instructions:
 interaction: guided-context-capture
 ```
 
+#### Rehearse a Prioritization Session
+
+Prepare to facilitate a session where stakeholders compare possible outputs by customer value and delivery cost.
+
+##### Get started
+
+Bring your candidate outputs, customer outcomes, participants including people who understand cost, and your proposed medium-value, medium-cost reference item. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save your facilitation plan and questions before the session; afterward, record the ranking the group actually agrees to.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me practice one part of facilitating the comparison, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Rehearse a difficult moment in the session, such as a senior person insisting on a feature. Help me facilitate without scoring or ranking our real items." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+The group makes the ranking with real evidence and cost input. A rehearsal cannot establish customer value, cost, or team agreement.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -2619,6 +3932,22 @@ Constraints: do not rank, plot, or score my features, and do not pick the top it
 evidence. Do not invent customer value or cost numbers. Keep me focused on
 facilitating a relative ranking people believe in. Ask one question at a time.
 ```
+
+##### What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Output Prioritization skill](playbook-skills.md#psk-output-prioritization--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 ### Play 20: Go-to-Market Enablement
@@ -2663,6 +3992,34 @@ next_prompt: 02-pressure-test-launch-goals.md
 interaction: guided-context-capture
 ```
 
+#### Pressure-Test Key Messages
+
+Sharpen launch messages around benefits your users and buyers care about, supported by proof they would trust.
+
+##### Get started
+
+Bring your positioning, user and buyer personas, solution summary, and draft messages and proof points for each persona. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the messages you accept, their proof points, and the evidence you still need.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain one message as a benefit for one persona, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Explore ways to express benefits already in my draft and types of proof I could gather. Label missing proof and do not invent quotes, testimonials, or results." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+A rewrite can clarify a claim. It cannot supply the proof behind it.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -2699,6 +4056,22 @@ Task, one persona at a time:
 
 Constraints: do not invent personas, quotes, testimonials, test results, or data as proof. You may suggest types of proof I could gather, labeled as proof I still need. Work one persona at a time, and wait for my answers before you rewrite.
 ```
+
+##### What next?
+
+[Next: Pressure-Test Launch Goals](playbook-prompts.md#deck--20-go-to-market-enablement--02-pressure-test-launch-goalsmd)
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Go-to-Market Enablement skill](playbook-skills.md#psk-go-to-market--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 #### Deck / 20-go-to-market-enablement / 02-pressure-test-launch-goals.md
@@ -2738,6 +4111,34 @@ previous_prompt: 01-pressure-test-key-messages.md
 interaction: guided-context-capture
 ```
 
+#### Pressure-Test Launch Goals
+
+Check that your launch goals reveal whether your go-to-market plan worked after release.
+
+##### Get started
+
+Bring your business and customer outcomes, product readiness goals, and draft launch goals with proposed measures, targets, and timeframes. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the launch goals and targets you can defend, plus missing evidence behind them.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain one launch goal and why its target is reasonable, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Use a fictional example to distinguish a launch task, a readiness goal, and an in-market result. Then help me question my goals without setting targets for me." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Readiness concerns whether the product is ready to ship. Launch goals concern results in market. You choose and justify the targets.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -2774,6 +4175,24 @@ Task, one goal at a time:
 Constraints: do not invent baselines, benchmarks, or market data. Do not choose my targets; question them. Ask one question at a time.
 ```
 
+##### What next?
+
+[Previous: Pressure-Test Key Messages](playbook-prompts.md#deck--20-go-to-market-enablement--01-pressure-test-key-messagesmd)
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Go-to-Market Enablement skill](playbook-skills.md#psk-go-to-market--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
+
 
 ### Play 21: Product Readiness Testing
 
@@ -2806,9 +4225,35 @@ instructions:
 interaction: guided-context-capture
 ```
 
-**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
+#### Pressure-Test Your Product Readiness Plan
 
-Draft your readiness plan before recruiting or testing. Record justified criteria and named responsibilities, then conduct the real test. Copy the text in the box into your AI chat and replace the bracketed placeholders with your own context.
+Challenge your readiness test before recruiting customers or seeing the results.
+
+##### Get started
+
+Bring your product, intended customers, earlier learning, draft test plan, proposed success criteria, responsibilities, and what the test excludes. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the test design and criteria you choose, agreed responsibilities, and unresolved questions before the test starts.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain one part of my test design, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Use a fictional readiness test to show how participants, usage cycles, and decision criteria fit together. Leave my real targets and launch decision with the authorized people." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Set and justify criteria before results arrive. AI cannot supply participants, test findings, approval, or a decision to launch.
+
+##### Copy this prompt
+
+**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying coaching prompt is preserved in the labeled section below.
 
@@ -2845,6 +4290,22 @@ Have me record the revised plan and pre-committed criteria, then pause for the r
 
 Constraints: do not invent participants, quotes, baselines, results, or approval. Do not silently lower criteria after seeing results. I choose the targets and the authorized owner makes the launch decision. Ask one question at a time.
 ```
+
+##### What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Product Readiness Testing skill](playbook-skills.md#psk-product-readiness--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
 
 
 ## Deliver
@@ -2893,6 +4354,34 @@ source_note: The page instructions mention health metrics and measurement; the d
 interaction: guided-context-capture
 ```
 
+#### Review Success Metrics
+
+Check that your success measures show observable customer behavior connected to the outcome you want.
+
+##### Get started
+
+Bring your customer outcome, the business result it supports, and your draft product success metrics. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the measures you choose and how you will observe them, with missing data left explicit.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain what one metric tells me about customer progress, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Explore candidate types of customer behavior that could reveal progress. Explain what each would show, and leave the final metrics and targets to me." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Keep customer behavior separate from the business result that follows. A suggested measure is a candidate to judge, not a number to invent.
+
+##### Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -2928,6 +4417,22 @@ Task, one metric at a time:
 Constraints: do not choose my metrics or invent numbers. A metric you suggest is a candidate for me to judge. Keep me on customer behavior that leads the outcome, not the business result that follows it. Ask one question at a time.
 ```
 
+##### What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Measuring Outcomes skill](playbook-skills.md#psk-measuring-outcomes--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
+
 
 ### Play 23: Outcome Tree, Section Two
 
@@ -2960,9 +4465,35 @@ instructions:
 interaction: guided-context-capture
 ```
 
-**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
+#### Review Your Outcome Tree Against New Evidence
 
-Bring Section One and new evidence. Record the outcome decisions, metric changes, sources, and remaining gaps in Section Two. Copy the text in the box into your AI chat and replace the bracketed placeholders with your own context.
+Revisit your original outcome tree using what you have learned from discovery or after launch.
+
+##### Get started
+
+Bring your original tree, new findings or measurements with sources and dates, and the decision the update needs to support. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save your decisions to keep, revise, or retire outcomes, the supporting evidence, and remaining gaps in Section Two or your notes.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me weigh new evidence against one outcome, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Walk through a fictional tree update to show how new evidence can support, challenge, or leave an outcome unresolved. Do not invent actuals or decisions for my tree." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+No new evidence is a reason to leave uncertainty visible. The team decides which outcomes to keep, change, or retire.
+
+##### Copy this prompt
+
+**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying coaching prompt is preserved in the labeled section below.
 
@@ -2999,6 +4530,22 @@ Have me record the update date, activities completed, each outcome's status or o
 Constraints: do not invent evidence, baselines, actuals, or a decision to continue. No new evidence is a reason to leave uncertainty visible, not to manufacture an update. Offer suggestions as options for me to consider, accept, adjust, or reject. Ask one question at a time.
 ```
 
+##### What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Outcome Tree, Section Two skill](playbook-skills.md#psk-outcome-tree--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.
+
 
 ### Play 24: Process Retrospective
 
@@ -3031,9 +4578,35 @@ instructions:
 interaction: guided-context-capture
 ```
 
-**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
+#### Prepare and Close Out Your Retrospective
 
-Bring the session scope and participants. Prepare and rehearse first; return with real team notes before recording findings and agreed actions. Copy the text in the box into your AI chat and replace the bracketed placeholders with your own context.
+Prepare a useful team retrospective, then turn the real discussion into agreed actions.
+
+##### Get started
+
+Bring the work you are reviewing, participants, session plan, participation concerns, and whether you are preparing or returning with real team notes. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save your session plan before the meeting; afterward, record the team's actual observations, disagreements, and agreed actions.
+
+##### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me prepare or close out one part of the retrospective, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Rehearse a difficult facilitation moment with fictional responses clearly labeled. Do not infer what my team thinks or invent findings, consensus, owners, or dates." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+The retrospective surfaces the team's reflections. AI can coach preparation and clarify real notes, but cannot create the team's findings.
+
+##### Copy this prompt
+
+**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying coaching prompt is preserved in the labeled section below.
 
@@ -3069,3 +4642,19 @@ After the real session, when I provide the team's raw notes [paste them], help m
 
 Constraints: do not infer the team's wins, frustrations, goals, or obstacles from background documents. Do not invent consensus, assign owners, or invent dates. Keep quadrant items short and specific, and preserve disagreement. Ask one question at a time.
 ```
+
+##### What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+##### Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Process Retrospective skill](playbook-skills.md#psk-process-retrospective--instructions) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.

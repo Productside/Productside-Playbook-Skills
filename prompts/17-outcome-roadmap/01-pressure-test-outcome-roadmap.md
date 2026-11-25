@@ -18,9 +18,35 @@ instructions:
 interaction: guided-context-capture
 ---
 
-**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
+# Pressure-Test Your Outcome-Based Roadmap
 
-Bring your draft roadmap and release plan with the evidence behind them. Record the revisions and horizon choices you can justify. Copy the text in the box into your AI chat and replace the bracketed placeholders with your own context.
+Check whether your roadmap reflects customer outcomes and what you actually know about achieving them.
+
+## Get started
+
+Bring your outcome tree, draft roadmap and release plan, and evidence behind your confidence in each item. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the customer outcomes, horizon choices, and release-plan revisions you can justify.
+
+## Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain why one outcome belongs in Now, Next, or Later, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Use a fictional example to show how evidence affects Now, Next, and Later. Help me apply the reasoning without placing my real items or promising dates." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+The roadmap shows customer outcomes and confidence. The release plan describes outputs; dates and team commitments need real agreement.
+
+## Copy this prompt
+
+**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying coaching prompt is preserved in the labeled section below.
 
@@ -56,3 +82,19 @@ After the critique, have me revise the outcome wording, output links, discovery 
 
 Constraints: do not invent validation, customer value, dates, or team commitments. Do not replace customer outcomes with financial goals or make prioritization decisions for me. If I am stuck, illustrate the distinction with a generic example, then have me revise my own item. Ask one question at a time.
 ```
+
+## What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+## Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Outcome-Based Roadmap & Release Plan skill](../../skills/psk-outcome-roadmap/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.

@@ -18,9 +18,35 @@ instructions:
 interaction: guided-context-capture
 ---
 
-**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
+# Choose Your Next Play
 
-Bring your immediate decision, what you know, and where you are stuck. Record the next Play and the question it should help you answer. Copy the text in the box into your AI chat and replace the bracketed placeholders with your own context.
+Find a useful Productside Playbook exercise for the decision in front of you.
+
+## Get started
+
+Bring your product, who it serves, the immediate decision, what you know, and where you feel stuck. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the Play you choose next and the question it should help you answer.
+
+## Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me choose a useful next step without a long intake, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Use my rough situation to suggest a provisional next Play. Label inferred context, explain the recommendation, and let me choose." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+You can bring equivalent work from anywhere. Naming a Play does not install it or mean the assistant has its full instructions.
+
+## Copy this prompt
+
+**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying coaching prompt is preserved in the labeled section below.
 
@@ -61,3 +87,19 @@ Task:
 
 Constraints: do not invent customer learning or treat my assumptions as validated. Do not claim a Play is installed or that you have read instructions I have not supplied. If you need its detailed format, ask me to paste or attach its reference. Keep the choice with me. Ask one question at a time.
 ```
+
+## What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+## Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Blueprint navigator skill](../../skills/psk-blueprint-advisor/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.

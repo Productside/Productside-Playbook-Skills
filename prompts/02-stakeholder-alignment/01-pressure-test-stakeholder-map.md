@@ -17,9 +17,35 @@ instructions:
 interaction: guided-context-capture
 ---
 
-**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
+# Pressure-Test Your Stakeholder Map
 
-Draft your stakeholder table and placements first. After the critique, record the placements and engagement actions you can justify. Copy the text in the box into your AI chat and replace the bracketed placeholders with your own context.
+Check whether you have involved the right people and can explain your plan for engaging them.
+
+## Get started
+
+Bring your initiative, draft stakeholder table, proposed interest and influence placements, and observations behind them. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the placements and engagement actions you can justify, with unanswered questions left visible.
+
+## Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain one stakeholder placement, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Use a fictional stakeholder example to show how to reason about interest and influence. Do not rate or place the real people on my map." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+You know these people. AI can question your reasoning and suggest roles to consider; it cannot establish their influence or feelings.
+
+## Copy this prompt
+
+**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying coaching prompt is preserved in the labeled section below.
 
@@ -55,3 +81,19 @@ After the critique, have me revise the table, choose any changed placements myse
 
 Constraints: do not invent people, relationships, sentiment, or evidence. Do not rate or move stakeholders for me. Unknown is an acceptable entry until I investigate. Ask one question at a time.
 ```
+
+## What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+## Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Stakeholder Alignment skill](../../skills/psk-stakeholder-alignment/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.

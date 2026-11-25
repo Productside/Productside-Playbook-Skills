@@ -28,6 +28,34 @@ instructions:
 interaction: guided-context-capture
 ---
 
+# Refine Problem Statements
+
+Turn your research into clearer statements of the problems blocking customer progress.
+
+## Get started
+
+Bring your customer role, interview and research insights, customer jobs and outcomes, the pains you heard, and your first explanation of their causes. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the refined problem statements and any explanations that still need evidence.
+
+## Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain the cause behind one customer pain, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Use an unrelated fictional example to show the difference between a pain, its possible cause, and a solution. Then help me examine my own explanation without supplying it for me." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+You diagnose the cause from your research. Clear wording cannot turn a guessed cause into a validated problem.
+
+## Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -65,3 +93,19 @@ Constraints: do not invent root causes, outcomes, personas, or quotes. Format an
 sharpen what I bring; do not replace my diagnosis. A clean problem statement is a
 hypothesis until my evidence backs it. Keep me in the problem space, not solutions. Ask one question at a time.
 ```
+
+## What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+## Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Problem Identification skill](../../skills/psk-problem-identification/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.

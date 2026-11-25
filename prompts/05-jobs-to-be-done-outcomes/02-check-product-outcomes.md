@@ -28,6 +28,34 @@ previous_prompt: 01-check-job-statements.md
 interaction: guided-context-capture
 ---
 
+# Check Product Outcomes
+
+Check that your outcome statements describe the progress a customer wants to make and how that progress could be measured.
+
+## Get started
+
+Bring one customer role, their job statements, and your draft product outcomes. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the outcomes you revise, keeping desired direction and measurable progress clear.
+
+## Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me make one outcome statement more specific, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Show a fictional job and several possible outcome statements so I can learn the distinction. Keep examples separate from findings about my customer." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Customer outcomes describe progress, not features. Do not treat a suggested outcome or measure as customer evidence.
+
+## Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -76,3 +104,21 @@ What Are Good Product Outcomes?
 - Linked to Satisfaction: Outcomes reflect what makes customers satisfied or dissatisfied when trying to achieve a goal.
 - Reveal Unmet or Overserved Needs: Outcomes help us see where customers struggle or where they have more capability than they need.
 ```
+
+## What next?
+
+[Previous: Check Job Statements](01-check-job-statements.md)
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+## Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Jobs-to-Be-Done & Outcomes skill](../../skills/psk-jobs-to-be-done/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.

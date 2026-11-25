@@ -36,6 +36,34 @@ previous_prompt: 03-segment-the-market.md
 interaction: guided-context-capture
 ---
 
+# First Pass Market Sizing
+
+Plan a quick first estimate of your market size using several approaches you can compare.
+
+## Get started
+
+Bring your market definition, chosen segments, available sources, and whether you already have a product in market. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save your sizing approaches, sourced inputs, ranges, and open questions in your analysis or notes.
+
+## Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain one sizing approach and the inputs it needs, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Sketch the sizing logic with named variables and missing inputs. Show how I could research each input without supplying invented numbers." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+TAM is the total market; SAM is the portion you can serve; SOM is the portion you might realistically capture. Explore SOM for an existing product; otherwise return to it after considering solutions. The investment judgment remains yours.
+
+## Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -61,3 +89,21 @@ NOTE: We will continue to iterate on this market sizing; we are looking for a fi
 
 If I have an existing product, we can explore the SOM; if I don’t, we’ll skip it until I have ideated solutions.
 ```
+
+## What next?
+
+[Previous: Segment the Market](03-segment-the-market.md)
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+## Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Market Selection & Sizing skill](../../skills/psk-market-selection-sizing/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.

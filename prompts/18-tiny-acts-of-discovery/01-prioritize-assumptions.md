@@ -29,6 +29,34 @@ next_prompt: 02-design-tiny-act.md
 interaction: guided-context-capture
 ---
 
+# Prioritize Assumptions
+
+Turn opportunities and ideas into clear assumptions, then examine their impact and the evidence you hold.
+
+## Get started
+
+Bring your opportunities, ideas, signals, and your first guess at the assumption behind each. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save your assumptions, your impact and certainty judgments, and the priority order you choose.
+
+## Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me state one assumption and explain the evidence behind my certainty, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Use a fictional assumption to demonstrate impact and certainty. Then ask me to judge my own items rather than scoring or sorting them for me." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Certainty depends on the evidence you actually have. You rate and order the assumptions; AI challenges the reasoning.
+
+## Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -59,3 +87,19 @@ Task:
 
 Constraints: do not assign my scores or sort the backlog. The certainty rating is mine, because only I know my evidence. Do not invent signals or confidence I did not give you. Ask one question at a time.
 ```
+
+## What next?
+
+[Next: Design a Tiny Act of Discovery](02-design-tiny-act.md)
+
+## Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Tiny Acts of Discovery skill](../../skills/psk-tiny-acts-discovery/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.

@@ -29,6 +29,34 @@ previous_prompt: 01-prioritize-assumptions.md
 interaction: guided-context-capture
 ---
 
+# Design a Tiny Act of Discovery
+
+Find a fast, inexpensive action that can return a real signal about one assumption.
+
+## Get started
+
+Bring one assumption and a sentence about what you would do differently depending on the answer. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the act you choose, the signal you will look for, and an agreed owner.
+
+## Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me compare one possible action against the learning I need, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Explore a range of small actions for my supplied assumption. Compare the signal, speed, and cost of each, and leave the choice to me." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Choose the smallest useful signal rather than a comprehensive study. An owner and any results must come from real people and action.
+
+## Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -63,3 +91,21 @@ Task:
 
 Constraints: do not pick the act for me, and do not invent results. Bias every suggestion toward speed and low cost over completeness. The goal is a signal, not a report. Ask one question at a time.
 ```
+
+## What next?
+
+[Previous: Prioritize Assumptions](01-prioritize-assumptions.md)
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+## Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Tiny Acts of Discovery skill](../../skills/psk-tiny-acts-discovery/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.

@@ -18,9 +18,35 @@ instructions:
 interaction: guided-context-capture
 ---
 
-**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
+# Pressure-Test Your Customer Storyboard
 
-Draft your six frames first, or sketch the customer, conflict, and resolution to get started. Record your revised story and plan to test it with real customers. Copy the text in the box into your AI chat and replace the bracketed placeholders with your own context.
+Check whether a six-frame customer story explains your hypothesis clearly enough to test with real people.
+
+## Get started
+
+Bring your customer, problem, solution hypothesis, and six draft captions or a screenshot; if you have no draft, describe the character, conflict, and resolution. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the six captions you revise and how you will test the story with real customers.
+
+## Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me develop one frame in my own words, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Illustrate the six-frame method with an unrelated fictional story. Then help me examine my own captions without inventing reactions from my customers." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+A storyboard communicates a hypothesis. Hypothetical scenes and reactions are not evidence that a solution works.
+
+## Copy this prompt
+
+**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying coaching prompt is preserved in the labeled section below.
 
@@ -59,3 +85,19 @@ Then help me plan a test: which real target customers I will show it to, what I 
 
 Constraints: do not invent customer reactions or present the storyboard as proof that the hypothesis works. Keep hypothetical scenes labeled as such. Aim for roughly 20-35 words per caption, allowing 25-40 for the crisis frame. Work one frame at a time and ask one question at a time.
 ```
+
+## What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+## Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Storyboarding skill](../../skills/psk-storyboarding/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.

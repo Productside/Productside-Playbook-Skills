@@ -30,6 +30,34 @@ next_prompt: 03-sharpen-solution-summary.md
 interaction: guided-context-capture
 ---
 
+# Plan an Ideation Session
+
+Prepare to facilitate a brainstorm where people can generate ideas safely before narrowing the options.
+
+## Get started
+
+Bring your scoped How Might We questions, participants, available time and materials, and any facilitation concerns. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the agenda, methods, and facilitation rules you decide to use.
+
+## Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me plan one part of the brainstorm, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Rehearse a difficult facilitation moment with me, such as silence or one person dominating. Explore ways to respond without generating the team's solution ideas." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Build and justify the agenda yourself. The team generates and prioritizes ideas in the actual session.
+
+## Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -61,3 +89,21 @@ Task:
 
 Constraints: do not produce the ideas, that is the team's job in the room. Do not set the agenda for me. Build it with me and make me justify each choice. Ask one question at a time.
 ```
+
+## What next?
+
+[Previous: Scope How Might We Questions](01-scope-how-might-we-questions.md)
+
+[Next: Sharpen a Solution Summary](03-sharpen-solution-summary.md)
+
+## Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Exploring the Solution Space skill](../../skills/psk-exploring-solution-space/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.

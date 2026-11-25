@@ -18,9 +18,35 @@ instructions:
 interaction: guided-context-capture
 ---
 
-**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
+# Check Your Outcome Tree Before Discovery
 
-Draft Section One first. Bring your strategy context and tree, then record revisions and assumptions you will investigate. Copy the text in the box into your AI chat and replace the bracketed placeholders with your own context.
+Check how your intended business result connects to customer progress and the measures you will use to track both.
+
+## Get started
+
+Bring your business context and draft Outcome Tree, including business outcomes, customer outcomes, success measures, and product health measures. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save your revised tree and the assumptions, unsupported targets, and evidence gaps you still need to investigate.
+
+## Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me explain one connection between customer progress and the business result, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Walk me through a fictional outcome tree so I can practice separating business results, customer progress, and product health. Label it as an example." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+A clear tree expresses your reasoning. It does not establish customer needs, baselines, or agreed targets.
+
+## Copy this prompt
+
+**Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying coaching prompt is preserved in the labeled section below.
 
@@ -56,3 +82,19 @@ Have me revise the tree in my own words and record the assumptions and missing m
 
 Constraints: do not invent baselines, targets, or customer evidence. A number without support stays an open entry. Offer a generic example if I am stuck, then ask me to try. Work one item at a time and ask one question at a time.
 ```
+
+## What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+## Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Outcome Tree, Section One skill](../../skills/psk-outcome-tree/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.

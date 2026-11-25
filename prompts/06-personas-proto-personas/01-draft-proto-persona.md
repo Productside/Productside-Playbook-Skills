@@ -51,6 +51,18 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 Your own beliefs still need checking. The prompt's "FROM YOU" label identifies where a line came from; it does not make it evidence. AI-generated quotes are invented examples, never customer findings.
 
+## Your working template
+
+Copy this table into your notes, or paste it into your AI chat with the prompt. Replace the `{{placeholders}}` as you work.
+
+| Name | Bio & Demographics | Quotes |
+|---|---|---|
+| {{name and role}} | {{short backstory and relevant demographics}} | {{quotes}} |
+| **Portrait** | **Desired Outcomes &#124; Goals** | **Needs &#124; Pains** |
+| {{photo or portrait description}} | {{what this person wants to achieve}} | {{needs, frustrations, and barriers}} |
+
+Keep each field short. In a working draft, mark supplied beliefs, research, and AI suggestions separately. Invented quotes are assumptions, never customer evidence.
+
 ## Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.

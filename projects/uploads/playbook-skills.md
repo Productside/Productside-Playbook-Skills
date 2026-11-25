@@ -1,6 +1,6 @@
 # Productside Playbook: full skill references
 
-Source snapshot: `45c8ffdc4b2d3995`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
+Source snapshot: `f3e11a72854b3169`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
 
 Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. Full license: playbook-plays.md, License appendix.
 
@@ -2625,6 +2625,8 @@ Stable identifier: `psk-proto-persona`.
 
 Create a **Productside-style proto-persona** for the person your product is serving.
 
+[Open the working template](playbook-skills.md#psk-proto-persona--template)
+
 This skill is for the **Discover + Investigate** phase, when you need a usable customer profile before you have enough research to call it validated. It helps a Product Manager capture the person behind the segment in a way that is specific enough to guide discovery and prioritization, while staying honest about what is still assumption.
 
 Start with the **primary user persona**. Only after that is coherent should you build the **buyer persona**.
@@ -2960,6 +2962,18 @@ As research progresses:
 - retire fields that turn out to be wrong
 
 #### psk-proto-persona / Template
+
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook's fields and layout; the detailed scaffold below provides additional guidance.
+
+| Name | Bio & Demographics | Quotes |
+|---|---|---|
+| {{name and role}} | {{short backstory and relevant demographics}} | {{quotes}} |
+| **Portrait** | **Desired Outcomes &#124; Goals** | **Needs &#124; Pains** |
+| {{photo or portrait description}} | {{what this person wants to achieve}} | {{needs, frustrations, and barriers}} |
+
+Keep each field short. In a working draft, mark supplied beliefs, research, and AI suggestions separately. Invented quotes are assumptions, never customer evidence.
 
 Use this template to build a **Productside-style proto-persona** for the primary user first, then optionally the buyer.
 
@@ -6013,6 +6027,8 @@ Stable identifier: `psk-positioning-statement`.
 
 Create a **Productside-style Positioning Statement** for your product, service, or brand.
 
+[Open the working template](playbook-skills.md#psk-positioning-statement--template)
+
 This skill is for the **Discover + Define** phase. It is where the PM crosses from investigation into definition. The positioning statement communicates the product's unique value in a way that aligns stakeholders, guides marketing, and filters product decisions.
 
 With a positioning statement, a team can:
@@ -6321,6 +6337,35 @@ After the artifact is complete, offer the user up to three next-step options:
 Present these as options, not as mandatory steps. The user decides what comes next.
 
 #### psk-positioning-statement / Template
+
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook's fields and layout; the detailed scaffold below provides additional guidance.
+
+###### Competitive matrix
+
+**X axis:** {{differentiating factor}}
+
+**Y axis:** {{differentiating factor}}
+
+| | Low X | High X |
+|---|---|---|
+| **High Y** | {{product or alternatives}} | {{product or alternatives}} |
+| **Low Y** | {{product or alternatives}} | {{product or alternatives}} |
+
+###### Positioning statement
+
+| | Your statement |
+|---|---|
+| **For** | {{target customer}} |
+| **Who** | {{statement of opportunity}} |
+| **The** | {{product name}} |
+| **Is a** | {{product category}} |
+| **That** | {{key benefit}} |
+| **Unlike** | {{primary competitive alternative}} |
+| **Our product gives** | {{primary differentiation}} |
+
+Use one persona per statement. Keep benefits and differentiation about customer outcomes. Leave unsupported claims open for checking.
 
 ###### When to Use This
 

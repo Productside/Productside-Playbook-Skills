@@ -36,6 +36,34 @@ next_prompt: 02-build-the-pestel-together.md
 interaction: guided-context-capture
 ---
 
+# Pressure Test the Market
+
+Define the market you want to explore before investing in a detailed analysis.
+
+## Get started
+
+Bring the problem people are trying to solve, who experiences it, and what they do today. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the market definition you agree with in your market analysis or notes.
+
+## Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me describe the market at a useful level of detail, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Help me explore a few possible ways to define this market. Keep unverified possibilities separate from sourced findings, and help me choose what to investigate." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Review the sources behind market claims. Leave missing information open rather than filling it with plausible facts.
+
+## Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -65,3 +93,19 @@ Ask me, one question at a time:
 
 After my answers, attempt to define my market and ask me to confirm if your definition is good or needs iterating. After a definition is locked, pause and ask me if we should move to Prompt #2 – Build the PESTEL together.
 ```
+
+## What next?
+
+[Next: Build the PESTEL together](02-build-the-pestel-together.md)
+
+## Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Market Selection & Sizing skill](../../skills/psk-market-selection-sizing/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.

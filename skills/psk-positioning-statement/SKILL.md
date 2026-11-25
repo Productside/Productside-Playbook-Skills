@@ -27,6 +27,8 @@ scenarios:
 
 Create a **Productside-style Positioning Statement** for your product, service, or brand.
 
+[Open the working template](#template)
+
 This skill is for the **Discover + Define** phase. It is where the PM crosses from investigation into definition. The positioning statement communicates the product's unique value in a way that aligns stakeholders, guides marketing, and filters product decisions.
 
 With a positioning statement, a team can:
@@ -335,6 +337,35 @@ After the artifact is complete, offer the user up to three next-step options:
 Present these as options, not as mandatory steps. The user decides what comes next.
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook's fields and layout; the detailed scaffold below provides additional guidance.
+
+### Competitive matrix
+
+**X axis:** {{differentiating factor}}
+
+**Y axis:** {{differentiating factor}}
+
+| | Low X | High X |
+|---|---|---|
+| **High Y** | {{product or alternatives}} | {{product or alternatives}} |
+| **Low Y** | {{product or alternatives}} | {{product or alternatives}} |
+
+### Positioning statement
+
+| | Your statement |
+|---|---|
+| **For** | {{target customer}} |
+| **Who** | {{statement of opportunity}} |
+| **The** | {{product name}} |
+| **Is a** | {{product category}} |
+| **That** | {{key benefit}} |
+| **Unlike** | {{primary competitive alternative}} |
+| **Our product gives** | {{primary differentiation}} |
+
+Use one persona per statement. Keep benefits and differentiation about customer outcomes. Leave unsupported claims open for checking.
 
 ### When to Use This
 

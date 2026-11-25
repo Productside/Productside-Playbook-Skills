@@ -29,6 +29,34 @@ previous_prompt: 01-define-riskiest-assumption.md
 interaction: guided-context-capture
 ---
 
+# Design a Lean Experiment
+
+Design the smallest test that can return a useful signal about one risky assumption.
+
+## Get started
+
+Bring your chosen assumption, the decision it informs, and what success and failure would look like. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save your test hypothesis, audience, method, measure, time window, and decision rule.
+
+## Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me design one part of the smallest useful test, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Compare a few lightweight test methods for my supplied assumption. Explain their tradeoffs without setting my metric, time window, or decision rule." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+The experiment produces the evidence. You choose the test rules before running it; AI does not invent results.
+
+## Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -61,3 +89,21 @@ Task:
 Constraints: do not set my metric, time window, or decision rule, those are mine. Do not invent results. Every method you suggest must be cheaper and faster than building the real thing. The experiment produces the evidence, you do not. Ask one
 question at a time.
 ```
+
+## What next?
+
+[Previous: Define the Riskiest Assumption](01-define-riskiest-assumption.md)
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+## Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Lo-fi Experimentation skill](../../skills/psk-lofi-experimentation/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.

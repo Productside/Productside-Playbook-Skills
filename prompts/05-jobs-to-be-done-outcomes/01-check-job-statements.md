@@ -28,6 +28,34 @@ next_prompt: 02-check-product-outcomes.md
 interaction: guided-context-capture
 ---
 
+# Check Job Statements
+
+Check that your job statements describe what customers are trying to accomplish, how they want to feel, and how they want others to see them.
+
+## Get started
+
+Bring one customer role, their customer group, and your draft functional, emotional, and social job statements. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the statements you revise and the customer assumptions you still need to investigate.
+
+## Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me revise one job statement, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Use a fictional example to help me distinguish functional, emotional, and social jobs. Then ask me to try a statement for my customer and label any assumptions." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+Keep jobs separate from solutions and success measures. An AI example can teach the format; it cannot establish your customer's actual job.
+
+## Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -76,3 +104,19 @@ It is important to always think beyond functional and include emotional and soci
 
 It is important to NOT include outcomes and solutions in a job-to-be-done statement. If we mix outcomes and solutions into the job statement, we lose clarity and bias our thinking towards a specific product or feature. A clean job statement ensures we stay focused on the customer’s goal, not our assumptions.
 ```
+
+## What next?
+
+[Next: Check Product Outcomes](02-check-product-outcomes.md)
+
+## Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Jobs-to-Be-Done & Outcomes skill](../../skills/psk-jobs-to-be-done/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.

@@ -28,6 +28,34 @@ instructions:
 interaction: guided-context-capture
 ---
 
+# Rehearse a Prioritization Session
+
+Prepare to facilitate a session where stakeholders compare possible outputs by customer value and delivery cost.
+
+## Get started
+
+Bring your candidate outputs, customer outcomes, participants including people who understand cost, and your proposed medium-value, medium-cost reference item. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save your facilitation plan and questions before the session; afterward, record the ranking the group actually agrees to.
+
+## Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me practice one part of facilitating the comparison, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Rehearse a difficult moment in the session, such as a senior person insisting on a feature. Help me facilitate without scoring or ranking our real items." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+The group makes the ranking with real evidence and cost input. A rehearsal cannot establish customer value, cost, or team agreement.
+
+## Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -62,3 +90,19 @@ Constraints: do not rank, plot, or score my features, and do not pick the top it
 evidence. Do not invent customer value or cost numbers. Keep me focused on
 facilitating a relative ranking people believe in. Ask one question at a time.
 ```
+
+## What next?
+
+Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
+
+## Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Output Prioritization skill](../../skills/psk-output-prioritization/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.

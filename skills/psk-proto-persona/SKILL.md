@@ -28,6 +28,8 @@ scenarios:
 
 Create a **Productside-style proto-persona** for the person your product is serving.
 
+[Open the working template](#template)
+
 This skill is for the **Discover + Investigate** phase, when you need a usable customer profile before you have enough research to call it validated. It helps a Product Manager capture the person behind the segment in a way that is specific enough to guide discovery and prioritization, while staying honest about what is still assumption.
 
 Start with the **primary user persona**. Only after that is coherent should you build the **buyer persona**.
@@ -363,6 +365,18 @@ As research progresses:
 - retire fields that turn out to be wrong
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook's fields and layout; the detailed scaffold below provides additional guidance.
+
+| Name | Bio & Demographics | Quotes |
+|---|---|---|
+| {{name and role}} | {{short backstory and relevant demographics}} | {{quotes}} |
+| **Portrait** | **Desired Outcomes &#124; Goals** | **Needs &#124; Pains** |
+| {{photo or portrait description}} | {{what this person wants to achieve}} | {{needs, frustrations, and barriers}} |
+
+Keep each field short. In a working draft, mark supplied beliefs, research, and AI suggestions separately. Invented quotes are assumptions, never customer evidence.
 
 Use this template to build a **Productside-style proto-persona** for the primary user first, then optionally the buyer.
 

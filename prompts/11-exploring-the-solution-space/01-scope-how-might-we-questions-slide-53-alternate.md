@@ -32,6 +32,34 @@ alternate_of: 01-scope-how-might-we-questions.md
 interaction: guided-context-capture
 ---
 
+# Scope How Might We Questions
+
+This is the alternate source-slide version of the How Might We prompt. It helps you scope a question for a solution brainstorm.
+
+## Get started
+
+Bring your validated problem statement, the customer it affects, the outcome it blocks, and any draft How Might We questions. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+
+1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
+2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
+3. Send it and work through the responses. Save the questions you choose to bring into your brainstorm.
+
+## Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me adjust the scope of one How Might We question, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Explore different ways to phrase a How Might We question around my supplied problem. Help me hear which possibilities each wording opens without inventing a new problem." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+A useful question makes room for ideas without hiding a preferred solution inside the wording.
+
+## Copy this prompt
+
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
 
 ```text
@@ -65,3 +93,21 @@ Task, one question at a time:
 
 Constraints: Do not invent a problem statement I did not give you. A good HMW opens the space without choosing what goes in it. Ask one question at a time.
 ```
+
+## What next?
+
+Use [the main How Might We prompt](01-scope-how-might-we-questions.md) for the standard sequence. This alternate is available for comparison; you do not need to run both.
+
+[Next: Plan an Ideation Session](02-plan-ideation-session.md)
+
+## Want help with this whole Play?
+
+A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
+
+[Open the Exploring the Solution Space skill](../../skills/psk-exploring-solution-space/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+
+If GitHub asks you to sign in, use an account with access to this project.
+
+[Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
+
+Instructions checked November 25, 2026.

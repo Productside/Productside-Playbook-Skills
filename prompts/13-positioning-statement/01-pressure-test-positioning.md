@@ -58,6 +58,35 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 You supply the first draft and decide which revisions hold up. Check any competitor claims AI adds before relying on them. A polished sentence is not proof that customers care.
 
+## Your working template
+
+Copy this table into your notes, or paste it into your AI chat with the prompt. Replace the `{{placeholders}}` as you work.
+
+### Competitive matrix
+
+**X axis:** {{differentiating factor}}
+
+**Y axis:** {{differentiating factor}}
+
+| | Low X | High X |
+|---|---|---|
+| **High Y** | {{product or alternatives}} | {{product or alternatives}} |
+| **Low Y** | {{product or alternatives}} | {{product or alternatives}} |
+
+### Positioning statement
+
+| | Your statement |
+|---|---|
+| **For** | {{target customer}} |
+| **Who** | {{statement of opportunity}} |
+| **The** | {{product name}} |
+| **Is a** | {{product category}} |
+| **That** | {{key benefit}} |
+| **Unlike** | {{primary competitive alternative}} |
+| **Our product gives** | {{primary differentiation}} |
+
+Use one persona per statement. Keep benefits and differentiation about customer outcomes. Leave unsupported claims open for checking.
+
 ## Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
