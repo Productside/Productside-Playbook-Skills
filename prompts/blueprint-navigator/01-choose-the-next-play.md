@@ -58,9 +58,12 @@ Constraints: do not invent customer learning or treat my assumptions as validate
 
 ## Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Blueprint navigator
 
 | Your next decision | |
 |---|---|
@@ -81,6 +84,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | Environment Adaptive | {{verdict}} | {{evidence and fix}} |
 | Dynamic Interactivity | {{verdict}} | {{evidence and fix}} |
 | Ruthlessly Distilled | {{verdict}} | {{evidence and fix}} |
+```
 
 Library-authored worksheet based on the Blueprint and its five principles; the Playbook does not provide a blank navigator canvas. Use only the part you need.
 

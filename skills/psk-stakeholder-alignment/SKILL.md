@@ -26,7 +26,7 @@ scenarios:
 
 Build a **complete stakeholder map** before discovery begins.
 
-[Open the working template](#template)
+[Open the working template](#output-template)
 
 This skill is for the **Context** phase, the second play in the Productside Playbook. It helps a Product Manager identify every person who affects or is affected by their initiative, rate each one by interest and influence, and assign engagement strategies that are specific enough to act on.
 
@@ -143,7 +143,7 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ## Application
 
-Use [Template](#template) for the full scaffold.
+Use [Output Template](#output-template) for the full scaffold.
 
 
 ### If the PM Brings a Draft
@@ -223,11 +223,14 @@ Three things to capture before closing the map:
 
 **Political dynamics:** Relationships between stakeholders that create complexity. For example: two stakeholders who have a history of conflict, or a senior stakeholder whose opinion a key influencer defers to entirely.
 
-## Template
+## Output Template
 
-### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Stakeholder Alignment
 
 ### Roles and responsibilities
 
@@ -244,101 +247,11 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | **Low Power** | {{stakeholders}} | {{stakeholders}} |
 
 **Notes:** {{engagement actions, observations, and unknowns}}
-
-Power means influence over this initiative. Add rows for the people involved. You place them using observed interest and influence; AI does not rate real people for you.
-
-Use this template to build a **Productside-style stakeholder map** before discovery begins.
-
-If some stakeholders are not yet identified, note that in the Risks and Gaps section rather than leaving the table sparse. A complete map with unknowns flagged is more useful than a partial map that looks tidy.
-
-### When to Use This
-
-Use this during the Context phase, before empathy interviews or discovery work begins. The stakeholder map tells you who to involve, who to brief, and who to watch.
-
-### Template
-
-```markdown
-# Stakeholder Alignment
-
-## Context
-
-- Initiative / product: [name]
-- PM: [name]
-- Date: [date]
-
----
-
-## Stakeholder Table
-
-| Name | Role / Team | Interest in This Initiative | Influence | Sentiment |
-|---|---|---|---|---|
-| | | | High / Medium / Low | Supportive / Neutral / Skeptical / Unknown |
-| | | | High / Medium / Low | Supportive / Neutral / Skeptical / Unknown |
-| | | | High / Medium / Low | Supportive / Neutral / Skeptical / Unknown |
-| | | | High / Medium / Low | Supportive / Neutral / Skeptical / Unknown |
-| | | | High / Medium / Low | Supportive / Neutral / Skeptical / Unknown |
-| | | | High / Medium / Low | Supportive / Neutral / Skeptical / Unknown |
-| | | | High / Medium / Low | Supportive / Neutral / Skeptical / Unknown |
-| | | | High / Medium / Low | Supportive / Neutral / Skeptical / Unknown |
-
-> Aim for at least 6-10 stakeholders. Include skeptics and potential blockers, not just supporters.
-
----
-
-## Interest / Influence Matrix
-
-### Manage Closely (High Influence, High Interest)
-[List names]
-- Engagement: [frequency and format - e.g., "weekly 1:1, shared decision log, involved in key trade-off discussions"]
-
-### Keep Satisfied (High Influence, Low Interest)
-[List names]
-- Engagement: [frequency and format - e.g., "monthly executive brief, flagged when decisions affect scope or budget"]
-
-### Keep Informed (Low Influence, High Interest)
-[List names]
-- Engagement: [frequency and format - e.g., "biweekly async update via shared doc or Slack, invited to demos"]
-
-### Monitor (Low Influence, Low Interest)
-[List names]
-- Engagement: [frequency and format - e.g., "quarterly check-in, notified of major milestones only"]
-
----
-
-## Risks and Gaps
-
-### Missing stakeholders
-[Anyone who should be here but is not yet identified]
-
-### Potential blockers
-[Stakeholders who could slow or stop progress if not engaged early]
-
-### Political dynamics
-[Relationships between stakeholders that could affect how you engage them]
-
----
-
-> **Quality checks**
-> - Does the stakeholder table include skeptics and blockers, not just supporters?
-> - Is "influence" based on actual power over this initiative, not just seniority?
-> - Are engagement strategies specific enough to act on (cadence, format, content)?
-> - Is the map distinguishing stakeholders from customers? Customers belong in the persona play, not here.
-> - Have you checked across legal, finance, sales, marketing, operations, and executive functions - not just engineering?
-
-> **Capacity notes**
-> - Interest description: aim for one clear sentence per stakeholder (10-15 words)
-> - Engagement strategy: one to two sentences per quadrant
-> - Name field: 4 words maximum
-> - Role / Team field: 6 words maximum
 ```
 
-### Usage Guidance
-
-- Build this map before empathy interviews begin.
-- Rate influence based on actual power over this initiative, not title alone.
-- Keep stakeholders and customers separate. Customers who use the product belong in psk-proto-persona.
-- Revisit this map at each major phase boundary (after framing, after discovery, before launch).
-- A map with no skeptics or blockers should be treated as incomplete, not as good news.
+- Power means influence over this initiative. Add rows for the people involved. You place them using observed interest and influence; AI does not rate real people for you.
+- Use real names or known roles. Record evidence for interest and influence, relevant gaps or blockers, and communication needs. Add rows for the people involved; do not invent stakeholders or assign ratings on their behalf.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
 
 ## Examples
 

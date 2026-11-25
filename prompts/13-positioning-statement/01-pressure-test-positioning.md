@@ -89,9 +89,12 @@ Constraints: do not invent a persona, segment, or customer evidence I did not gi
 
 ## Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy this table into your notes, or paste it into your AI chat with the prompt. Replace the `{{placeholders}}` as you work.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Positioning Statement
 
 ### Competitive matrix
 
@@ -115,8 +118,9 @@ Copy this table into your notes, or paste it into your AI chat with the prompt. 
 | **That** | {{key benefit}} |
 | **Unlike** | {{primary competitive alternative}} |
 | **Our product gives** | {{primary differentiation}} |
+```
 
-Use one persona per statement. Keep benefits and differentiation about customer outcomes. Leave unsupported claims open for checking.
+Use one persona per statement. Include the competitive matrix only when supplied or requested.
 
 ## Optional tips (library-added)
 

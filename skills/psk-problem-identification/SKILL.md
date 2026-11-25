@@ -26,7 +26,7 @@ scenarios:
 
 Create a **Productside-style Problem Identification artifact** from customer research.
 
-[Open the working template](#template)
+[Open the working template](#output-template)
 
 This skill helps a Product Manager turn customer understanding into a compact working surface:
 
@@ -128,7 +128,7 @@ That means the default output must be:
 
 Do not generate mini-essays for fields that behave like notes.
 
-See [Template and capacity guidance](#template) for the real canonical budgets.
+See [Template and capacity guidance](#output-template) for the real canonical budgets.
 
 ### How AI Supports This Play
 
@@ -158,34 +158,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ## Application
 
-Use [Template](#template) for the scaffold.
+Use [Output Template](#output-template) for the scaffold.
 
 
-### Required Output Convention
-
-Default to a **clean, paste-ready artifact**.
-
-That means:
-
-- fill every expected slot in the template
-- jobs, pains, and gains should be short enough for sticky-note or small-cell use
-- quotes should be short enough to fit the playbook cells
-- problem statements should fit the canonical carrying capacity
-- explanation belongs below the artifact, not inside the fields
-
-For the default output, produce exactly:
-
-- 4 customer jobs
-- 4 pains
-- 4 gains
-- up to 6 empathy interview quotes, **real quotes only**
-- 6 candidate problem statements
-
-Do not silently reduce those counts because a shorter list feels more elegant. The one exception is quotes: never invent a quote to fill a slot. If the research supplies fewer than six, fill the rest with `[needs a real quote]`.
-
-Append `[CAUSE TO VALIDATE]` to any candidate problem whose root cause is not yet backed by evidence.
-
-If the user wants extended reasoning, add it after a fully completed artifact in a short trailing note.
 
 ### Step 1: Start from Customer Evidence
 
@@ -305,11 +280,14 @@ Do not add a notes section at all unless:
 - the user asks for it, or
 - the artifact is already fully complete
 
-## Template
+## Output Template
 
-### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Problem Identification
 
 **Customer:** {{persona or role}}
 
@@ -321,86 +299,11 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 |---|---|
 | {{your explanation of the underlying cause}} | {{real quote and its source}} |
 | {{your explanation of the underlying cause}} | {{real quote and its source}} |
-
-The table translates the Playbook's customer circle into labeled fields. You diagnose the causes; mark guesses for validation and leave missing quotes unfilled.
-
-Use this template to build a **Productside-style Problem Identification artifact** from customer research.
-
-Most fields in this play are small. Keep entries compact and paste-ready.
-
-### Template
-
-```markdown
-# Problem Identification
-
-## Product Context
-- Product or service:
-- Target persona:
-- Research source:
-
-## Customer Jobs
-- Job 1:
-- Job 2:
-- Job 3:
-- Job 4:
-
-> Quality check: Keep jobs short and concrete. Most should fit in a sticky-note-sized field.
-> Completion rule: Fill all 4.
-
-## Pains
-- Pain 1:
-- Pain 2:
-- Pain 3:
-- Pain 4:
-
-> Quality check: These are obstacles, risks, frustrations, or negative experiences. Keep them compact.
-> Completion rule: Fill all 4.
-
-## Gains
-- Gain 1:
-- Gain 2:
-- Gain 3:
-- Gain 4:
-
-> Quality check: Gains are positive outcomes the customer wants, not just the absence of pains.
-> Completion rule: Fill all 4.
-
-## Empathy Interview Quotes
-- Quote 1:
-- Quote 2:
-- Quote 3:
-- Quote 4:
-- Quote 5:
-- Quote 6:
-
-> Quality check: Every quote was actually said by a customer and is short enough to fit the template.
-> Completion rule: Real quotes only. Mark any unfilled slot `[needs a real quote]`. Never invent one.
-
-## Candidate Problems
-- Problem 1: [Problem] gets in the way of achieving [Outcome] for [Persona].
-- Problem 2: [Problem] gets in the way of achieving [Outcome] for [Persona].
-- Problem 3: [Problem] gets in the way of achieving [Outcome] for [Persona].
-- Problem 4: [Problem] gets in the way of achieving [Outcome] for [Persona].
-- Problem 5: [Problem] gets in the way of achieving [Outcome] for [Persona].
-- Problem 6: [Problem] gets in the way of achieving [Outcome] for [Persona].
-
-> Quality check: Keep each candidate short enough to paste directly into the playbook field. Do not add explanation inside the statement.
-> Quality check: Is each [Problem] a root cause, not a pain reworded and not a missing feature?
-> Evidence check: Append `[CAUSE TO VALIDATE]` to any candidate whose cause is not yet backed by evidence.
-> Completion rule: Fill all 6.
-
-## What To Pressure-Test Next
-- Which problem feels strongest?
-- Which problem feels weakest?
-- What evidence gap still matters?
 ```
 
-### Usage Guidance
-
-- Do not turn jobs, pains, gains, or problems into paragraphs.
-- If the user wants explanation, add it after the artifact.
-- Respect the canonical template capacity in [Template and capacity guidance](#template).
-- Do not add the `What To Pressure-Test Next` section unless the artifact is already fully complete.
+- The table translates the Playbook's customer circle into labeled fields. You diagnose the causes; mark guesses for validation and leave missing quotes unfilled.
+- Default to four jobs, four pains, four gains, up to six real quotes, and six candidate problems. Add rows as needed; leave evidence gaps visible rather than inventing entries. Use [needs a real quote] for missing quotes and [CAUSE TO VALIDATE] for unsupported root causes.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
 
 ## Examples
 

@@ -52,9 +52,12 @@ Constraints: do not invent people, relationships, sentiment, or evidence. Do not
 
 ## Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Stakeholder Alignment
 
 ### Roles and responsibilities
 
@@ -71,6 +74,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | **Low Power** | {{stakeholders}} | {{stakeholders}} |
 
 **Notes:** {{engagement actions, observations, and unknowns}}
+```
 
 Power means influence over this initiative. Add rows for the people involved. You place them using observed interest and influence; AI does not rate real people for you.
 

@@ -236,7 +236,9 @@ def build():
         guided = re.search(r"### Guided Mode\n(.*?)\n## Application", text, re.S)
         if not guided or guided.group(1).strip() != capture:
             raise ValueError(f"{play_id} does not match the shared guided capture contract")
-        for heading in ["## Template\n", "## Examples\n"]:
+        if not any(heading in text for heading in ("## Template\n", "## Output Template\n")):
+            raise ValueError(f"{play_id} is missing its embedded template")
+        for heading in ["## Examples\n"]:
             if heading not in text:
                 raise ValueError(f"{play_id} is missing its embedded {heading.strip('# ').strip()}")
         register(folder / "SKILL.md", SKILLS, f"{play_id} / Instructions")
@@ -292,8 +294,8 @@ def build():
 
             def resolve(match):
                 label, target = match.groups()
-                if target in ("#template", "#examples", "#application", "#blueprint-reference"):
-                    part = {"#template": "Template", "#examples": "Examples"}.get(target, "Instructions")
+                if target in ("#template", "#output-template", "#examples", "#application", "#blueprint-reference"):
+                    part = {"#template": "Template", "#output-template": "Template", "#examples": "Examples"}.get(target, "Instructions")
                     return link(SKILLS, f"{path.parent.name} / {part}", label)
                 if target.startswith(("https://", "http://", "mailto:", "#")):
                     return match.group(0)
@@ -308,8 +310,10 @@ def build():
                 raise ValueError(f"Unmapped reference in {path.relative_to(ROOT)}: {target}")
 
             line = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", resolve, line)
-            if path.name == "SKILL.md" and line in ("## Template", "## Examples"):
-                output.append(f"#### {path.parent.name} / {line[3:]}")
+            if path.name == "SKILL.md" and line in ("## Template", "## Output Template", "## Examples"):
+                # Keep the shared kit's existing template destinations stable.
+                part = "Template" if line == "## Output Template" else line[3:]
+                output.append(f"#### {path.parent.name} / {part}")
                 continue
             heading = re.match(r"^(#{1,6}) (.*)", line)
             if heading:

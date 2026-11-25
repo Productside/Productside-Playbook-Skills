@@ -1,6 +1,6 @@
 # Productside Playbook: coaching prompts
 
-Source snapshot: `45444688cbf2b060`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
+Source snapshot: `1e9026d35a91acc9`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
 
 Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. Full license: playbook-plays.md, License appendix.
 
@@ -111,9 +111,12 @@ Constraints: do not invent customer learning or treat my assumptions as validate
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Blueprint navigator
 
 | Your next decision | |
 |---|---|
@@ -125,7 +128,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | **Next Play** | {{Play you choose}} |
 | **Question it should answer** | {{learning or decision needed}} |
 
-###### If you are auditing a decision
+### If you are auditing a decision
 
 | Principle | Holds, at risk, or violated? | Evidence and smallest fix |
 |---|---|---|
@@ -134,6 +137,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | Environment Adaptive | {{verdict}} | {{evidence and fix}} |
 | Dynamic Interactivity | {{verdict}} | {{evidence and fix}} |
 | Ruthlessly Distilled | {{verdict}} | {{evidence and fix}} |
+```
 
 Library-authored worksheet based on the Blueprint and its five principles; the Playbook does not provide a blank navigator canvas. Use only the part you need.
 
@@ -240,11 +244,14 @@ Constraints: do not answer for my sponsor, invent targets, fill the agreed-outco
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Discussion
+# Outcome & Strategy Discussion
+
+### Discussion
 
 | Question | Notes from the sponsor conversation |
 |---|---|
@@ -262,6 +269,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | Product Outcome | Product Outcome |
 |---|---|
 | {{customer outcome}} | {{customer outcome}} |
+```
 
 Before the real discussion, record questions to ask. Fill agreed outcomes and actions only after the sponsor conversation; rehearsal is not alignment.
 
@@ -365,18 +373,21 @@ Constraints: do not invent people, relationships, sentiment, or evidence. Do not
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Roles and responsibilities
+# Stakeholder Alignment
+
+### Roles and responsibilities
 
 | Name/Role | Department | Why are they a stakeholder? |
 |---|---|---|
 | {{name and role}} | {{department}} | {{stake in the decision}} |
 | {{name and role}} | {{department}} | {{stake in the decision}} |
 
-###### Chart your stakeholder
+### Chart your stakeholder
 
 | | Low Interest | High Interest |
 |---|---|---|
@@ -384,6 +395,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | **Low Power** | {{stakeholders}} | {{stakeholders}} |
 
 **Notes:** {{engagement actions, observations, and unknowns}}
+```
 
 Power means influence over this initiative. Add rows for the people involved. You place them using observed interest and influence; AI does not rate real people for you.
 
@@ -488,9 +500,12 @@ Constraints: do not invent baselines, targets, or customer evidence. A number wi
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Outcome Tree (Sections One and Two)
 
 | Problem Statement | Solution Summary |
 |---|---|
@@ -507,6 +522,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | {{customer behavior showing progress}} | {{customer behavior showing progress}} |
 
 **Product Health Metrics:** {{operational measures}}
+```
 
 Use the same tree for Sections One and Two. Leave the problem and solution open when not yet defined. On review, change entries only in light of real evidence; add outcome branches as needed.
 
@@ -658,9 +674,12 @@ After my answers, attempt to define my market and ask me to confirm if your defi
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Market Selection & Sizing
 
 | Market Selection | Total Addressable Market (TAM) |
 |---|---|
@@ -671,7 +690,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | **1:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
 | **2:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
 
-###### External forces to investigate
+### External forces to investigate
 
 | PESTEL force | Relevant finding or question | Source |
 |---|---|---|
@@ -681,6 +700,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | Technological | {{finding or open question}} | {{source}} |
 | Environmental | {{finding or open question}} | {{source}} |
 | Legal | {{finding or open question}} | {{source}} |
+```
 
 The PESTEL table is a companion worksheet for the Playbook's AI exercise. Source every sizing input, keep units consistent, and defer SOM for a new product until solutions have been considered.
 
@@ -824,9 +844,12 @@ By the end, you should deliver me a summary of a PESTEL analysis of my market, c
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Market Selection & Sizing
 
 | Market Selection | Total Addressable Market (TAM) |
 |---|---|
@@ -837,7 +860,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | **1:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
 | **2:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
 
-###### External forces to investigate
+### External forces to investigate
 
 | PESTEL force | Relevant finding or question | Source |
 |---|---|---|
@@ -847,6 +870,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | Technological | {{finding or open question}} | {{source}} |
 | Environmental | {{finding or open question}} | {{source}} |
 | Legal | {{finding or open question}} | {{source}} |
+```
 
 The PESTEL table is a companion worksheet for the Playbook's AI exercise. Source every sizing input, keep units consistent, and defer SOM for a new product until solutions have been considered.
 
@@ -994,9 +1018,12 @@ Suggest two high-potential segments I can explore for opportunities. High-potent
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Market Selection & Sizing
 
 | Market Selection | Total Addressable Market (TAM) |
 |---|---|
@@ -1007,7 +1034,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | **1:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
 | **2:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
 
-###### External forces to investigate
+### External forces to investigate
 
 | PESTEL force | Relevant finding or question | Source |
 |---|---|---|
@@ -1017,6 +1044,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | Technological | {{finding or open question}} | {{source}} |
 | Environmental | {{finding or open question}} | {{source}} |
 | Legal | {{finding or open question}} | {{source}} |
+```
 
 The PESTEL table is a companion worksheet for the Playbook's AI exercise. Source every sizing input, keep units consistent, and defer SOM for a new product until solutions have been considered.
 
@@ -1161,9 +1189,12 @@ If I have an existing product, we can explore the SOM; if I don’t, we’ll ski
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Market Selection & Sizing
 
 | Market Selection | Total Addressable Market (TAM) |
 |---|---|
@@ -1174,7 +1205,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | **1:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
 | **2:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
 
-###### External forces to investigate
+### External forces to investigate
 
 | PESTEL force | Relevant finding or question | Source |
 |---|---|---|
@@ -1184,6 +1215,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | Technological | {{finding or open question}} | {{source}} |
 | Environmental | {{finding or open question}} | {{source}} |
 | Legal | {{finding or open question}} | {{source}} |
+```
 
 The PESTEL table is a companion worksheet for the Playbook's AI exercise. Source every sizing input, keep units consistent, and defer SOM for a new product until solutions have been considered.
 
@@ -1342,15 +1374,19 @@ It is important to NOT include outcomes and solutions in a job-to-be-done statem
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Jobs-to-Be-Done & Outcomes
 
 | Job Statement | Persona | Product Outcome & Context |
 |---|---|---|
 | {{functional job: action verb and object}} | {{customer role}} | {{direction, metric, and context}} |
 | {{emotional job: feel an emotion when something happens}} | {{customer role}} | {{direction, metric, and context}} |
 | {{social job: seen a certain way by someone}} | {{customer role}} | {{direction, metric, and context}} |
+```
 
 Add rows as needed. Keep jobs separate from outcomes and solutions. You can draft jobs now and return to outcomes after customer research.
 
@@ -1499,15 +1535,19 @@ What Are Good Product Outcomes?
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Jobs-to-Be-Done & Outcomes
 
 | Job Statement | Persona | Product Outcome & Context |
 |---|---|---|
 | {{functional job: action verb and object}} | {{customer role}} | {{direction, metric, and context}} |
 | {{emotional job: feel an emotion when something happens}} | {{customer role}} | {{direction, metric, and context}} |
 | {{social job: seen a certain way by someone}} | {{customer role}} | {{direction, metric, and context}} |
+```
 
 Add rows as needed. Keep jobs separate from outcomes and solutions. You can draft jobs now and return to outcomes after customer research.
 
@@ -1648,17 +1688,21 @@ Constraints: Do not present any of you suggestions as fact. Keep every field tag
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy this table into your notes, or paste it into your AI chat with the prompt. Replace the `{{placeholders}}` as you work.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Persona
 
 | Name | Bio & Demographics | Quotes |
 |---|---|---|
 | {{name and role}} | {{short backstory and relevant demographics}} | {{quotes}} |
-| **Portrait** | **Desired Outcomes &#124; Goals** | **Needs &#124; Pains** |
+| **Portrait** | **Desired Outcomes \| Goals** | **Needs \| Pains** |
 | {{photo or portrait description}} | {{what this person wants to achieve}} | {{needs, frustrations, and barriers}} |
+```
 
-Keep each field short. In a working draft, mark supplied beliefs, research, and AI suggestions separately. Invented quotes are assumptions, never customer evidence.
+Keep working-draft provenance tags. Invented quotes are assumptions, never customer evidence.
 
 ##### Optional tips (library-added)
 
@@ -1786,17 +1830,21 @@ Constraints: your suggestions may sharpen wording, structure, and emphasis, but 
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy this table into your notes, or paste it into your AI chat with the prompt. Replace the `{{placeholders}}` as you work.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Persona
 
 | Name | Bio & Demographics | Quotes |
 |---|---|---|
 | {{name and role}} | {{short backstory and relevant demographics}} | {{quotes}} |
-| **Portrait** | **Desired Outcomes &#124; Goals** | **Needs &#124; Pains** |
+| **Portrait** | **Desired Outcomes \| Goals** | **Needs \| Pains** |
 | {{photo or portrait description}} | {{what this person wants to achieve}} | {{needs, frustrations, and barriers}} |
+```
 
-Keep each field short. In a working draft, mark supplied beliefs, research, and AI suggestions separately. Invented quotes are assumptions, never customer evidence.
+Use only research-supported content. Keep working-draft provenance tags, and label invented quotes as assumptions rather than customer evidence.
 
 ##### Optional tips (library-added)
 
@@ -1932,11 +1980,14 @@ Constraints: do not write my questions for me. But offer some examples of open-e
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Prepare your questions
+# Empathy Interviews
+
+### Prepare your questions
 
 | Interview preparation | Your question |
 |---|---|
@@ -1946,13 +1997,14 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | What they have tried | {{open-ended question}} |
 | What works and what remains difficult | {{open-ended question}} |
 
-###### Document your findings
+### Document your findings
 
 | Jobs-to-Be-Done | Desired Outcomes |
 |---|---|
 | {{jobs from real interview notes}} | {{outcomes from real interview notes}} |
 | **Problems** | **Feels/Appears** |
 | {{problems from real interview notes}} | {{observed or reported feelings and behavior}} |
+```
 
 Prepare your own questions. Fill findings from real interviews only; leave that section blank during simulated practice.
 
@@ -2085,11 +2137,14 @@ Constraints: These are practice situations, not data, and nothing here goes in m
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Prepare your questions
+# Empathy Interviews
+
+### Prepare your questions
 
 | Interview preparation | Your question |
 |---|---|
@@ -2099,13 +2154,14 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | What they have tried | {{open-ended question}} |
 | What works and what remains difficult | {{open-ended question}} |
 
-###### Document your findings
+### Document your findings
 
 | Jobs-to-Be-Done | Desired Outcomes |
 |---|---|
 | {{jobs from real interview notes}} | {{outcomes from real interview notes}} |
 | **Problems** | **Feels/Appears** |
 | {{problems from real interview notes}} | {{observed or reported feelings and behavior}} |
+```
 
 Prepare your own questions. Fill findings from real interviews only; leave that section blank during simulated practice.
 
@@ -2256,11 +2312,14 @@ question at a time. Keep me encouraged; this is a skill I am building.
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Group your observations
+# Affinity Mapping
+
+### Group your observations
 
 | Group 1 | Group 2 |
 |---|---|
@@ -2273,6 +2332,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | **1** | {{insight supported by the observations}} |
 | **2** | {{insight supported by the observations}} |
 | **3** | {{insight supported by the observations}} |
+```
 
 Make as many groups as the research needs. You group the observations, name the themes, and draw the insights; AI coaches the method.
 
@@ -2415,9 +2475,12 @@ hypothesis until my evidence backs it. Keep me in the problem space, not solutio
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Problem Identification
 
 **Customer:** {{persona or role}}
 
@@ -2429,6 +2492,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 |---|---|
 | {{your explanation of the underlying cause}} | {{real quote and its source}} |
 | {{your explanation of the underlying cause}} | {{real quote and its source}} |
+```
 
 The table translates the Playbook's customer circle into labeled fields. You diagnose the causes; mark guesses for validation and leave missing quotes unfilled.
 
@@ -2539,11 +2603,14 @@ Constraints: do not invent root causes, quotes, emotions, or validation. Do not 
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Problem framing
+# Framing the Problem
+
+### Problem framing
 
 | | Customer perspective |
 |---|---|
@@ -2556,6 +2623,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | Context and Constraints | Final Problem Statement |
 |---|---|
 | {{conditions surrounding the problem}} | {{concise statement combining the five stems}} |
+```
 
 Keep causes and emotions tied to research. Mark unsupported explanations as assumptions, and keep solution ideas out of the problem frame.
 
@@ -2701,11 +2769,14 @@ Constraints: Do not invent a problem statement I did not give you. A good HMW op
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Session parameters
+# Exploring the Solution Space
+
+### Session parameters
 
 | | |
 |---|---|
@@ -2714,7 +2785,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | **Session Resources Needed** | {{time, space, and materials}} |
 | **Notes** | {{facilitation rules and open questions}} |
 
-###### Method selection
+### Method selection
 
 | Generating Ideas | Prioritizing Ideas | Testing |
 |---|---|---|
@@ -2723,6 +2794,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 **How Might We?** {{question grounded in the problem}}
 
 **Solution prioritized by the team:** {{solution and why the team chose it}}
+```
 
 The table condenses the Playbook's method-selection checklist. Prepare and rehearse here; the team generates and prioritizes ideas in the real session.
 
@@ -2862,11 +2934,14 @@ Constraints: Do not invent a problem statement I did not give you. A good HMW op
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Session parameters
+# Exploring the Solution Space
+
+### Session parameters
 
 | | |
 |---|---|
@@ -2875,7 +2950,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | **Session Resources Needed** | {{time, space, and materials}} |
 | **Notes** | {{facilitation rules and open questions}} |
 
-###### Method selection
+### Method selection
 
 | Generating Ideas | Prioritizing Ideas | Testing |
 |---|---|---|
@@ -2884,6 +2959,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 **How Might We?** {{question grounded in the problem}}
 
 **Solution prioritized by the team:** {{solution and why the team chose it}}
+```
 
 The table condenses the Playbook's method-selection checklist. Prepare and rehearse here; the team generates and prioritizes ideas in the real session.
 
@@ -3017,11 +3093,14 @@ Constraints: do not produce the ideas, that is the team's job in the room. Do no
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Session parameters
+# Exploring the Solution Space
+
+### Session parameters
 
 | | |
 |---|---|
@@ -3030,7 +3109,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | **Session Resources Needed** | {{time, space, and materials}} |
 | **Notes** | {{facilitation rules and open questions}} |
 
-###### Method selection
+### Method selection
 
 | Generating Ideas | Prioritizing Ideas | Testing |
 |---|---|---|
@@ -3039,6 +3118,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 **How Might We?** {{question grounded in the problem}}
 
 **Solution prioritized by the team:** {{solution and why the team chose it}}
+```
 
 The table condenses the Playbook's method-selection checklist. Prepare and rehearse here; the team generates and prioritizes ideas in the real session.
 
@@ -3181,13 +3261,14 @@ question at a time.
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-For your solution summary, also capture **Benefits:** {{customer and business benefits}}, **Risks:** {{risks you identify}}, and **Value:** {{how customer value supports the business}}.
+# Exploring the Solution Space
 
-###### Session parameters
+### Session parameters
 
 | | |
 |---|---|
@@ -3196,7 +3277,7 @@ For your solution summary, also capture **Benefits:** {{customer and business be
 | **Session Resources Needed** | {{time, space, and materials}} |
 | **Notes** | {{facilitation rules and open questions}} |
 
-###### Method selection
+### Method selection
 
 | Generating Ideas | Prioritizing Ideas | Testing |
 |---|---|---|
@@ -3205,8 +3286,11 @@ For your solution summary, also capture **Benefits:** {{customer and business be
 **How Might We?** {{question grounded in the problem}}
 
 **Solution prioritized by the team:** {{solution and why the team chose it}}
+```
 
 The table condenses the Playbook's method-selection checklist. Prepare and rehearse here; the team generates and prioritizes ideas in the real session.
+
+For your solution summary, also capture **Benefits:** {{customer and business benefits}}, **Risks:** {{risks you identify}}, and **Value:** {{how customer value supports the business}}.
 
 ##### Optional tips (library-added)
 
@@ -3313,9 +3397,12 @@ Constraints: do not invent customer behavior, business figures, or test results.
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Solution Hypothesis
 
 | Problem Statement | Solution Summary |
 |---|---|
@@ -3325,11 +3412,12 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 
 **Potential Risks:** {{risks and assumptions to investigate}}
 
-###### Solution hypothesis statement
+### Solution hypothesis statement
 
 | Customer-focused | Business-focused |
 |---|---|
 | If {{we provide this solution}}, then {{customer benefit}}. | If {{that customer benefit occurs}}, then {{business outcome}}. |
+```
 
 Keep the customer benefit consistent across both hypotheses. A clearly written hypothesis still needs testing with real evidence.
 
@@ -3470,11 +3558,14 @@ Constraints: do not invent a persona, segment, or customer evidence I did not gi
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy this table into your notes, or paste it into your AI chat with the prompt. Replace the `{{placeholders}}` as you work.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Competitive matrix
+# Positioning Statement
+
+### Competitive matrix
 
 **X axis:** {{differentiating factor}}
 
@@ -3485,7 +3576,7 @@ Copy this table into your notes, or paste it into your AI chat with the prompt. 
 | **High Y** | {{product or alternatives}} | {{product or alternatives}} |
 | **Low Y** | {{product or alternatives}} | {{product or alternatives}} |
 
-###### Positioning statement
+### Positioning statement
 
 | | Your statement |
 |---|---|
@@ -3496,8 +3587,9 @@ Copy this table into your notes, or paste it into your AI chat with the prompt. 
 | **That** | {{key benefit}} |
 | **Unlike** | {{primary competitive alternative}} |
 | **Our product gives** | {{primary differentiation}} |
+```
 
-Use one persona per statement. Keep benefits and differentiation about customer outcomes. Leave unsupported claims open for checking.
+Use one persona per statement. Include the competitive matrix only when supplied or requested.
 
 ##### Optional tips (library-added)
 
@@ -3628,9 +3720,12 @@ Constraints: do not rank the assumptions for me or declare a winner. Do not inve
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Lo-fi Experimentation
 
 | Key Assumptions | Visual or detailed text for your experiment |
 |---|---|
@@ -3639,6 +3734,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | If {{test stimulus}}, then {{observable behavior you expect}}. | {{sketch, script, or prototype description}} |
 | **Design Experiment** | |
 | {{method, audience, measure, time window, and decision rule}} | {{details needed to run the test}} |
+```
 
 Choose the assumption and define the pass/fail conditions before running the test. The experiment supplies the evidence; AI does not invent results.
 
@@ -3773,9 +3869,12 @@ question at a time.
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Lo-fi Experimentation
 
 | Key Assumptions | Visual or detailed text for your experiment |
 |---|---|
@@ -3784,6 +3883,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | If {{test stimulus}}, then {{observable behavior you expect}}. | {{sketch, script, or prototype description}} |
 | **Design Experiment** | |
 | {{method, audience, measure, time window, and decision rule}} | {{details needed to run the test}} |
+```
 
 Choose the assumption and define the pass/fail conditions before running the test. The experiment supplies the evidence; AI does not invent results.
 
@@ -3893,9 +3993,12 @@ Constraints: do not invent customer reactions or present the storyboard as proof
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Storyboarding
 
 **Solution Hypothesis Statement:** If {{solution}}, then {{customer benefit}}.
 
@@ -3906,6 +4009,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | **4. Solution arrives** | **5. Solution in use** | **6. End: resolution** |
 | {{picture or visual description}} | {{picture or visual description}} | {{picture or visual description}} |
 | {{caption}} | {{caption}} | {{caption}} |
+```
 
 Blank adaptation of the Playbook's illustrated six-panel example. Keep scenes hypothetical until tested; record real customer reactions separately.
 
@@ -4011,11 +4115,14 @@ Constraints: do not invent probabilities, business impacts, agreement, or owners
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Identify risks
+# Risk Assessment
+
+### Identify risks
 
 | # | Risk Name | Risk Raised By |
 |---|---|---|
@@ -4026,18 +4133,19 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | 05 | {{specific risk}} | {{team member}} |
 | 06 | {{specific risk}} | {{team member}} |
 
-###### Plot level of risk
+### Plot level of risk
 
 | Impact Severity / Occurrence Probability | Low probability | High probability |
 |---|---|---|
 | **High severity** | {{risk numbers}} | {{risk numbers}} |
 | **Low severity** | {{risk numbers}} | {{risk numbers}} |
 
-###### Begin risk management
+### Begin risk management
 
 | Risk Name | Mitigation Tactics | Contingency Plans | Point of Contact | Notes |
 |---|---|---|---|---|
 | {{risk}} | {{proactive action}} | {{response if it occurs}} | {{agreed owner}} | {{triggers and open questions}} |
+```
 
 The grid keeps the Playbook's high/low axis direction. Your team judges severity, likelihood, placement, and responses; placeholders are not probability estimates.
 
@@ -4144,17 +4252,20 @@ Constraints: do not invent numbers, customer proof, resource commitments, or lea
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Core information
+# Product Outcome Canvas
+
+### Core information
 
 | Product Name | Date | Product Manager | Version |
 |---|---|---|---|
 | {{product}} | {{date}} | {{name}} | {{version}} |
 
-###### Summary
+### Summary
 
 | | |
 |---|---|
@@ -4168,7 +4279,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | **Key Features** | **Risks** |
 | {{main capabilities}} | {{top risks from your assessment}} |
 
-###### Project boundaries
+### Project boundaries
 
 | Business Outcomes | Product Outcomes |
 |---|---|
@@ -4179,6 +4290,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 **What's Next? - The Ask:** {{decision and resources requested}}
 
 **Introduction Date:** {{proposed date or unresolved}}
+```
 
 Summarize evidence you actually have. Label illustrative stories and unsupported claims; the canvas does not establish funding, dates, or leadership approval.
 
@@ -4286,20 +4398,23 @@ Constraints: do not invent validation, customer value, dates, or team commitment
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Outcome-Based Roadmap & Release Plan
 
 **Business Outcomes:** {{business results this roadmap supports}}
 
-###### Roadmap
+### Roadmap
 
 | NOW | NEXT | LATER |
 |---|---|---|
 | **Product Outcomes to Pursue** | **Product Outcomes to Validate** | **Product Outcome Hypotheses** |
 | {{customer outcomes backed by validation}} | {{outcomes needing validation}} | {{outcome hypotheses needing research}} |
 
-###### Release plan
+### Release plan
 
 | NOW | NEXT | LATER |
 |---|---|---|
@@ -4307,6 +4422,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | {{outputs supporting Roadmap NOW}} | {{concepts needing tests}} | {{assumptions to move LATER to NEXT}} |
 | **Tiny Acts of Discovery** | **Assumptions to Validate** | |
 | {{small tests before release}} | {{assumptions to move NEXT to NOW}} | |
+```
 
 Keep customer outcomes on the roadmap and outputs in the release plan. You choose the horizons from evidence; the canvas does not create dates or team commitments.
 
@@ -4443,15 +4559,18 @@ Constraints: do not assign my scores or sort the backlog. The certainty rating i
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Tiny Acts of Discovery
 
 | What do we know? | What do we not know? |
 |---|---|
 | {{facts and sources}} | {{unknowns and assumptions}} |
 
-###### Prioritize your assumptions
+### Prioritize your assumptions
 
 | Impact / Uncertainty | Low uncertainty | High uncertainty |
 |---|---|---|
@@ -4460,11 +4579,12 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 
 **Form Your Hypotheses:** If {{action or condition}}, then {{observable result}}.
 
-###### List your tiny act of discovery
+### List your tiny act of discovery
 
 | Tiny Act of Discovery | Measure / Metric to be Collected | Assigned |
 |---|---|---|
 | {{smallest useful action}} | {{signal you will look for}} | {{agreed owner}} |
+```
 
 Less certainty means more uncertainty on this grid. You judge the evidence, rank assumptions, and choose the act; no results or owners are invented.
 
@@ -4600,15 +4720,18 @@ Constraints: do not pick the act for me, and do not invent results. Bias every s
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Tiny Acts of Discovery
 
 | What do we know? | What do we not know? |
 |---|---|
 | {{facts and sources}} | {{unknowns and assumptions}} |
 
-###### Prioritize your assumptions
+### Prioritize your assumptions
 
 | Impact / Uncertainty | Low uncertainty | High uncertainty |
 |---|---|---|
@@ -4617,11 +4740,12 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 
 **Form Your Hypotheses:** If {{action or condition}}, then {{observable result}}.
 
-###### List your tiny act of discovery
+### List your tiny act of discovery
 
 | Tiny Act of Discovery | Measure / Metric to be Collected | Assigned |
 |---|---|---|
 | {{smallest useful action}} | {{signal you will look for}} | {{agreed owner}} |
+```
 
 Less certainty means more uncertainty on this grid. You judge the evidence, rank assumptions, and choose the act; no results or owners are invented.
 
@@ -4764,18 +4888,21 @@ facilitating a relative ranking people believe in. Ask one question at a time.
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Identify outputs
+# Output Prioritization
+
+### Identify outputs
 
 | Output | Customer outcome it supports |
 |---|---|
 | {{candidate output}} | {{customer progress}} |
 | {{candidate output}} | {{customer progress}} |
 
-###### Plot your outputs
+### Plot your outputs
 
 | | High Cost | Low Cost |
 |---|---|---|
@@ -4783,6 +4910,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | **Low Value** | **IV:** {{outputs placed by the group}} | **III:** {{outputs placed by the group}} |
 
 **Center-point output:** {{medium-value, medium-cost reference chosen by the group}}
+```
 
 The Playbook puts high cost on the left and low cost on the right. Use relative comparisons; the real session supplies value, cost, and placement judgments.
 
@@ -4925,9 +5053,12 @@ Constraints: do not invent personas, quotes, testimonials, test results, or data
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Go-to-Market Enablement
 
 | Problem Statement | Target Audience |
 |---|---|
@@ -4935,18 +5066,19 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | **Solution Summary** | **Positioning Statement** |
 | {{plain-language solution summary}} | {{your seven-element positioning statement}} |
 
-###### Key messages
+### Key messages
 
 | Persona | Key Messages | Proof Points |
 |---|---|---|
 | {{user persona}} | {{benefit-led message}} | {{real proof or evidence still needed}} |
 | {{buyer persona}} | {{benefit-led message}} | {{real proof or evidence still needed}} |
 
-###### Launch goals
+### Launch goals
 
 | Goal / Objective | Measure / Metric | Target |
 |---|---|---|
 | {{in-market launch result}} | {{how you will measure it}} | {{justified target and timeframe}} |
+```
 
 Draft your own messages and goals. AI can sharpen them, but cannot supply customer proof, baselines, or agreed targets.
 
@@ -5083,9 +5215,12 @@ Constraints: do not invent baselines, benchmarks, or market data. Do not choose 
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Go-to-Market Enablement
 
 | Problem Statement | Target Audience |
 |---|---|
@@ -5093,18 +5228,19 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | **Solution Summary** | **Positioning Statement** |
 | {{plain-language solution summary}} | {{your seven-element positioning statement}} |
 
-###### Key messages
+### Key messages
 
 | Persona | Key Messages | Proof Points |
 |---|---|---|
 | {{user persona}} | {{benefit-led message}} | {{real proof or evidence still needed}} |
 | {{buyer persona}} | {{benefit-led message}} | {{real proof or evidence still needed}} |
 
-###### Launch goals
+### Launch goals
 
 | Goal / Objective | Measure / Metric | Target |
 |---|---|---|
 | {{in-market launch result}} | {{how you will measure it}} | {{justified target and timeframe}} |
+```
 
 Draft your own messages and goals. AI can sharpen them, but cannot supply customer proof, baselines, or agreed targets.
 
@@ -5212,11 +5348,14 @@ Constraints: do not invent participants, quotes, baselines, results, or approval
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Product readiness test plan
+# Product Readiness Testing
+
+### Product readiness test plan
 
 | | |
 |---|---|
@@ -5225,13 +5364,14 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | **How long will the test run?** | {{usage cycles or tasks and duration}} |
 | **Test team roles and responsibilities** | {{agreed people and responsibilities}} |
 
-###### Product readiness goals
+### Product readiness goals
 
 | Goal / Objective | Measure / Metric | Target |
 |---|---|---|
 | {{readiness goal}} | {{how it will be measured}} | {{justified pass/fail criterion}} |
 
 **Assumptions & Risks:** {{untested assumptions, risks, and scope limits}}
+```
 
 Choose and justify the criteria before testing. Fill results from real customers; the authorized owner makes the launch decision.
 
@@ -5375,25 +5515,29 @@ Constraints: do not choose my metrics or invent numbers. A metric you suggest is
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Measuring Outcomes
 
 **Business Outcomes:** {{business results from the Outcome Tree}}
 
 **Product Outcome:** {{customer progress to measure}}
 
-###### Product success metrics
+### Product success metrics
 
 | Product Success Metric | Measurement Tool | Baseline Data | Q1 Update | Q2 Update | Q3 Update | Annual Update |
 |---|---|---|---|---|---|---|
 | {{customer behavior}} | {{tool or source}} | {{known baseline or unknown}} | {{actual}} | {{actual}} | {{actual}} | {{actual}} |
 
-###### Product health metrics
+### Product health metrics
 
 | Product Health Metric | Measurement Tool | Baseline Data | Q1 Update | Q2 Update | Q3 Update | Annual Update |
 |---|---|---|---|---|---|---|
 | {{operational health measure}} | {{tool or source}} | {{known baseline or unknown}} | {{actual}} | {{actual}} | {{actual}} | {{actual}} |
+```
 
 Q1, Q2, and Q3 are the Playbook's quarterly updates. Add rows for your chosen metrics. Leave updates empty until you have real measurements.
 
@@ -5498,11 +5642,12 @@ Constraints: do not invent evidence, baselines, actuals, or a decision to contin
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-For Section Two, bring your original tree and new evidence. Record **Keep / Revise / Retire:** {{your decision and supporting evidence}} alongside the changed entries.
+# Outcome Tree (Sections One and Two)
 
 | Problem Statement | Solution Summary |
 |---|---|
@@ -5519,8 +5664,11 @@ For Section Two, bring your original tree and new evidence. Record **Keep / Revi
 | {{customer behavior showing progress}} | {{customer behavior showing progress}} |
 
 **Product Health Metrics:** {{operational measures}}
+```
 
 Use the same tree for Sections One and Two. Leave the problem and solution open when not yet defined. On review, change entries only in light of real evidence; add outcome branches as needed.
+
+For Section Two, bring your original tree and new evidence. Record **Keep / Revise / Retire:** {{your decision and supporting evidence}} alongside the changed entries.
 
 ##### Optional tips (library-added)
 
@@ -5623,9 +5771,12 @@ Constraints: do not infer the team's wins, frustrations, goals, or obstacles fro
 
 ##### Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Process Retrospective
 
 **Retrospective for:** {{work or phase reviewed}}
 
@@ -5642,6 +5793,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | {{past obstacles}} | {{future obstacles}} |
 
 **Action Items:** {{actions, agreed owners, and dates from the team}}
+```
 
 Prepare the session first. Fill reflections and agreed actions from the real team discussion, preserving disagreement rather than inventing consensus.
 

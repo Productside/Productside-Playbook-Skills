@@ -88,10 +88,29 @@ class ProjectKitTests(unittest.TestCase):
         for play in self.plays:
             self.assertEqual([p.name for p in play["folder"].iterdir()], ["SKILL.md"])
             text = (play["folder"] / "SKILL.md").read_text()
-            for heading in ["## Purpose", "## Application", "## Template", "## Examples", "## Common Pitfalls"]:
+            self.assertEqual(text.count("## Output Template\n"), 1)
+            self.assertNotIn("## Template\n", text)
+            self.assertNotIn("### Required Output Convention", text)
+            for heading in ["## Purpose", "## Application", "## Examples", "## Common Pitfalls"]:
                 self.assertIn(heading, text)
             self.assertNotIn("template.md", text)
             self.assertNotIn("examples/sample.md", text)
+
+    def test_prompt_and_skill_have_one_matching_copyable_canvas(self):
+        for path in (build.ROOT / "prompts").glob("*/*.md"):
+            text = path.read_text()
+            play_id = re.search(r"^skill: (psk-[\w-]+)$", text, re.M).group(1)
+            skill = (build.ROOT / "skills" / play_id / "SKILL.md").read_text()
+            section = text.split("## Your working template\n", 1)[1].split("## Optional tips", 1)[0]
+            prompt_blocks = re.findall(r"```markdown\n(.*?)```", section, re.S)
+            skill_blocks = re.findall(r"```markdown\n(.*?)```", skill, re.S)
+            self.assertEqual(len(prompt_blocks), 1, str(path))
+            self.assertEqual(skill_blocks, prompt_blocks, str(path))
+            self.assertIn("{{", prompt_blocks[0])
+            self.assertIn("**Library-added template:**", section)
+            self.assertIn("**Library-added output template:**", skill)
+            self.assertNotIn("## Canvas output", text)
+            self.assertNotIn("### Working canvas", skill)
 
     def test_skill_folder_and_frontmatter_use_psk_namespace(self):
         for play in self.plays:

@@ -86,9 +86,12 @@ Constraints: These are practice situations, not data, and nothing here goes in m
 
 ## Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Empathy Interviews
 
 ### Prepare your questions
 
@@ -107,6 +110,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | {{jobs from real interview notes}} | {{outcomes from real interview notes}} |
 | **Problems** | **Feels/Appears** |
 | {{problems from real interview notes}} | {{observed or reported feelings and behavior}} |
+```
 
 Prepare your own questions. Fill findings from real interviews only; leave that section blank during simulated practice.
 

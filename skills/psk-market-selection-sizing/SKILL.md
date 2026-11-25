@@ -28,7 +28,7 @@ scenarios:
 
 Create a **Productside-style Market Selection & Sizing artifact** for the market a product serves.
 
-[Open the working template](#template)
+[Open the working template](#output-template)
 
 This skill is for the **Context** phase. Before diving into a product opportunity, either an iteration of an existing product or a new one, the team needs to understand what market the product serves, what is happening in that market, and whether it is an interesting one to pursue. The artifact has three parts:
 
@@ -140,24 +140,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ## Application
 
-Use [Template](#template) for the scaffold.
+Use [Output Template](#output-template) for the scaffold.
 
 
-### Required Output Convention
-
-Default to a **one-page market analysis that mirrors the template**:
-
-- **Market Selection:** the market name, and a PESTEL with one short entry per force, each tagged with a source ID or marked as an open question
-- **Total Addressable Market:** one or two sized facts, each with a source ID
-- **Segments 1 and 2:** name, one- or two-sentence description, and the users, buyers, and influencers operating in it
-- **SAM per segment:** the counting logic as a short formula, with units and a range
-- **SOM per segment:** the share basis and units × price = annual revenue, as a range, or "deferred until solutions are ideated"
-- **Source register** below the artifact: ID, source, date, what it supports
-- **Open questions** below the register: the `[TO SOURCE]` blanks and PESTEL questions, ranked by how much they could change the sizing
-
-Use the provenance tags shared across this library wherever content is not the PM's own: `[RESEARCH]` with a source ID for anything found, `[AI-SUGGESTED, VALIDATE THIS]` for forces, segments, or cut logic you proposed. Mark numbers with no source `[TO SOURCE]`, never a guessed value.
-
-Keep entries compact. The template's PESTEL cells, segment descriptions, and sizing boxes are small.
 
 ### If the PM Brings a Draft
 
@@ -241,11 +226,14 @@ Offer, as options:
 
 The user decides what comes next. Revisit this artifact as discovery produces evidence.
 
-## Template
+## Output Template
 
-### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Market Selection & Sizing
 
 | Market Selection | Total Addressable Market (TAM) |
 |---|---|
@@ -266,107 +254,11 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | Technological | {{finding or open question}} | {{source}} |
 | Environmental | {{finding or open question}} | {{source}} |
 | Legal | {{finding or open question}} | {{source}} |
-
-The PESTEL table is a companion worksheet for the Playbook's AI exercise. Source every sizing input, keep units consistent, and defer SOM for a new product until solutions have been considered.
-
-### When to Use This
-
-Use this template in the **Context** phase, before Jobs-to-Be-Done and Personas, to name the market a product serves, understand the forces acting on it, cut it into segments, and size the opportunity. It is a first pass you will revisit as you learn more.
-
-Downstream: the segments and the people named in them feed psk-jobs-to-be-done, psk-proto-persona, psk-empathy-interviews, and psk-positioning-statement.
-
-### Template
-
-```markdown
-# Market Selection & Sizing
-
-## Context
-- Product or product idea (existing / new):
-- Who it is for, and the benefit it provides:
-- Decision this analysis informs:
-- Counting unit (sites, firms, accounts, people, ...):
-
-## 1. Market Selection
-- Market:
-
-### PESTEL
-| Force | Entry | Source or status |
-|---|---|---|
-| Political | | [S#] / OPEN QUESTION |
-| Economic | | |
-| Social | | |
-| Technological | | |
-| Environmental | | |
-| Legal | | |
-
-> Quality check: Is the market named around who the product is for and the benefit, at a level you can analyze and size?
-> Quality check: Is every entry specific to this market? A force that fits any market is generic. Replace it, or mark it OPEN QUESTION.
-> Capacity check: One short line per force.
-
-## Total Addressable Market (TAM)
-- Sized fact 1: [S#]
-- Sized fact 2: [S#]
-- TAM (range, in the counting unit):
-
-## 2. Segments
-
-### Segment 1:
-- Description (traits, goals, preferences, behaviors that make it unique):
-- Cut logic (what distinguishes it from Segment 2, stated so it can be tested):
-- Users:
-- Buyers:
-- Influencers:
-
-### Segment 2:
-- Description:
-- Cut logic:
-- Users:
-- Buyers:
-- Influencers:
-
-> Quality check: Do the segments differ by needs, goals, and behaviors, not just by industry or size?
-> Quality check: Does every segment have a real user and buyer in it?
-> Provenance check: Tag suggested segments and cut logic `[AI-SUGGESTED, VALIDATE THIS]` until the team or a source confirms them.
-
-## 3. Size the Market & Segments
-
-### Serviceable Addressable Market (SAM)
-| Segment | Counting logic (formula) | Inputs and sources | SAM (range) |
-|---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-
-### Serviceable Obtainable Market (SOM), annual revenue
-| Segment | Share basis (competition, reach, win rate, capacity, horizon) | Units x annual price | SOM (range) |
-|---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-
-> Quality check: Does every input have a source ID or `[TO SOURCE]`? No guessed values.
-> Quality check: Same counting unit throughout? Is SOM <= SAM <= TAM?
-> Quality check: Is every market share justified by competition and capacity, not assumed?
-> Quality check: Ranges, not single numbers? Triangulated from more than one approach?
-> SOM rule: With no product yet, write "deferred until solutions are ideated," or show a conditional formula with the price marked as an assumption.
-
-## Source Register
-| ID | Source (title, publisher, link) | Date | What it supports |
-|---|---|---|---|
-| S1 | | | |
-
-## Open Questions
-Ranked by how much the answer could change the sizing.
-1.
-2.
-3.
 ```
 
-### Usage Guidance
-
-- Work the three parts in order: market, then segments, then size.
-- Keep entries compact. The canonical template's PESTEL cells, segment boxes, and sizing boxes are small.
-- Every number needs a source the PM can check. A number without one is `[TO SOURCE]`.
-- The "is it worth it" judgment stays with the PM and their team.
-- Revisit this artifact as discovery produces evidence.
+- The PESTEL table is a companion worksheet for the Playbook's AI exercise. Source every sizing input, keep units consistent, and defer SOM for a new product until solutions have been considered.
+- Use sourced TAM facts, two segments with users/buyers/influencers, SAM counting formulas with units and ranges, and SOM share basis with units × annual price, or defer SOM until solutions are ideated. Put the dated source register and ranked open questions below. Tag research with source IDs, suggestions as [AI-SUGGESTED, VALIDATE THIS], and unsourced numbers [TO SOURCE]; never guess them.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
 
 ## Examples
 

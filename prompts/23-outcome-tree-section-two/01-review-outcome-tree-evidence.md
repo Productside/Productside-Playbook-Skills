@@ -53,11 +53,12 @@ Constraints: do not invent evidence, baselines, actuals, or a decision to contin
 
 ## Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-For Section Two, bring your original tree and new evidence. Record **Keep / Revise / Retire:** {{your decision and supporting evidence}} alongside the changed entries.
+# Outcome Tree (Sections One and Two)
 
 | Problem Statement | Solution Summary |
 |---|---|
@@ -74,8 +75,11 @@ For Section Two, bring your original tree and new evidence. Record **Keep / Revi
 | {{customer behavior showing progress}} | {{customer behavior showing progress}} |
 
 **Product Health Metrics:** {{operational measures}}
+```
 
 Use the same tree for Sections One and Two. Leave the problem and solution open when not yet defined. On review, change entries only in light of real evidence; add outcome branches as needed.
+
+For Section Two, bring your original tree and new evidence. Record **Keep / Revise / Retire:** {{your decision and supporting evidence}} alongside the changed entries.
 
 ## Optional tips (library-added)
 

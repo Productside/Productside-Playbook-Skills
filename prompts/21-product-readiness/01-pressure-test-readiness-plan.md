@@ -54,9 +54,12 @@ Constraints: do not invent participants, quotes, baselines, results, or approval
 
 ## Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Product Readiness Testing
 
 ### Product readiness test plan
 
@@ -74,6 +77,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | {{readiness goal}} | {{how it will be measured}} | {{justified pass/fail criterion}} |
 
 **Assumptions & Risks:** {{untested assumptions, risks, and scope limits}}
+```
 
 Choose and justify the criteria before testing. Fill results from real customers; the authorized owner makes the launch decision.
 

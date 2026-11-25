@@ -97,9 +97,12 @@ question at a time. Keep me encouraged; this is a skill I am building.
 
 ## Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Affinity Mapping
 
 ### Group your observations
 
@@ -114,6 +117,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | **1** | {{insight supported by the observations}} |
 | **2** | {{insight supported by the observations}} |
 | **3** | {{insight supported by the observations}} |
+```
 
 Make as many groups as the research needs. You group the observations, name the themes, and draw the insights; AI coaches the method.
 

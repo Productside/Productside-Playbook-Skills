@@ -27,7 +27,7 @@ scenarios:
 
 Navigate the **Productside Blueprint** and point to the plays that live on it. The play library (psk-outcome-tree, psk-jobs-to-be-done, psk-positioning-statement, and the rest) gives a Product Manager one tool at a time. This skill sits above those plays and answers the questions a single play does not: where are we, what does good look like here, which principle governs this, and what do we do next.
 
-[Open the working template](#template)
+[Open the working template](#output-template)
 
 It runs in three modes over one shared knowledge base ([Blueprint reference](#blueprint-reference)):
 
@@ -123,7 +123,7 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ## Application
 
-Reads from [Blueprint reference](#blueprint-reference) for all phase content, principle mappings, and play routing. Use [Template](#template) for the audit output scaffold. Worked runs are in [Examples](#examples).
+Reads from [Blueprint reference](#blueprint-reference) for all phase content, principle mappings, and play routing. Use [Output Template](#output-template) for the audit output scaffold. Worked runs are in [Examples](#examples).
 
 ### Step 1: Answer the Question in Front of You
 
@@ -158,11 +158,14 @@ Take the decision, roadmap, or artifact provided. For each of the five principle
 
 Help first, always. Lead with the useful answer and keep the diagnosis woven in and brief. Name a canonical principle only when it sharpens the point, and when you do, use the canonical five, not a phase-level label. Assume the plays may not be installed: every play you point to carries a one-line gist so the advice works even if the user never opens it, and you offer to do that thinking inline. Length follows the ask: short question, short answer.
 
-## Template
+## Output Template
 
-### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Blueprint navigator
 
 | Your next decision | |
 |---|---|
@@ -183,47 +186,11 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | Environment Adaptive | {{verdict}} | {{evidence and fix}} |
 | Dynamic Interactivity | {{verdict}} | {{evidence and fix}} |
 | Ruthlessly Distilled | {{verdict}} | {{evidence and fix}} |
+```
 
-Library-authored worksheet based on the Blueprint and its five principles; the Playbook does not provide a blank navigator canvas. Use only the part you need.
-
-Working scaffold for pressure-testing a decision, roadmap, or artifact against the five Optimal Product Process Principles. Fill the brackets. Lead with violations.
-
-### Under Review
-
-`[one or two sentences: the decision, roadmap, or artifact being audited]`
-
-> Quality check: state a real decision with a commitment attached, not a vague intention. If there is no commitment at stake, this is Coach or Navigate, not Audit.
-
-### Verdict by Principle
-
-Each line: principle, verdict (holds / at risk / violated), evidence from the input.
-
-- **Outcome Obsessed** - `[holds | at risk | violated]` - `[evidence]`
-- **Feedback Driven** - `[holds | at risk | violated]` - `[evidence]`
-- **Environment Adaptive** - `[holds | at risk | violated]` - `[evidence]`
-- **Dynamic Interactivity** - `[holds | at risk | violated]` - `[evidence]`
-- **Ruthlessly Distilled** - `[holds | at risk | violated]` - `[evidence]`
-
-> Quality check: every verdict cites specific evidence from the input, not a general observation. Name the canonical principle, not a phase-level expression.
-
-### Smallest Fixes (violations first)
-
-For each violated or at-risk principle, the smallest change that returns it to holding.
-
-1. `[principle]`: `[smallest useful change]`
-2. `[principle]`: `[smallest useful change]`
-
-> Quality check: a fix is an action the team can take this week, not a restatement of the problem.
-
-### Orphan Flags (if relevant)
-
-`[Guardrails / Cross-Functional Ownership / Transparency, only if the decision clearly raises one]`
-
-> Capacity: keep this to open questions for the Productside team. Do not score orphans as if they were canonical principles.
-
-### Lead Action
-
-`[the single next step, usually the fix for the most damaging violation]`
+- Library-authored worksheet based on the Blueprint and its five principles; the Playbook does not provide a blank navigator canvas. Use only the part you need.
+- For audits, cite specific evidence for each verdict, lead with violations, and name the smallest fix and one next action. Treat orphan concerns as open questions, never extra scored principles.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
 
 ## Examples
 

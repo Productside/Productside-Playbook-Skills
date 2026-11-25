@@ -1,6 +1,6 @@
 # Productside Playbook: full skill references
 
-Source snapshot: `45444688cbf2b060`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
+Source snapshot: `1e9026d35a91acc9`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
 
 Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. Full license: playbook-plays.md, License appendix.
 
@@ -144,7 +144,7 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Reads from [Blueprint reference](playbook-skills.md#psk-blueprint-advisor--instructions) for all phase content, principle mappings, and play routing. Use [Template](playbook-skills.md#psk-blueprint-advisor--template) for the audit output scaffold. Worked runs are in [Examples](playbook-skills.md#psk-blueprint-advisor--examples).
+Reads from [Blueprint reference](playbook-skills.md#psk-blueprint-advisor--instructions) for all phase content, principle mappings, and play routing. Use [Output Template](playbook-skills.md#psk-blueprint-advisor--template) for the audit output scaffold. Worked runs are in [Examples](playbook-skills.md#psk-blueprint-advisor--examples).
 
 ###### Step 1: Answer the Question in Front of You
 
@@ -181,9 +181,12 @@ Help first, always. Lead with the useful answer and keep the diagnosis woven in 
 
 #### psk-blueprint-advisor / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Blueprint navigator
 
 | Your next decision | |
 |---|---|
@@ -195,7 +198,7 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | **Next Play** | {{Play you choose}} |
 | **Question it should answer** | {{learning or decision needed}} |
 
-###### If you are auditing a decision
+### If you are auditing a decision
 
 | Principle | Holds, at risk, or violated? | Evidence and smallest fix |
 |---|---|---|
@@ -204,47 +207,11 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | Environment Adaptive | {{verdict}} | {{evidence and fix}} |
 | Dynamic Interactivity | {{verdict}} | {{evidence and fix}} |
 | Ruthlessly Distilled | {{verdict}} | {{evidence and fix}} |
+```
 
-Library-authored worksheet based on the Blueprint and its five principles; the Playbook does not provide a blank navigator canvas. Use only the part you need.
-
-Working scaffold for pressure-testing a decision, roadmap, or artifact against the five Optimal Product Process Principles. Fill the brackets. Lead with violations.
-
-###### Under Review
-
-`[one or two sentences: the decision, roadmap, or artifact being audited]`
-
-> Quality check: state a real decision with a commitment attached, not a vague intention. If there is no commitment at stake, this is Coach or Navigate, not Audit.
-
-###### Verdict by Principle
-
-Each line: principle, verdict (holds / at risk / violated), evidence from the input.
-
-- **Outcome Obsessed** - `[holds | at risk | violated]` - `[evidence]`
-- **Feedback Driven** - `[holds | at risk | violated]` - `[evidence]`
-- **Environment Adaptive** - `[holds | at risk | violated]` - `[evidence]`
-- **Dynamic Interactivity** - `[holds | at risk | violated]` - `[evidence]`
-- **Ruthlessly Distilled** - `[holds | at risk | violated]` - `[evidence]`
-
-> Quality check: every verdict cites specific evidence from the input, not a general observation. Name the canonical principle, not a phase-level expression.
-
-###### Smallest Fixes (violations first)
-
-For each violated or at-risk principle, the smallest change that returns it to holding.
-
-1. `[principle]`: `[smallest useful change]`
-2. `[principle]`: `[smallest useful change]`
-
-> Quality check: a fix is an action the team can take this week, not a restatement of the problem.
-
-###### Orphan Flags (if relevant)
-
-`[Guardrails / Cross-Functional Ownership / Transparency, only if the decision clearly raises one]`
-
-> Capacity: keep this to open questions for the Productside team. Do not score orphans as if they were canonical principles.
-
-###### Lead Action
-
-`[the single next step, usually the fix for the most damaging violation]`
+- Library-authored worksheet based on the Blueprint and its five principles; the Playbook does not provide a blank navigator canvas. Use only the part you need.
+- For audits, cite specific evidence for each verdict, lead with violations, and name the smallest fix and one next action. Treat orphan concerns as open questions, never extra scored principles.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
 
 #### psk-blueprint-advisor / Examples
 
@@ -522,22 +489,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-outcome-strategy-discussion--template) for the working scaffold.
+Use [Output Template](playbook-skills.md#psk-outcome-strategy-discussion--template) for the working scaffold.
 
 
-###### Required Output Convention
-
-Default to a **clean, paste-ready structured summary** with clearly labeled sections.
-
-That means:
-
-- fill all five discussion areas
-- write the business outcome as a single, specific, measurable sentence
-- keep the customer statement concrete (a job title and context, not an org chart entry)
-- list open questions rather than omitting them
-- write the KDP call with a checkbox clearly marked
-
-The summary comes first. Commentary is secondary.
 
 ###### If the PM Brings a Draft
 
@@ -638,11 +592,14 @@ The agent can help draft the KDP statement, but the call belongs to the PM.
 
 #### psk-outcome-strategy-discussion / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Discussion
+# Outcome & Strategy Discussion
+
+### Discussion
 
 | Question | Notes from the sponsor conversation |
 |---|---|
@@ -660,123 +617,11 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | Product Outcome | Product Outcome |
 |---|---|
 | {{customer outcome}} | {{customer outcome}} |
-
-Before the real discussion, record questions to ask. Fill agreed outcomes and actions only after the sponsor conversation; rehearsal is not alignment.
-
-###### When to Use This
-
-Use this template before discovery begins to document the alignment conversation between a PM and their manager or executive sponsor. The conversation must happen first. Fill in the outcome section after the discussion, not before.
-
-Completing this template is the exit condition for this play. Do not begin discovery work until the Key Decision Point is marked.
-
----
-
-###### Template
-
-```markdown
-# Outcome & Strategy: Guided Discussion
-
-## Scope
-
-- Discussion with: [name and role]
-- Initiative or product: [name]
-- Date: [date]
-- Time horizon: [quarter / year / multi-year]
-
----
-
-## Discussion Guide
-
-Use these questions to facilitate the conversation. They are prompts, not a script. Follow the thread wherever it leads, and return to unanswered areas before the meeting ends.
-
-### 1. Business Outcome
-
-- What does the business need to achieve in the next [time horizon]?
-- How does this connect to our broader strategy or annual goals?
-- How will we know, in [X months], that we achieved it?
-
-### 2. Why Now
-
-- What changed that makes this the priority now?
-- What happens if we do not address this this quarter or year?
-
-### 3. Customer
-
-- Who is the primary customer this outcome serves?
-- Are there secondary customers or stakeholders whose needs we must also respect?
-
-### 4. Success Criteria
-
-- What would measurable success look like at [time horizon]?
-- Are there existing metrics or targets we are accountable to?
-
-### 5. Constraints and Non-Negotiables
-
-- What is already decided - budget, timeline, technology choices?
-- What is off-limits or outside scope?
-- Are there dependencies we must work around?
-
----
-
-## Outcome of the Discussion
-
-Complete this section after the conversation.
-
-### Business Outcome (one sentence)
-
-[Write the agreed business outcome here. It must name a measurable change, not a project or a feature.]
-
-### Why It Matters Now
-
-[One to two sentences covering the rationale and urgency.]
-
-### Customer
-
-[Who the product serves - a job title and context, not a persona name at this stage. Example: mid-market shipper operations manager responsible for carrier selection and freight cost management.]
-
-### Success Criteria
-
-| Criteria | Metric or Signal | Target |
-|---|---|---|
-| | | |
-| | | |
-| | | |
-
-### Constraints
-
-- [Constraint or non-negotiable]
-- [Constraint or non-negotiable]
-- [Constraint or non-negotiable]
-
-### Open Questions and Gaps
-
-List anything that was contested, unclear, or left unresolved. Do not omit these to make the summary look complete.
-
-- [Open question or gap]
-- [Open question or gap]
-
----
-
-## Key Decision Point
-
-Mark one.
-
-- [ ] Go: alignment is clear across all five areas. Proceed to discovery.
-- [ ] Partial: [specify which areas need follow-up and by what date]
-- [ ] No-go: [specify what needs escalation or re-discussion before continuing]
-
----
-
-> **Quality checks**
-> - Is the business outcome written as a measurable change, not a feature or project milestone?
-> - Does the customer statement name a real role in a real context, not an org or a function?
-> - Are the success criteria specific enough that a third party could assess them?
-> - Are open questions documented rather than papered over with placeholder language?
-> - Is the KDP explicitly marked?
-
-> **Capacity note**
-> The discussion summary should be readable in under five minutes. If it runs longer, consolidate. The purpose of this document is shared alignment, not comprehensive documentation.
 ```
+
+- Before the real discussion, record questions to ask. Fill agreed outcomes and actions only after the sponsor conversation; rehearsal is not alignment.
+- Cover the five discussion areas, a specific measurable business outcome, the customer’s role and context, and open questions. Mark the Key Decision Point only from the real sponsor discussion.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
 
 #### psk-outcome-strategy-discussion / Examples
 
@@ -935,7 +780,7 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-stakeholder-alignment--template) for the full scaffold.
+Use [Output Template](playbook-skills.md#psk-stakeholder-alignment--template) for the full scaffold.
 
 
 ###### If the PM Brings a Draft
@@ -1017,18 +862,21 @@ Three things to capture before closing the map:
 
 #### psk-stakeholder-alignment / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Roles and responsibilities
+# Stakeholder Alignment
+
+### Roles and responsibilities
 
 | Name/Role | Department | Why are they a stakeholder? |
 |---|---|---|
 | {{name and role}} | {{department}} | {{stake in the decision}} |
 | {{name and role}} | {{department}} | {{stake in the decision}} |
 
-###### Chart your stakeholder
+### Chart your stakeholder
 
 | | Low Interest | High Interest |
 |---|---|---|
@@ -1036,101 +884,11 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | **Low Power** | {{stakeholders}} | {{stakeholders}} |
 
 **Notes:** {{engagement actions, observations, and unknowns}}
-
-Power means influence over this initiative. Add rows for the people involved. You place them using observed interest and influence; AI does not rate real people for you.
-
-Use this template to build a **Productside-style stakeholder map** before discovery begins.
-
-If some stakeholders are not yet identified, note that in the Risks and Gaps section rather than leaving the table sparse. A complete map with unknowns flagged is more useful than a partial map that looks tidy.
-
-###### When to Use This
-
-Use this during the Context phase, before empathy interviews or discovery work begins. The stakeholder map tells you who to involve, who to brief, and who to watch.
-
-###### Template
-
-```markdown
-# Stakeholder Alignment
-
-## Context
-
-- Initiative / product: [name]
-- PM: [name]
-- Date: [date]
-
----
-
-## Stakeholder Table
-
-| Name | Role / Team | Interest in This Initiative | Influence | Sentiment |
-|---|---|---|---|---|
-| | | | High / Medium / Low | Supportive / Neutral / Skeptical / Unknown |
-| | | | High / Medium / Low | Supportive / Neutral / Skeptical / Unknown |
-| | | | High / Medium / Low | Supportive / Neutral / Skeptical / Unknown |
-| | | | High / Medium / Low | Supportive / Neutral / Skeptical / Unknown |
-| | | | High / Medium / Low | Supportive / Neutral / Skeptical / Unknown |
-| | | | High / Medium / Low | Supportive / Neutral / Skeptical / Unknown |
-| | | | High / Medium / Low | Supportive / Neutral / Skeptical / Unknown |
-| | | | High / Medium / Low | Supportive / Neutral / Skeptical / Unknown |
-
-> Aim for at least 6-10 stakeholders. Include skeptics and potential blockers, not just supporters.
-
----
-
-## Interest / Influence Matrix
-
-### Manage Closely (High Influence, High Interest)
-[List names]
-- Engagement: [frequency and format - e.g., "weekly 1:1, shared decision log, involved in key trade-off discussions"]
-
-### Keep Satisfied (High Influence, Low Interest)
-[List names]
-- Engagement: [frequency and format - e.g., "monthly executive brief, flagged when decisions affect scope or budget"]
-
-### Keep Informed (Low Influence, High Interest)
-[List names]
-- Engagement: [frequency and format - e.g., "biweekly async update via shared doc or Slack, invited to demos"]
-
-### Monitor (Low Influence, Low Interest)
-[List names]
-- Engagement: [frequency and format - e.g., "quarterly check-in, notified of major milestones only"]
-
----
-
-## Risks and Gaps
-
-### Missing stakeholders
-[Anyone who should be here but is not yet identified]
-
-### Potential blockers
-[Stakeholders who could slow or stop progress if not engaged early]
-
-### Political dynamics
-[Relationships between stakeholders that could affect how you engage them]
-
----
-
-> **Quality checks**
-> - Does the stakeholder table include skeptics and blockers, not just supporters?
-> - Is "influence" based on actual power over this initiative, not just seniority?
-> - Are engagement strategies specific enough to act on (cadence, format, content)?
-> - Is the map distinguishing stakeholders from customers? Customers belong in the persona play, not here.
-> - Have you checked across legal, finance, sales, marketing, operations, and executive functions - not just engineering?
-
-> **Capacity notes**
-> - Interest description: aim for one clear sentence per stakeholder (10-15 words)
-> - Engagement strategy: one to two sentences per quadrant
-> - Name field: 4 words maximum
-> - Role / Team field: 6 words maximum
 ```
 
-###### Usage Guidance
-
-- Build this map before empathy interviews begin.
-- Rate influence based on actual power over this initiative, not title alone.
-- Keep stakeholders and customers separate. Customers who use the product belong in psk-proto-persona.
-- Revisit this map at each major phase boundary (after framing, after discovery, before launch).
-- A map with no skeptics or blockers should be treated as incomplete, not as good news.
+- Power means influence over this initiative. Add rows for the people involved. You place them using observed interest and influence; AI does not rate real people for you.
+- Use real names or known roles. Record evidence for interest and influence, relevant gaps or blockers, and communication needs. Add rows for the people involved; do not invent stakeholders or assign ratings on their behalf.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
 
 #### psk-stakeholder-alignment / Examples
 
@@ -1304,22 +1062,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-outcome-tree--template) for the full scaffold.
+Use [Output Template](playbook-skills.md#psk-outcome-tree--template) for the full scaffold.
 
 
-###### Required Output Convention
-
-Default to a **clean, paste-ready structured artifact** with clearly labeled sections.
-
-That means:
-
-- fill all sections (Business Outcome, Business Success Metrics, Product Outcomes, Product Success Metrics, Product Health Metrics)
-- produce 2-5 product outcomes that clearly support the business outcome
-- keep product outcome statements concise enough for template cells (~15-20 words)
-- keep metrics specific and measurable
-- explanation belongs below the artifact, not inside the template cells
-
-The artifact comes first. Commentary is secondary.
 
 ###### If the PM Brings a Draft
 
@@ -1506,9 +1251,12 @@ After the Section Two update is complete, offer the user:
 
 #### psk-outcome-tree / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Outcome Tree (Sections One and Two)
 
 | Problem Statement | Solution Summary |
 |---|---|
@@ -1525,254 +1273,12 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | {{customer behavior showing progress}} | {{customer behavior showing progress}} |
 
 **Product Health Metrics:** {{operational measures}}
-
-Use the same tree for Sections One and Two. Leave the problem and solution open when not yet defined. On review, change entries only in light of real evidence; add outcome branches as needed.
-
-###### When to Use This
-
-Use this template during the **Context** phase to connect your product work to a measurable business goal. This is foundational: until you can articulate what the business is trying to achieve and how the product supports that, prioritization and roadmap decisions lack an anchor.
-
-Revisit this artifact regularly. Bring it to team meetings. Use it to share success metrics and check assumptions with the team.
-
-###### Template
-
-```markdown
-# Outcome Tree - Section One
-
-## Product Context
-
-- Product or service:
-- Business or organization:
-- Primary customer/user role:
-- Buyer (if different):
-
-## Problem Statement (from Framing the Problem play, if available)
-
-> [Paste or summarize the problem statement here, or note "Not yet defined"]
-
-## 1. Business Outcome
-
-What is the business trying to achieve? Write a specific, measurable business outcome.
-
-| Business Outcome |
-|------------------|
-| |
-
-> Quality check: Is this a business-level goal, not a product feature?
-> Quality check: Does it include a direction and a metric (even if approximate)?
-> Quality check: Could you tell if it happened?
-
-## 2. Business Success Metrics
-
-How does the business measure progress toward the business outcome?
-
-| # | Business Success Metric | Status |
-|---|------------------------|--------|
-| 1 | | Defined / TBD |
-| 2 | | Defined / TBD |
-| 3 | | Defined / TBD |
-
-> Quality check: Are these metrics owned by or visible to business leadership?
-> Quality check: Are they measurable (a number, percentage, or rate)?
-
-## 3. Product Outcomes (2-5)
-
-What must the customer/user achieve for the business outcome to follow? Use role names, not persona names.
-
-| # | Product Outcome |
-|---|----------------|
-| 1 | |
-| 2 | |
-| 3 | |
-| 4 | |
-| 5 | |
-
-> Quality check: Does each outcome describe value from the customer's perspective?
-> Quality check: Is each outcome distinct from the business outcome? (Product outcomes are customer-level, not business-level.)
-> Quality check: Have you avoided feature descriptions? ("Self-service portal" is a feature, not an outcome.)
-> Quality check: Do you have between 2 and 5 product outcomes? No more than 5.
-> Quality check: Do the product outcomes use role names (e.g., "HR managers"), not individual persona names (e.g., "Maya")?
-> Capacity check: Product outcome statements should be ~15-20 words.
-
-## 4. Product Success Metrics
-
-How do you measure whether each product outcome is being achieved?
-
-| # | Product Success Metric | Related Outcome | Status |
-|---|----------------------|-----------------|--------|
-| 1 | | | Defined / TBD |
-| 2 | | | Defined / TBD |
-| 3 | | | Defined / TBD |
-| 4 | | | Defined / TBD |
-| 5 | | | Defined / TBD |
-
-> Quality check: Are these leading indicators that the product team can measure?
-> Quality check: Is each metric tied to a specific product outcome?
-> Quality check: Are these about outcome achievement, not product health? (Uptime is health, not success.)
-
-## 5. Product Health Metrics
-
-How do you measure whether the product itself is working correctly?
-
-| # | Product Health Metric | Target |
-|---|---------------------|--------|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-
-> Quality check: Are these operational metrics (uptime, performance, error rates, adoption)?
-> Quality check: Are they separate from product success metrics?
-
-## Solution Summary (from Solution Hypothesis Statement play, if available)
-
-> [Paste or summarize the solution hypothesis here, or note "Not yet defined"]
-
-## Causal Chain Review
-
-- Do the product outcomes collectively support the business outcome?
-- Are there gaps in the chain?
-- Are any product outcomes actually business outcomes in disguise?
-- Are any product outcomes actually features?
-
-## Notes (optional)
-
-- Metrics that need further definition:
-- Assumptions to validate:
-- Cross-references to resolve:
 ```
 
-###### Usage Guidance
-
-###### Filling the Template
-
-1. Start with **Product Context** to anchor who this is for.
-2. Add the **Problem Statement** if one exists from previous work.
-3. Define the **Business Outcome** first. Everything else flows from it.
-4. Add **Business Success Metrics** (even if some are TBD).
-5. Define **Product Outcomes** (2-5). These describe what the customer achieves.
-6. Add **Product Success Metrics** for each product outcome.
-7. Add **Product Health Metrics** for the product itself.
-8. Add the **Solution Summary** if one exists.
-9. Walk through the **Causal Chain Review** to verify connections.
-
-###### How Many Product Outcomes
-
-The playbook sets a hard limit of 2-5. Default to 2-3 for a focused product. Use 4-5 only when the product serves multiple distinct user roles or the business outcome is broad enough to require multiple paths.
-
-If you find yourself writing more than 5, either:
-
-- consolidate related outcomes into a single, broader outcome
-- split into multiple trees, each with a different business outcome
-
-###### What Goes in the Product Outcome Statements
-
-Write each product outcome as a statement about the customer's improved state. Use role names (e.g., "HR managers," "field technicians," "compliance officers"), not individual persona names (e.g., "Maya," "Carlos").
-
-Do not use:
-
-- feature descriptions ("The product provides...")
-- implementation details ("Automated workflow for...")
-- business metrics ("Revenue increases by...")
-- internal team goals ("The engineering team ships...")
-
-###### Connecting to Other Skills
-
-- **Upstream:** psk-framing-the-problem provides the Problem Statement; psk-solution-hypothesis provides the Solution Summary
-- **Parallel:** psk-jobs-to-be-done produces product outcomes that may feed into this tree
-- **Downstream:** Section Two (this skill, Modality 2) updates the tree after discovery and define work
-
----
-
-###### Section Two: Updating the Outcome Tree After Discovery
-
-Use this scaffold when returning to the Outcome Tree after completing discovery work. This is not a new artifact. It is an update pass on the Section One artifact above.
-
-###### Prerequisites
-
-Before running Section Two, the PM should have completed at least one of:
-
-- empathy interviews (psk-empathy-interviews)
-- solution hypothesis validation (psk-solution-hypothesis)
-- lo-fi experimentation (psk-lofi-experimentation)
-- market or customer research
-- post-launch measurement data
-
-###### Update Scaffold
-
-For each section of the Section One artifact, walk through:
-
-```markdown
-## Section Two: Outcome Tree Update
-
-Date of update:
-Discovery activities completed since Section One:
-
-### Product Outcome Review
-
-| # | Original Product Outcome | Status | Revised Product Outcome (if changed) | Evidence |
-|---|-------------------------|--------|--------------------------------------|----------|
-| 1 | [from Section One] | Validated / Invalidated / Revised / New | [updated text or "unchanged"] | [what discovery revealed] |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
-| 5 | | | | |
-
-> Quality check: Is each status decision backed by specific evidence, not intuition?
-> Quality check: Are you still within 2-5 product outcomes after revisions?
-> Quality check: Did you retire outcomes that discovery invalidated rather than keeping them "just in case"?
-
-### Metrics Update
-
-| Metric Type | Metric | Baseline | Target | Actual (if post-launch) | Status Change |
-|-------------|--------|----------|--------|------------------------|---------------|
-| Business Success | | | | | Was TBD, now Defined / Unchanged / Revised |
-| Product Success | | | | | |
-| Product Health | | | | | |
-
-> Quality check: Have all TBD metrics from Section One been resolved or explicitly deferred with a reason?
-> Quality check: Are baselines grounded in real data, not estimates?
-
-### Causal Chain Reassessment
-
-- Which links in the chain did discovery strengthen?
-- Which links did discovery weaken or break?
-- Are there new gaps that Section One missed?
-
-### Changes Summary
-
-- Product outcomes added:
-- Product outcomes retired:
-- Product outcomes revised:
-- Metrics defined (were TBD):
-- Metrics revised:
-```
-
-###### When to Run Section Two
-
-Section Two adds value when the PM has new evidence that changes the tree. Common triggers:
-
-- Completed empathy interviews revealed different customer priorities than assumed
-- Solution hypothesis testing invalidated an assumed product outcome
-- Market research shifted the competitive context
-- Post-launch data shows actual vs. planned variance
-- Business strategy changed, altering the business outcome or its metrics
-
-Section Two does not add value when:
-
-- The PM has not done discovery work since Section One (the tree will not change)
-- The only change is cosmetic rewording (edit the Section One artifact directly)
-
-###### Capacity Reference
-
-See [Template and capacity guidance](playbook-skills.md#psk-outcome-tree--template) for the exact word and character budgets per field.
-
-| Field | Word Budget | Guidance |
-|-------|-------------|----------|
-| Business Outcome | ~15-25 | Specific, measurable business goal |
-| Business Success Metric | ~10-15 | Measurable indicator with units |
-| Product Outcome | ~15-20 | Customer-centered value statement |
-| Product Success Metric | ~10-15 | Leading indicator tied to an outcome |
-| Product Health Metric | ~5-10 | Operational metric with target |
+- Use the same tree for Sections One and Two. Leave the problem and solution open when not yet defined. On review, change entries only in light of real evidence; add outcome branches as needed.
+- Include 2-5 customer-centered product outcomes with specific success metrics; keep operational health metrics distinct. In Section Two, record Keep / Revise / Retire decisions, new evidence, and changes to metrics and the causal chain below the canvas.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
+- **Field capacity:** Business Outcome: ~15-25; Business Success Metric: ~10-15; Product Outcome: ~15-20; Product Success Metric: ~10-15; Product Health Metric: ~5-10.
 
 #### psk-outcome-tree / Examples
 
@@ -1930,24 +1436,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-market-selection-sizing--template) for the scaffold.
+Use [Output Template](playbook-skills.md#psk-market-selection-sizing--template) for the scaffold.
 
 
-###### Required Output Convention
-
-Default to a **one-page market analysis that mirrors the template**:
-
-- **Market Selection:** the market name, and a PESTEL with one short entry per force, each tagged with a source ID or marked as an open question
-- **Total Addressable Market:** one or two sized facts, each with a source ID
-- **Segments 1 and 2:** name, one- or two-sentence description, and the users, buyers, and influencers operating in it
-- **SAM per segment:** the counting logic as a short formula, with units and a range
-- **SOM per segment:** the share basis and units × price = annual revenue, as a range, or "deferred until solutions are ideated"
-- **Source register** below the artifact: ID, source, date, what it supports
-- **Open questions** below the register: the `[TO SOURCE]` blanks and PESTEL questions, ranked by how much they could change the sizing
-
-Use the provenance tags shared across this library wherever content is not the PM's own: `[RESEARCH]` with a source ID for anything found, `[AI-SUGGESTED, VALIDATE THIS]` for forces, segments, or cut logic you proposed. Mark numbers with no source `[TO SOURCE]`, never a guessed value.
-
-Keep entries compact. The template's PESTEL cells, segment descriptions, and sizing boxes are small.
 
 ###### If the PM Brings a Draft
 
@@ -2033,9 +1524,12 @@ The user decides what comes next. Revisit this artifact as discovery produces ev
 
 #### psk-market-selection-sizing / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Market Selection & Sizing
 
 | Market Selection | Total Addressable Market (TAM) |
 |---|---|
@@ -2046,7 +1540,7 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | **1:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
 | **2:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
 
-###### External forces to investigate
+### External forces to investigate
 
 | PESTEL force | Relevant finding or question | Source |
 |---|---|---|
@@ -2056,107 +1550,11 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | Technological | {{finding or open question}} | {{source}} |
 | Environmental | {{finding or open question}} | {{source}} |
 | Legal | {{finding or open question}} | {{source}} |
-
-The PESTEL table is a companion worksheet for the Playbook's AI exercise. Source every sizing input, keep units consistent, and defer SOM for a new product until solutions have been considered.
-
-###### When to Use This
-
-Use this template in the **Context** phase, before Jobs-to-Be-Done and Personas, to name the market a product serves, understand the forces acting on it, cut it into segments, and size the opportunity. It is a first pass you will revisit as you learn more.
-
-Downstream: the segments and the people named in them feed psk-jobs-to-be-done, psk-proto-persona, psk-empathy-interviews, and psk-positioning-statement.
-
-###### Template
-
-```markdown
-# Market Selection & Sizing
-
-## Context
-- Product or product idea (existing / new):
-- Who it is for, and the benefit it provides:
-- Decision this analysis informs:
-- Counting unit (sites, firms, accounts, people, ...):
-
-## 1. Market Selection
-- Market:
-
-### PESTEL
-| Force | Entry | Source or status |
-|---|---|---|
-| Political | | [S#] / OPEN QUESTION |
-| Economic | | |
-| Social | | |
-| Technological | | |
-| Environmental | | |
-| Legal | | |
-
-> Quality check: Is the market named around who the product is for and the benefit, at a level you can analyze and size?
-> Quality check: Is every entry specific to this market? A force that fits any market is generic. Replace it, or mark it OPEN QUESTION.
-> Capacity check: One short line per force.
-
-## Total Addressable Market (TAM)
-- Sized fact 1: [S#]
-- Sized fact 2: [S#]
-- TAM (range, in the counting unit):
-
-## 2. Segments
-
-### Segment 1:
-- Description (traits, goals, preferences, behaviors that make it unique):
-- Cut logic (what distinguishes it from Segment 2, stated so it can be tested):
-- Users:
-- Buyers:
-- Influencers:
-
-### Segment 2:
-- Description:
-- Cut logic:
-- Users:
-- Buyers:
-- Influencers:
-
-> Quality check: Do the segments differ by needs, goals, and behaviors, not just by industry or size?
-> Quality check: Does every segment have a real user and buyer in it?
-> Provenance check: Tag suggested segments and cut logic `[AI-SUGGESTED, VALIDATE THIS]` until the team or a source confirms them.
-
-## 3. Size the Market & Segments
-
-### Serviceable Addressable Market (SAM)
-| Segment | Counting logic (formula) | Inputs and sources | SAM (range) |
-|---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-
-### Serviceable Obtainable Market (SOM), annual revenue
-| Segment | Share basis (competition, reach, win rate, capacity, horizon) | Units x annual price | SOM (range) |
-|---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-
-> Quality check: Does every input have a source ID or `[TO SOURCE]`? No guessed values.
-> Quality check: Same counting unit throughout? Is SOM <= SAM <= TAM?
-> Quality check: Is every market share justified by competition and capacity, not assumed?
-> Quality check: Ranges, not single numbers? Triangulated from more than one approach?
-> SOM rule: With no product yet, write "deferred until solutions are ideated," or show a conditional formula with the price marked as an assumption.
-
-## Source Register
-| ID | Source (title, publisher, link) | Date | What it supports |
-|---|---|---|---|
-| S1 | | | |
-
-## Open Questions
-Ranked by how much the answer could change the sizing.
-1.
-2.
-3.
 ```
 
-###### Usage Guidance
-
-- Work the three parts in order: market, then segments, then size.
-- Keep entries compact. The canonical template's PESTEL cells, segment boxes, and sizing boxes are small.
-- Every number needs a source the PM can check. A number without one is `[TO SOURCE]`.
-- The "is it worth it" judgment stays with the PM and their team.
-- Revisit this artifact as discovery produces evidence.
+- The PESTEL table is a companion worksheet for the Playbook's AI exercise. Source every sizing input, keep units consistent, and defer SOM for a new product until solutions have been considered.
+- Use sourced TAM facts, two segments with users/buyers/influencers, SAM counting formulas with units and ranges, and SOM share basis with units × annual price, or defer SOM until solutions are ideated. Put the dated source register and ranked open questions below. Tag research with source IDs, suggestions as [AI-SUGGESTED, VALIDATE THIS], and unsourced numbers [TO SOURCE]; never guess them.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
 
 #### psk-market-selection-sizing / Examples
 
@@ -2378,23 +1776,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-jobs-to-be-done--template) for the full scaffold.
+Use [Output Template](playbook-skills.md#psk-jobs-to-be-done--template) for the full scaffold.
 
 
-###### Required Output Convention
-
-Default to a **clean, paste-ready two-table artifact**.
-
-That means:
-
-- fill both tables (Job Statement + Persona on the left, Product Outcome & Context on the right)
-- produce exactly 10 job rows covering all three job types unless the user asks for a different count
-- produce at least 10 product outcomes (one or more per job)
-- keep job statements short enough for the template table cells (~8-10 words)
-- keep product outcomes short enough for the template table cells (~12-14 words)
-- explanation belongs below the artifact, not inside the table cells
-
-The artifact comes first. Commentary is secondary.
 
 ###### If the PM Brings a Draft
 
@@ -2585,146 +1969,24 @@ Present these as options, not as mandatory steps. The user decides what comes ne
 
 #### psk-jobs-to-be-done / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Jobs-to-Be-Done & Outcomes
 
 | Job Statement | Persona | Product Outcome & Context |
 |---|---|---|
 | {{functional job: action verb and object}} | {{customer role}} | {{direction, metric, and context}} |
 | {{emotional job: feel an emotion when something happens}} | {{customer role}} | {{direction, metric, and context}} |
 | {{social job: seen a certain way by someone}} | {{customer role}} | {{direction, metric, and context}} |
-
-Add rows as needed. Keep jobs separate from outcomes and solutions. You can draft jobs now and return to outcomes after customer research.
-
-###### When to Use This
-
-Use this template during **Discover + Investigate** to capture what your target customers are trying to accomplish and what success looks like for them. Pair this with persona work - the playbook says to consider Jobs-to-Be-Done and Persona at the same time.
-
-This template supports **two steps** that can be completed together or at different times:
-
-- **Step One:** Fill the Job Statements & Personas table (Section 1). This can be done pre-discovery.
-- **Step Two:** Fill the Product Outcomes table (Section 2). This is often done after empathy interviews provide evidence about what outcomes customers actually care about.
-
-###### Template
-
-```markdown
-# Jobs-to-Be-Done & Outcomes
-
-## Product Context
-
-- Product or service:
-- Target market segment:
-- Primary user persona:
-- Buyer persona (if different):
-
-## 1. Job Statements & Personas
-
-Write job statements using the Productside formats:
-- **Functional:** [Action verb] + [object of the action]
-- **Emotional:** Feel [Emotion] when [Circumstance]
-- **Social:** Seen as [Social Perception] to [whom]
-
-| # | Type | Job Statement | Persona |
-|---|------|---------------|---------|
-| 1 | F | | |
-| 2 | F | | |
-| 3 | F | | |
-| 4 | F | | |
-| 5 | F | | |
-| 6 | F | | |
-| 7 | E | | |
-| 8 | E | | |
-| 9 | S | | |
-| 10 | S | | |
-
-> Quality check: Does every job describe customer progress, not a product feature or internal team task?
-> Quality check: Are all three job types represented (Functional, Emotional, Social)?
-> Quality check: Would the named persona recognize this as something they are actually trying to do?
-> Quality check: Are rows distributed across multiple personas, not one repeated role?
-> Capacity check: Job statements should be ~8-10 words. Persona entries should be 2-3 words (a role title).
-
-## 2. Product Outcomes
-
-For each job, express the desired product outcomes using:
-**Direction + Metric + Context/Circumstance**
-
-| # | Product Outcome & Context | Related Job(s) |
-|---|--------------------------|-----------------|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
-
-> Quality check: Does every outcome start with a direction word (reduce, increase, minimize, improve, eliminate)?
-> Quality check: Is every outcome measurable - could you tell if it happened?
-> Quality check: Are these things the *customer* wants to achieve, not internal business metrics?
-> Quality check: Have you avoided feature requests disguised as outcomes ("have a dashboard that...")?
-> Capacity check: Product outcomes should be ~12-14 words per row.
-
-## Evidence Notes (optional)
-
-- What is well-supported by evidence:
-- What is still assumption:
-- Recommended next validation steps:
 ```
 
-###### Usage Guidance
-
-###### Filling the Template
-
-**Step One (can be done pre-discovery):**
-
-1. Start with **Product Context** to anchor who this is for.
-2. Fill **Job Statements** starting with functional jobs, then adding emotional and social jobs. Use the Productside sentence formats - do not improvise different structures.
-
-**Step Two (strongest after empathy interviews):**
-
-3. Fill **Product Outcomes** for each job. One job can have multiple outcomes. Use Direction + Metric + Context. If you completed empathy interviews between steps, let customer language inform the outcome statements.
-4. The **Evidence Notes** section is optional and trailing. Do not let it displace or delay the main artifact.
-
-###### How Many Rows
-
-The canonical template has 12 rows. Default to 10 filled rows:
-
-- at least 5-6 functional jobs
-- at least 2 emotional jobs
-- at least 2 social jobs
-- at least 10 product outcomes (one or more per job)
-- distribute rows across multiple personas, not one repeated role
-
-Add more rows if the evidence supports them. Do not pad with vague jobs to fill the template.
-
-###### What Goes in the Persona Column
-
-Use a concrete role title that reflects the actual customer - the person who has this job in the field. If you built a proto-persona already, reuse that persona name.
-
-Do not use:
-- "User" (too vague)
-- "Stakeholder" (too abstract)
-- The Product Manager's own title (unless the product truly serves PMs)
-
-###### Connecting to Other Skills
-
-- **Upstream:** Proto-persona (the persona names in this template should match)
-- **Downstream:** Problem Identification uses the jobs, pains, and outcomes from this artifact
-- **Parallel:** The Outcome Tree (Template 03) uses product outcomes from this skill as input
-
-###### Capacity Reference
-
-See [Template and capacity guidance](playbook-skills.md#psk-jobs-to-be-done--template) for the exact word and character budgets per field.
-
-| Field | Word Budget | Guidance |
-|-------|-------------|----------|
-| Job Statement | ~8-10 | Compact action phrase; use Productside format |
-| Persona | ~2-3 | Role title only |
-| Product Outcome | ~12-14 | Direction + Metric + Context; one sentence max |
+- Add rows as needed. Keep jobs separate from outcomes and solutions. You can draft jobs now and return to outcomes after customer research.
+- Default to 10 jobs across functional, emotional, and social types and at least 10 linked outcomes, unless the user requests another count. Add rows as needed. Job statements may precede discovery; product outcomes should reflect real interview learning.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
+- **Field capacity:** Job Statement: ~8-10; Persona: ~2-3; Product Outcome: ~12-14.
 
 #### psk-jobs-to-be-done / Examples
 
@@ -2900,27 +2162,7 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-proto-persona--template) for the full scaffold.
-
-
-###### Required Output Convention
-
-Default to a **clean persona artifact** that a human can use directly.
-
-The artifact comes first. Commentary is secondary.
-
-That means:
-
-- fill every main section of the persona
-- keep each section sized to the canonical carrying capacity
-- do not add analysis, ranking, or advice before the artifact is complete
-
-The output comes in two stages:
-
-1. **Working draft.** Every line ends with its provenance tag (`[FROM YOU]`, `[RESEARCH]`, `[AI-SUGGESTED, VALIDATE THIS]`). Tags are the only annotation allowed inside the fields. They are short and sit at the end of the line, so the field content still fits the template.
-2. **Committed copy.** Once the PM accepts the draft, offer a clean, paste-ready copy with the tags removed, followed by a short **Riskiest Assumptions** list built from the AI-suggested lines, ranked by what to test first. The tags move out of the fields, but they never disappear.
-
-If the PM asks for a clean copy straight away, give it, but still end with the Riskiest Assumptions list.
+Use [Output Template](playbook-skills.md#psk-proto-persona--template) for the canvas and its completion rules.
 
 ###### If the PM Brings a Draft
 
@@ -3108,124 +2350,24 @@ As research progresses:
 
 #### psk-proto-persona / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook's fields and layout; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Persona
 
 | Name | Bio & Demographics | Quotes |
 |---|---|---|
 | {{name and role}} | {{short backstory and relevant demographics}} | {{quotes}} |
-| **Portrait** | **Desired Outcomes &#124; Goals** | **Needs &#124; Pains** |
+| **Portrait** | **Desired Outcomes \| Goals** | **Needs \| Pains** |
 | {{photo or portrait description}} | {{what this person wants to achieve}} | {{needs, frustrations, and barriers}} |
-
-Keep each field short. In a working draft, mark supplied beliefs, research, and AI suggestions separately. Invented quotes are assumptions, never customer evidence.
-
-Use this template to build a **Productside-style proto-persona** for the primary user first, then optionally the buyer.
-
-Tag every line of the working draft with where it came from:
-
-- `[FROM YOU]` - the PM or their stakeholders supplied it
-- `[RESEARCH]` - it came from evidence; name the source under Proto-Persona Caveats
-- `[AI-SUGGESTED, VALIDATE THIS]` - a filled gap; a guess to test first
-
-Tags go at the end of the line and are the only annotation allowed inside the fields. When the PM commits the persona, the clean copy drops the tags from the fields and keeps the Riskiest Assumptions list.
-
-###### When to Use This
-
-Use this when you need a working customer profile before full validation, and you want the team to have a shared understanding of who the product is serving.
-
-###### Template
-
-```markdown
-# Proto-Persona
-
-## Persona Type
-- User, Buyer, or Influencer:
-- Validation status: Proto-persona / Validated persona
-- Confidence level: Low / Medium / High
-
-## Product Context
-- Product or service:
-- Problem space:
-- Why this persona matters:
-
-## Name & Portrait
-- Name (alliterative, first name + role, e.g. "Henry HR Specialist"):
-- Portrait description:
-
-> Quality check: The persona should feel specific enough to remember and discuss. Avoid placeholders like "User A" unless this is a temporary working draft.
-
-## Bio & Demographics
-- Role / title:
-- Industry or operating context:
-- Organization context:
-- Seniority or experience level:
-- Relevant demographics:
-- Backstory:
-
-> Quality check: Include only demographics and background that actually help the team understand product behavior, needs, or constraints.
-
-## Quotes
-- Quote 1:
-- Quote 2:
-- Quote 3:
-
-> Quality check: Quotes should reveal how this person thinks, speaks, or feels. Avoid generic lines like "I want better tools."
-> Provenance check: Invented quotes are always `[AI-SUGGESTED, VALIDATE THIS]`. Only words a real customer said are `[RESEARCH]`.
-> Capacity check: Keep quotes compact enough to fit the canonical quotes field.
-
-## Needs | Pains
-- Pain or need 1:
-- Pain or need 2:
-- Pain or need 3:
-- What they are trying to accomplish, and the behavior we observe:
-
-> Quality check: These should describe meaningful friction, unmet need, or frustration. Make them specific enough that the team can respond to them.
-> Capacity check: Keep this section concise enough to paste into the canonical pain field.
-
-## Desired Outcomes | Goals
-- Desired outcome or goal 1:
-- Desired outcome or goal 2:
-- Desired outcome or goal 3:
-- Attitudes and influences (beliefs, people and tools they trust, pressures):
-
-> Quality check: Keep this future-state oriented. These are not tasks or features. They are the improvements this person wants in their work or life.
-> Capacity check: Write compact future-state statements, not long rationale.
-
-## Proto-Persona Caveats
-- What still feels provisional:
-- What should be validated next:
-- Highest-priority research gaps:
-- Evidence sources (for `[RESEARCH]` lines):
-
-## Riskiest Assumptions
-The AI-suggested lines that would most change this persona if wrong, ranked by what to test first.
-1.
-2.
-3.
-
-> Quality check: Does every line above carry a provenance tag? Is any AI-suggested line passed off as the PM's belief or as research?
-> Focus check: Does this persona describe the center of one segment, or a blurry everyone?
-
-## Buyer Relationship
-- Is this person also the buyer?
-- If not, who likely buys or approves?
-- What tension might exist between user needs and buyer priorities?
-
-## Research Next Steps
-- Who should we interview next?
-- What should we validate first?
-- Which assumptions are riskiest?
 ```
 
-###### Usage Guidance
-
-- Build the **user persona first**.
-- Only then create a separate buyer persona if the buyer is materially different.
-- Keep the proto nature explicit until research confirms the profile.
-- Do not use confidential client details in examples or shareable artifacts.
-- Keep provenance tags short and at the end of each line. Keep validation notes concise unless the user explicitly asks for heavier evidence annotation.
-- Complete every main persona section before adding any commentary.
+- Keep entries compact enough for the Playbook fields. The [capacity rules](#canonical-capacity-rules) apply; explanations belong below the canvas.
+- In a working draft, tag every line `[FROM YOU]`, `[RESEARCH]`, or `[AI-SUGGESTED, VALIDATE THIS]`. Only real customer words may be research quotes. Invented quotes must be tagged as assumptions.
+- When the user accepts the draft or asks for a clean copy, remove tags from the canvas and retain sources and a ranked **Riskiest Assumptions** list below it. Include validation status and necessary context there; a proto-persona stays provisional until supported by research.
+- For an existing research-based persona, follow the review process above. Improve only what the research supports; do not add content merely to fill a field.
 
 #### psk-proto-persona / Examples
 
@@ -3403,17 +2545,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-empathy-interviews--template) for the full scaffold.
+Use [Output Template](playbook-skills.md#psk-empathy-interviews--template) for the full scaffold.
 
 
-###### Required Output Convention
-
-This skill produces artifacts in **three phases**. Not all phases happen in a single session:
-
-- **Phase 1 output:** The decision and learning objectives, 4-5 topic areas, the PM's interview questions (reviewed) with follow-up probes, and a conduct reference card. Optionally, a rehearsal and its technique review.
-- **Phase 3 output:** A structured findings board with Jobs-to-Be-Done, Desired Outcomes, Problems, and Feels/Appears entries sized for the canonical template.
-
-The PM returns to the agent after conducting the interview (Phase 2) to get help with Phase 3.
 
 ###### If the PM Brings a Draft
 
@@ -3560,11 +2694,14 @@ Present these as options, not as mandatory steps. The user decides what comes ne
 
 #### psk-empathy-interviews / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Prepare your questions
+# Empathy Interviews
+
+### Prepare your questions
 
 | Interview preparation | Your question |
 |---|---|
@@ -3574,300 +2711,19 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | What they have tried | {{open-ended question}} |
 | What works and what remains difficult | {{open-ended question}} |
 
-###### Document your findings
+### Document your findings
 
 | Jobs-to-Be-Done | Desired Outcomes |
 |---|---|
 | {{jobs from real interview notes}} | {{outcomes from real interview notes}} |
 | **Problems** | **Feels/Appears** |
 | {{problems from real interview notes}} | {{observed or reported feelings and behavior}} |
-
-Prepare your own questions. Fill findings from real interviews only; leave that section blank during simulated practice.
-
-###### When to Use This
-
-Use this template during **Discover + Investigate** to prepare for empathy interviews, guide conduct, and document findings. This is a process skill that spans three phases - preparation, interview conduct (PM does this in the field), and documentation.
-
-###### Template
-
-###### Phase 1: Interview Preparation
-
-```markdown
-# Empathy Interview Preparation
-
-## Product Context
-
-- Product or service:
-- Target market segment:
-- Target interviewee role:
-- Interviewee's primary job:
-
-## Decision These Interviews Inform
-
-- Decision:
-- Who makes it, and by when:
-
-## Learning Objectives
-
-What do we need to learn to make that decision? What assumptions need testing?
-
-1.
-2.
-3.
-4.
-5.
-
-> Quality check: Are these learning objectives specific enough to guide question selection?
-> Quality check: Do they focus on the customer's reality, not on validating a feature idea?
-> Quality check: Does every learning objective trace to the decision above?
-
-## Topic Areas
-
-4-5 areas to explore. They let the interviewee steer and tell stories while you dig deeper. Aim them at the persona's jobs, desired outcomes, and the root-cause problems behind their pains.
-
-| # | Topic Area | Learning Objective It Serves | Example Open-Ended Question |
-|---|------------|------------------------------|-----------------------------|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
-
-## Interview Questions
-
-Prepare 5-8 open-ended questions in your own words, a few per topic area. Do not follow this list rigidly - explore deeper when the customer opens a thread.
-
-| # | Question | Follow-Up Probes | Objective |
-|---|----------|-----------------|-----------|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
-| 6 | | | |
-| 7 | | | |
-| 8 | | | |
-
-> Quality check: Does every question start with "Can you...", "Tell me about...", "What...", "How...", or "Why..."?
-> Quality check: Does any question mention the product name, a feature, or a specific solution? If yes, rewrite it.
-> Quality check: Could any question be answered with just "yes" or "no"? If yes, convert to open-ended.
-> Quality check: Do the questions cover: daily workflow, pain points, current solutions, impact, and emotional experience?
-> Quality check: Does every question name the learning objective it serves? Cut any that don't.
-> Capacity check: Questions should be ~15-20 words. Follow-up probes should be ~8-12 words.
 ```
 
-###### Phase 2: Conduct Guidance (Reference Card)
-
-```markdown
-# Interview Conduct Reference Card
-
-## Before the Interview
-- [ ] Rehearse your technique (optional): one tough moment at a time, out loud if you can. Practice only; nothing from it goes into findings.
-- [ ] Review learning objectives
-- [ ] Have questions accessible but not as a rigid script
-- [ ] Set up note-taking (or have a teammate take notes)
-- [ ] Test recording equipment if applicable (with permission)
-
-## During the Interview
-
-**Opening**
-- Introduce yourself and explain why you are talking with them
-- Set expectations: "There are no right or wrong answers - I want to learn from your experience"
-- Ask permission to take notes or record
-
-**Core Rules**
-- 70% listening, 30% talking
-- Ask about specific recent occurrences ("Tell me about the last time...")
-- Dig deeper on surface answers ("Why?", "Can you say more about that?", "What happened next?")
-- Do NOT mention the product, pitch features, or suggest solutions
-- Do NOT ask yes/no questions - convert to open-ended
-- Do NOT ask "Would you use a tool that...?" or "How would you feel about...?"
-
-**Watch For**
-- Inconsistencies between what they say, feel, do, and think
-- Emotional reactions - frustration, pride, resignation, anxiety
-- Workarounds and hacks they have built
-- Language they use to describe their work (capture exact words)
-
-**If You Get Stuck**
-- Ask "Why?"
-- Ask "Tell me more"
-- Ask "Can you give me a specific example?"
-
-**Closing**
-- "Is there anything else you'd like to share about your experience?"
-- Thank them
-- Ask if they are open to further conversations or testing
-
-## After the Interview
-- [ ] Document findings within 24 hours (use Phase 3)
-- [ ] Share raw notes with teammates who listened in
-- [ ] Note what surprised you - surprises are the highest-signal findings
-```
-
-###### Phase 3: Document Findings
-
-```markdown
-# Empathy Interview Findings
-
-## Interview Context
-
-- Interviewee role:
-- Date:
-- Interview duration:
-- Product context:
-- Interviewer(s):
-
-## Raw Quotes
-
-Capture 4-6 direct quotes - the customer's actual words, not paraphrased.
-
-| # | Quote |
-|---|-------|
-| 1 | |
-| 2 | |
-| 3 | |
-| 4 | |
-| 5 | |
-| 6 | |
-
-> Quality check: Are these the customer's actual words, or a paraphrase? Use their language.
-> Capacity check: Quotes should be ~15-20 words each.
-
-## Findings Board
-
-### Jobs-to-Be-Done
-
-What is the customer trying to accomplish? Discovered from their stories.
-
-| # | Job (Functional / Emotional / Social) |
-|---|---------------------------------------|
-| 1 | |
-| 2 | |
-| 3 | |
-| 4 | |
-| 5 | |
-| 6 | |
-
-> Quality check: Do these jobs come from what the customer said, not what you assumed before the interview?
-> Quality check: Are all three job types represented if the evidence supports them?
-> Capacity check: ~6-8 words per entry (sticky-note sized).
-
-### Desired Outcomes
-
-What does success look like for the customer? Use Direction + Metric + Context.
-
-| # | Desired Outcome |
-|---|-----------------|
-| 1 | |
-| 2 | |
-| 3 | |
-| 4 | |
-
-> Quality check: Does every outcome use the Direction + Metric + Context format?
-> Quality check: Are these the customer's desired outcomes, not your product's value propositions?
-> Capacity check: ~8-12 words per entry.
-
-### Problems
-
-Friction, blockers, and pain points observed during the interview.
-
-| # | Problem |
-|---|---------|
-| 1 | |
-| 2 | |
-| 3 | |
-| 4 | |
-| 5 | |
-| 6 | |
-
-> Quality check: Are these concrete and specific, not abstract categories like "inefficiency"?
-> Quality check: Did the customer describe this problem, or are you inferring it?
-> Capacity check: ~8-12 words per entry (sticky-note sized).
-
-### Feels / Appears
-
-Emotional and behavioral observations. What the customer appeared to feel, not just what they said.
-
-| # | Observation |
-|---|-------------|
-| 1 | |
-| 2 | |
-| 3 | |
-| 4 | |
-
-> Quality check: Do these capture emotions and behaviors, not just opinions?
-> Quality check: Did you note any say/feel/do/think inconsistencies?
-> Capacity check: ~6-10 words per entry (sticky-note sized).
-
-## Key Insights
-
-- What surprised you:
-- What confirmed prior assumptions:
-- What contradicted prior assumptions:
-- What needs more interviews to validate:
-
-## Evidence Notes
-
-- What is well-supported by this interview:
-- What is still a single data point:
-- Recommended next steps:
-```
-
-###### Usage Guidance
-
-###### The Three Phases
-
-This template covers a multi-session process:
-
-1. **Phase 1 (Preparation)** - the agent helps name the decision, define learning objectives, choose topic areas, review the PM's questions, and optionally rehearse technique. This happens before the interview.
-2. **Phase 2 (Conduct)** - the PM takes the reference card into the field and conducts the interview. The agent cannot do this step.
-3. **Phase 3 (Documentation)** - the PM returns with raw notes. The agent helps structure findings into the board format.
-
-The PM may complete Phase 1, leave for days or weeks, and return for Phase 3. That is normal.
-
-###### How Many Questions
-
-The canonical template has 6 question slots. Default to 5-8 questions:
-
-- 1-2 opening questions about the person's role and daily work
-- 2-3 core questions exploring the target problem area
-- 1-2 questions about current solutions and impact
-- 1 closing question
-
-Add follow-up probes for each question. Do not over-prepare - 8 questions is a ceiling, not a target.
-
-###### Findings Board Sizing
-
-The findings board maps to the canonical template's sticky-note grid:
-
-| Section | Entries | Words per Entry | Guidance |
-|---------|---------|-----------------|----------|
-| Jobs-to-Be-Done | 4-6 | ~6-8 | Use Productside JTBD formats |
-| Desired Outcomes | 3-4 | ~8-12 | Direction + Metric + Context |
-| Problems | 4-6 | ~8-12 | Concrete, specific observations |
-| Feels/Appears | 4 | ~6-10 | Emotional and behavioral |
-| Raw Quotes | 4-6 | ~15-20 | Customer's actual words |
-
-###### Connecting to Other Skills
-
-- **Upstream:** Proto-persona (grounds the interview target and questions); JTBD (provides assumptions to test)
-- **Downstream:** Problem Identification uses the problems and jobs from this artifact; proto-persona refinement uses the quotes and emotional observations
-- **Parallel:** JTBD can be updated with newly discovered jobs and outcomes from the interview
-
-###### Capacity Reference
-
-See [Template and capacity guidance](playbook-skills.md#psk-empathy-interviews--template) for the exact word and character budgets per field.
-
-| Field | Word Budget | Guidance |
-|-------|-------------|----------|
-| Interview Question | ~15-20 | Open-ended, no product mentions |
-| Follow-Up Probe | ~8-12 | Dig deeper: "Why?", "Tell me more" |
-| Raw Quote | ~15-20 | Customer's actual words |
-| Job-to-Be-Done | ~6-8 | Sticky-note sized; Productside format |
-| Desired Outcome | ~8-12 | Direction + Metric + Context |
-| Problem | ~8-12 | Sticky-note sized; concrete observation |
-| Feels/Appears | ~6-10 | Sticky-note sized; emotional/behavioral |
+- Prepare your own questions. Fill findings from real interviews only; leave that section blank during simulated practice.
+- Preparation includes the decision, learning objectives, 4-5 topics, your reviewed questions and probes, and a conduct reference. Complete findings only after real interviews. Rehearsal feedback is not customer evidence.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
+- **Field capacity:** Interview Question: ~15-20; Follow-Up Probe: ~8-12; Raw Quote: ~15-20; Job-to-Be-Done: ~6-8; Desired Outcome: ~8-12; Problem: ~8-12; Feels/Appears: ~6-10.
 
 #### psk-empathy-interviews / Examples
 
@@ -4008,21 +2864,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-affinity-mapping--template) for the scaffold.
+Use [Output Template](playbook-skills.md#psk-affinity-mapping--template) for the scaffold.
 
 
-###### Required Output Convention
-
-Default to a **clean, paste-ready artifact**.
-
-That means:
-
-- at least three labeled theme clusters, each with grouped observation bullets
-- at least three key insights, each with a one-sentence title and a short paragraph
-- observation bullets kept short (8-12 words each)
-- key insight paragraphs sized for the template (50-80 words)
-- explanation and methodology notes below the artifact, not inside the fields
-- the map states who grouped it: **the team** (coached) or **AI draft grouping: for the team to challenge**
 
 ###### Step 1: Check the Source Data
 
@@ -4126,11 +2970,14 @@ After delivering the completed affinity map, offer three paths:
 
 #### psk-affinity-mapping / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Group your observations
+# Affinity Mapping
+
+### Group your observations
 
 | Group 1 | Group 2 |
 |---|---|
@@ -4143,166 +2990,12 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | **1** | {{insight supported by the observations}} |
 | **2** | {{insight supported by the observations}} |
 | **3** | {{insight supported by the observations}} |
-
-Make as many groups as the research needs. You group the observations, name the themes, and draw the insights; AI coaches the method.
-
-###### When to Use This
-
-Use this template during **Discover + Investigate** after you have collected qualitative observations from customer research. You are ready to map when you have raw notes from empathy interviews, customer feedback, survey responses, or other customer-side sources and need to organize them into patterns.
-
-Upstream work that feeds this template: psk-empathy-interviews (primary), psk-jobs-to-be-done, psk-proto-persona.
-
-Downstream: the key insights from this map feed psk-problem-identification.
-
-###### Template
-
-```markdown
-# Affinity Map
-
-## Research Context
-
-- Product or service:
-- Research conducted:
-- Number of observation sources (interviews, surveys, feedback entries, etc.):
-- Date mapped:
-- Grouped by: The team (coached) / AI draft grouping: for the team to challenge
-
-## Theme Clusters
-
-Group your observations into clusters of similar findings. Label each cluster with a theme
-that names the pattern, not just the subject area.
-
-> Quality check: Does each theme label name what is happening for the customer, not just what
-> the topic is?
-> Quality check: For each cluster, can you say what binds it (a shared pain, workaround, goal,
-> or behavior), and is it a real pattern rather than shared wording?
-> Quality check: Is each observation a single idea? Split any note that holds two.
-> Quality check: Are there at least three distinct clusters?
-> Quality check: Do the clusters together cover the breadth of the data, not just the
-> loudest findings?
-> Capacity check: Theme label should be 6-10 words. Each observation bullet should be 8-12
-> words. Aim for 5-8 observations per cluster.
-
-### Theme 1: [Pattern Label]
-
-- [Observation: what a customer said, did, or experienced]
--
--
--
--
-
-### Theme 2: [Pattern Label]
-
-- [Observation]
--
--
--
--
-
-### Theme 3: [Pattern Label]
-
-- [Observation]
--
--
--
--
-
-### Theme 4: [Pattern Label] (add more themes as the data warrants)
-
-- [Observation]
--
--
--
--
-
-## Key Insights
-
-Write at least three key insights. Each insight has a title (one sentence naming the
-challenge or pattern) and a paragraph (50-80 words explaining what this pattern means
-for product decisions).
-
-Key insights are inferences, not summaries. The paragraph should answer: what is happening
-for the customer, why does it matter, and what should the product team understand because
-of this pattern?
-
-> Quality check: Does each title name a challenge or pattern in plain language?
-> Quality check: Does each paragraph answer "so what?" rather than restating the theme label?
-> Quality check: Is each insight grounded in multiple observations, not a single anecdote?
-> Capacity check: Title 5-8 words. Paragraph 50-80 words.
-
-### Key Insight 1: [One-Sentence Title]
-
-[Paragraph explaining what this pattern means for product decisions. What is the customer
-experiencing? Why does this matter? What should the team understand or do differently
-because of this finding?]
-
-### Key Insight 2: [One-Sentence Title]
-
-[Paragraph]
-
-### Key Insight 3: [One-Sentence Title]
-
-[Paragraph]
-
-## Completeness Check
-
-Before treating this map as final, confirm:
-
-- [ ] All major clusters from the raw data are labeled (no significant observations left
-      ungrouped)
-- [ ] No observation appears in more than one theme cluster without resolution
-- [ ] Each key insight answers "so what?" rather than restating its theme label
-- [ ] At least three themes and at least three key insights are present
-- [ ] Observation bullets are short enough to paste into the template (8-12 words each)
-
-## Notes (optional)
-
-- Observations that did not cluster:
-- Themes considered and discarded:
-- Suggested re-grouping angles to explore:
-- Open questions for follow-up:
 ```
 
-###### Usage Guidance
-
-###### Filling the Template
-
-1. Start with **Research Context** to anchor what data went into this map.
-2. Fill **Theme Clusters** one at a time. Label the theme only after you have seen what observations belong together - resist naming the theme before clustering.
-3. Write **Key Insights** after all clusters are labeled. Do not write insights cluster by cluster as you go; seeing all the clusters together often changes what the insights should say.
-4. Run the **Completeness Check** before treating the map as done.
-5. The **Notes** section is optional. Use it if there are outlier observations or re-grouping ideas worth capturing.
-
-###### If You Have No Observation Data Yet
-
-Affinity mapping requires input data. If no customer-side observations are available:
-
-- Offer to help the user run psk-empathy-interviews first.
-- If the user wants a scaffold to use in an upcoming workshop, fill the theme and insight sections with labeled placeholder sections and explain that they should be completed collaboratively with the team after data is collected.
-- Do not generate observations from the agent's training data and present them as customer findings.
-
-###### What Goes Where
-
-| Section | Contains | Does NOT Contain |
-|---------|----------|------------------|
-| Theme Clusters | Direct customer observations grouped by pattern | Opinions, solutions, feature requests, team preferences |
-| Theme Labels | A named pattern describing what is happening | A broad topic area that could hold any observation |
-| Key Insights | Inferences about what the patterns mean for the product | Restatements of theme labels, feature recommendations |
-| Notes | Outliers, open questions, re-grouping ideas | The main deliverable content |
-
-###### Connecting to Other Skills
-
-- **Upstream:** psk-empathy-interviews provides the raw observation notes. psk-jobs-to-be-done and psk-proto-persona provide additional customer context that can inform how observations are grouped.
-- **Downstream:** The key insights from this map feed psk-problem-identification. The strongest insight often becomes the focal point for the candidate problem that gets developed in psk-framing-the-problem.
-
-###### Capacity Reference
-
-| Field | Guidance |
-|-------|----------|
-| Theme label | 6-10 words. Names the pattern, not the topic. |
-| Observation bullet | 8-12 words. Direct, factual, customer-side. |
-| Key insight title | 5-8 words. Plain language. |
-| Key insight paragraph | 50-80 words. Answers "so what?" |
+- Make as many groups as the research needs. You group the observations, name the themes, and draw the insights; AI coaches the method.
+- Use at least three labeled clusters and three insights. Each insight has a short title and a 50-80 word explanation below the canvas. State whether the team grouped the observations or this is an AI draft for the team to challenge.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
+- **Field capacity:** Theme label: 6-10 words. Names the pattern, not the topic.; Observation bullet: 8-12 words. Direct, factual, customer-side.; Key insight title: 5-8 words. Plain language.; Key insight paragraph: 50-80 words. Answers "so what?".
 
 #### psk-affinity-mapping / Examples
 
@@ -4482,34 +3175,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-problem-identification--template) for the scaffold.
+Use [Output Template](playbook-skills.md#psk-problem-identification--template) for the scaffold.
 
 
-###### Required Output Convention
-
-Default to a **clean, paste-ready artifact**.
-
-That means:
-
-- fill every expected slot in the template
-- jobs, pains, and gains should be short enough for sticky-note or small-cell use
-- quotes should be short enough to fit the playbook cells
-- problem statements should fit the canonical carrying capacity
-- explanation belongs below the artifact, not inside the fields
-
-For the default output, produce exactly:
-
-- 4 customer jobs
-- 4 pains
-- 4 gains
-- up to 6 empathy interview quotes, **real quotes only**
-- 6 candidate problem statements
-
-Do not silently reduce those counts because a shorter list feels more elegant. The one exception is quotes: never invent a quote to fill a slot. If the research supplies fewer than six, fill the rest with `[needs a real quote]`.
-
-Append `[CAUSE TO VALIDATE]` to any candidate problem whose root cause is not yet backed by evidence.
-
-If the user wants extended reasoning, add it after a fully completed artifact in a short trailing note.
 
 ###### Step 1: Start from Customer Evidence
 
@@ -4631,9 +3299,12 @@ Do not add a notes section at all unless:
 
 #### psk-problem-identification / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Problem Identification
 
 **Customer:** {{persona or role}}
 
@@ -4645,86 +3316,11 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 |---|---|
 | {{your explanation of the underlying cause}} | {{real quote and its source}} |
 | {{your explanation of the underlying cause}} | {{real quote and its source}} |
-
-The table translates the Playbook's customer circle into labeled fields. You diagnose the causes; mark guesses for validation and leave missing quotes unfilled.
-
-Use this template to build a **Productside-style Problem Identification artifact** from customer research.
-
-Most fields in this play are small. Keep entries compact and paste-ready.
-
-###### Template
-
-```markdown
-# Problem Identification
-
-## Product Context
-- Product or service:
-- Target persona:
-- Research source:
-
-## Customer Jobs
-- Job 1:
-- Job 2:
-- Job 3:
-- Job 4:
-
-> Quality check: Keep jobs short and concrete. Most should fit in a sticky-note-sized field.
-> Completion rule: Fill all 4.
-
-## Pains
-- Pain 1:
-- Pain 2:
-- Pain 3:
-- Pain 4:
-
-> Quality check: These are obstacles, risks, frustrations, or negative experiences. Keep them compact.
-> Completion rule: Fill all 4.
-
-## Gains
-- Gain 1:
-- Gain 2:
-- Gain 3:
-- Gain 4:
-
-> Quality check: Gains are positive outcomes the customer wants, not just the absence of pains.
-> Completion rule: Fill all 4.
-
-## Empathy Interview Quotes
-- Quote 1:
-- Quote 2:
-- Quote 3:
-- Quote 4:
-- Quote 5:
-- Quote 6:
-
-> Quality check: Every quote was actually said by a customer and is short enough to fit the template.
-> Completion rule: Real quotes only. Mark any unfilled slot `[needs a real quote]`. Never invent one.
-
-## Candidate Problems
-- Problem 1: [Problem] gets in the way of achieving [Outcome] for [Persona].
-- Problem 2: [Problem] gets in the way of achieving [Outcome] for [Persona].
-- Problem 3: [Problem] gets in the way of achieving [Outcome] for [Persona].
-- Problem 4: [Problem] gets in the way of achieving [Outcome] for [Persona].
-- Problem 5: [Problem] gets in the way of achieving [Outcome] for [Persona].
-- Problem 6: [Problem] gets in the way of achieving [Outcome] for [Persona].
-
-> Quality check: Keep each candidate short enough to paste directly into the playbook field. Do not add explanation inside the statement.
-> Quality check: Is each [Problem] a root cause, not a pain reworded and not a missing feature?
-> Evidence check: Append `[CAUSE TO VALIDATE]` to any candidate whose cause is not yet backed by evidence.
-> Completion rule: Fill all 6.
-
-## What To Pressure-Test Next
-- Which problem feels strongest?
-- Which problem feels weakest?
-- What evidence gap still matters?
 ```
 
-###### Usage Guidance
-
-- Do not turn jobs, pains, gains, or problems into paragraphs.
-- If the user wants explanation, add it after the artifact.
-- Respect the canonical template capacity in [Template and capacity guidance](playbook-skills.md#psk-problem-identification--template).
-- Do not add the `What To Pressure-Test Next` section unless the artifact is already fully complete.
+- The table translates the Playbook's customer circle into labeled fields. You diagnose the causes; mark guesses for validation and leave missing quotes unfilled.
+- Default to four jobs, four pains, four gains, up to six real quotes, and six candidate problems. Add rows as needed; leave evidence gaps visible rather than inventing entries. Use [needs a real quote] for missing quotes and [CAUSE TO VALIDATE] for unsupported root causes.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
 
 #### psk-problem-identification / Examples
 
@@ -4886,20 +3482,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-framing-the-problem--template) for the full scaffold.
+Use [Output Template](playbook-skills.md#psk-framing-the-problem--template) for the full scaffold.
 
 
-###### Required Output Convention
-
-Default to a **clean, paste-ready problem frame artifact**.
-
-That means:
-
-- fill all five stems, context and constraints, and the final problem statement
-- keep each stem within its word budget (see Capacity Reference below)
-- produce a final statement that synthesizes the stems into one cohesive narrative
-- explanation belongs below the artifact, not inside the stem fields
-- the artifact comes first; commentary is secondary
 
 ###### If the PM Brings a Draft
 
@@ -5034,11 +3619,14 @@ Present these as options, not as mandatory steps. The user decides what comes ne
 
 #### psk-framing-the-problem / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Problem framing
+# Framing the Problem
+
+### Problem framing
 
 | | Customer perspective |
 |---|---|
@@ -5051,133 +3639,12 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | Context and Constraints | Final Problem Statement |
 |---|---|
 | {{conditions surrounding the problem}} | {{concise statement combining the five stems}} |
-
-Keep causes and emotions tied to research. Mark unsupported explanations as assumptions, and keep solution ideas out of the problem frame.
-
-###### When to Use This
-
-Use this template during **Discover + Investigate** when you have enough discovery evidence to frame a validated problem and craft a problem statement. This is a **Key Decision Point** - the output goes to leadership and product governance to justify moving into solution definition.
-
-Upstream work that feeds this template: proto-persona, jobs-to-be-done, empathy interviews, problem identification, affinity mapping.
-
-###### Template
-
-```markdown
-# Framing the Problem
-
-## Product Context
-
-- Product or service:
-- Target market segment:
-- Primary persona (the customer with the problem):
-
-## 1. Problem Framing
-
-**I am:**
-Describe the user persona's experience with the problem in 3-4 key points
-
-
-**Trying to:**
-List the outcome they care about
-
-
-**But:**
-Describe what problem barriers stand in the way
-
-
-**Because:**
-Enter the root cause of why the problem or barrier exists
-
-
-**Which makes me feel:**
-Describe the emotions from the customer's point of view
-
-
-> Quality check: Is every stem written from the customer's perspective, not the product team's?
-> Quality check: Does the "But" name concrete, observable barriers - not vague "challenges"?
-> Quality check: Is the "Because" a root cause, not a restatement of the barrier?
-> Quality check: Is the "Which makes me feel" stem present with specific emotions, not just "frustrated"?
-> Quality check: Is there any solution language in the stems (product names, features, tools)? Remove it.
-> Capacity check: I am ~30-40 words. Trying to ~15-20 words. But ~20-25 words. Because ~20-25 words. Which makes me feel ~15-20 words.
-
-## 2. Context and Constraints
-
-Describe the industry, regulatory, geographic, technology, budget, or population constraints surrounding the problem.
-
-
-> Quality check: Are these external conditions, not barriers? Barriers go in "But." Constraints describe the environment the solution must operate within.
-> Capacity check: ~30-40 words.
-
-## 3. Final Problem Statement
-
-Synthesize the five stems into one cohesive statement.
-
-
-> Quality check: Does the statement follow the stem structure (I am / Trying to / But / Because / Which makes me feel)?
-> Quality check: Is every element in the statement traceable to a stem above? No new information should appear here.
-> Quality check: Could a manager read this statement alone and understand the problem without seeing the stems?
-> Capacity check: ~40-50 words.
-
-## Evidence Notes (optional)
-
-- Discovery sources used:
-- What is well-supported by evidence:
-- What is still assumption:
-- Recommended next validation steps:
 ```
 
-###### Usage Guidance
-
-###### Filling the Template
-
-1. Start with **Product Context** to anchor who this is for and whose problem it is.
-2. Fill the **five stems in order** - do not skip or reorder. Each stem builds on the previous one.
-3. Fill **Context and Constraints** separately - these are external conditions, not part of the problem frame itself.
-4. Write the **Final Problem Statement** last, synthesizing all five stems into one cohesive narrative.
-5. The **Evidence Notes** section is optional and trailing. Do not let it displace or delay the main artifact.
-
-###### The Stem Sequence Is Fixed
-
-The five stems must appear in this exact order:
-
-1. I am
-2. Trying to
-3. But
-4. Because
-5. Which makes me feel
-
-Do not merge stems, skip stems, or reorder them. Each has a distinct function in building the problem frame.
-
-###### What Goes Where
-
-| Section | Contains | Does NOT Contain |
-|---------|----------|------------------|
-| I am | Persona role, situation, 3-4 key experience points | Product features, team perspective |
-| Trying to | The desired outcome | Task lists, feature requests |
-| But | Concrete, observable barriers | Constraints (those go in Context) |
-| Because | Root cause of the barrier | Surface-level restatements |
-| Which makes me feel | Specific customer emotions | "Bad" or "frustrated" alone |
-| Context and Constraints | Industry, regulatory, budget, technology, geographic conditions | Barriers (those go in But) |
-| Final Problem Statement | Synthesis of all five stems | New information not in the stems |
-
-###### Connecting to Other Skills
-
-- **Upstream:** Proto-persona provides the "I am." JTBD provides the "Trying to." Problem Identification provides barriers, root causes, and candidate problems. Empathy interviews provide emotional evidence.
-- **Downstream:** The validated problem statement justifies moving into Discover + Define - solution hypothesis, positioning, exploring the solution space.
-
-###### Capacity Reference
-
-See [Template and capacity guidance](playbook-skills.md#psk-framing-the-problem--template) for the exact word and character budgets per field.
-
-| Field | Word Budget | Guidance |
-|-------|-------------|----------|
-| I am | ~30-40 | Role + situation + 3-4 key experience points |
-| Trying to | ~15-20 | One clear outcome statement |
-| But | ~20-25 | Concrete barriers, not vague "challenges" |
-| Because | ~20-25 | Root cause, not barrier restatement |
-| Which makes me feel | ~15-20 | 2-3 specific emotions with context |
-| Context and Constraints | ~30-40 | External conditions bounding the solution space |
-| Final Problem Statement | ~40-50 | Cohesive synthesis of all five stems |
+- Keep causes and emotions tied to research. Mark unsupported explanations as assumptions, and keep solution ideas out of the problem frame.
+- Complete the five stems, context, and final synthesis. Distinguish an observed barrier from its root cause, and flag unsupported causes for validation.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
+- **Field capacity:** I am: ~30-40; Trying to: ~15-20; But: ~20-25; Because: ~20-25; Which makes me feel: ~15-20; Context and Constraints: ~30-40; Final Problem Statement: ~40-50.
 
 #### psk-framing-the-problem / Examples
 
@@ -5373,19 +3840,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-exploring-solution-space--template) for the full scaffold.
+Use [Output Template](playbook-skills.md#psk-exploring-solution-space--template) for the full scaffold.
 
 
-###### Required Output Convention
-
-This skill produces a **session plan** artifact. The session plan includes:
-
-- Session goals and objectives tied to the validated problem statement
-- Participant list with roles and rationale for inclusion
-- Resources needed (tools, space, time)
-- Selected methods with rationale for each selection
-- Usage guidance for each selected method
-- Session notes (timing, preparation for participants, follow-up actions)
 
 ###### Step 1: Confirm the Product Context and Validate Problem Statement
 
@@ -5530,11 +3987,14 @@ Present these as options, not mandatory steps. The PM decides what comes next.
 
 #### psk-exploring-solution-space / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Session parameters
+# Exploring the Solution Space
+
+### Session parameters
 
 | | |
 |---|---|
@@ -5543,7 +4003,7 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | **Session Resources Needed** | {{time, space, and materials}} |
 | **Notes** | {{facilitation rules and open questions}} |
 
-###### Method selection
+### Method selection
 
 | Generating Ideas | Prioritizing Ideas | Testing |
 |---|---|---|
@@ -5552,263 +4012,12 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 **How Might We?** {{question grounded in the problem}}
 
 **Solution prioritized by the team:** {{solution and why the team chose it}}
-
-The table condenses the Playbook's method-selection checklist. Prepare and rehearse here; the team generates and prioritizes ideas in the real session.
-
-###### When to Use This
-
-Use this template during **Discover + Define** when you have a validated problem statement and need to plan a design thinking session to explore solution possibilities. This is a process skill for session preparation, not a solution-generation exercise.
-
-Upstream work that feeds this template: validated problem statement (from psk-framing-the-problem), stakeholder alignment, empathy interview findings, proto-persona, jobs-to-be-done.
-
-###### Template
-
-###### Session Plan
-
-```markdown
-# Exploring the Solution Space: Session Plan
-
-## Product Context
-
-- Product or service:
-- Target market segment:
-- Target customer (the person the product serves):
-
-## Validated Problem Statement
-
-Paste the validated problem statement here. If you do not have one, stop and use psk-framing-the-problem first.
-
-> Quality check: Is this a specific, validated problem statement, not a vague "customers struggle with X"?
-> Quality check: Is the problem stated from the customer's perspective, not the product team's?
-
-## Session Parameters
-
-### Goals and Objectives
-
-What should this session accomplish? Tie goals to the problem statement.
-
-1.
-2.
-3.
-
-> Quality check: Are goals specific enough to evaluate whether the session succeeded?
-> Quality check: Do goals reference the validated problem statement, not a generic "brainstorm solutions"?
-> Quality check: Do goals include a measurable outcome (e.g., "generate at least 15 ideas and narrow to 3")?
-
-### How Might We Questions
-
-Draft three to five yourself. Each must trace back to the validated problem statement.
-
-| # | How Might We... | Scope (too broad / too narrow / just right) | Traces to problem? |
-|---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-
-> Quality check: Is any solution hiding in the wording? Cut it.
-> Quality check: Does each question open the space without choosing what goes in it?
-
-### Ground Rules and Hard Moments
-
-- Rules that protect divergence (e.g. quantity over quality, no judgment while generating):
-- How we keep it safe, engaging, and fun:
-- If the room goes quiet:
-- If one person dominates:
-- If someone shoots down every idea:
-
-### Participants
-
-Who should attend? Include cross-functional representation.
-
-| Name / Role | Function | Perspective They Bring |
-|-------------|----------|----------------------|
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-
-> Quality check: Is the list cross-functional (not only engineers or only technical roles)?
-> Quality check: Is someone with direct customer contact or customer evidence included?
-> Quality check: Is there a designated facilitator and a note-taker?
-> Quality check: Is the group between 5-8 people? Fewer limits diversity; more limits participation.
-
-### Session Resources Needed
-
-- Collaboration tool:
-- Meeting setup:
-- Time allocated:
-- Pre-work for participants:
-- Documentation plan:
-
-> Quality check: Is the time allocation realistic for the number of methods selected (minimum 90 min for single-method, 2-3 hours for multi-method)?
-> Quality check: Is there a plan for how participants should prepare?
-
-### Notes
-
-- Session timing considerations:
-- Multiple sessions needed? (If more than 3-4 methods, split across sessions)
-- Post-session follow-up plan:
-
-## Method Selection
-
-Select 3-4 methods from the catalog below. Choose at least one from each activity type.
-
-### Productside Method Catalog
-
-Mark selected methods. For each selected method, add rationale below.
-
-| # | Method | Activity Type | Selected? |
-|---|--------|--------------|-----------|
-| 1 | How Might We? | Generating Ideas | [ ] |
-| 2 | "Bad Ideas" First Brainstorming | Generating Ideas | [ ] |
-| 3 | Quantity Over Quality | Generating Ideas | [ ] |
-| 4 | Mind Mapping | Generating Ideas | [ ] |
-| 5 | 2x2 Matrix | Prioritizing Ideas | [ ] |
-| 6 | Dot Voting | Prioritizing Ideas | [ ] |
-| 7 | Money Voting | Prioritizing Ideas | [ ] |
-| 8 | 6-3-5 Method | Generating + Prioritizing | [ ] |
-| 9 | SCAMPER | Generating + Prioritizing | [ ] |
-| 10 | Prototyping | Testing | [ ] |
-| 11 | Customer Journey Maps | Generating + Testing | [ ] |
-
-> Quality check: Is at least one Generating method selected?
-> Quality check: Is at least one Prioritizing method selected?
-> Quality check: Is at least one Testing method selected?
-> Quality check: Are 3-4 methods selected total? More than 4 in one session is too many.
-> Quality check: Are methods sequenced correctly (Generate first, then Prioritize, then Test)?
-
-### Selected Method Details
-
-For each selected method, fill in the details below. Copy this block for each method.
-
-#### Method: [Name]
-
-- **Activity type:** [Generating / Prioritizing / Testing]
-- **Why this method fits this session:**
-- **Time needed:** [estimate in minutes]
-- **Setup instructions:**
-- **Facilitation flow:**
-  1.
-  2.
-  3.
-- **Expected output:**
-- **Common facilitation mistakes to avoid:**
-- **How the output feeds the next method:**
-
-> Quality check: Does the facilitation flow include clear time limits for each phase?
-> Quality check: Is the expected output concrete enough to feed the next method or the Solution Hypothesis step?
-> Capacity check: Setup instructions ~20-30 words. Facilitation flow steps ~10-15 words each.
 ```
 
-###### Post-Session Documentation
-
-```markdown
-# Session Outcomes
-
-## Session Context
-
-- Date:
-- Duration:
-- Facilitator:
-- Participants:
-- Problem statement addressed:
-
-## Ideas Generated
-
-List all ideas generated during the session (even the ones that were not prioritized).
-
-| # | Idea | Source Method |
-|---|------|-------------|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-
-## Prioritized Ideas
-
-Which ideas rose to the top during prioritization? Include the rationale.
-
-| Rank | Idea | Why It Rose to the Top |
-|------|------|----------------------|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-
-> Quality check: Does the rationale connect back to the validated problem statement?
-> Quality check: Are the top ideas feasible enough to prototype or test?
-
-## Testing Observations
-
-If prototyping or journey mapping was conducted, document what was learned.
-
--
--
--
-
-## Solution Case (highest-priority solution, in the PM's own words)
-
-- Solution:
-- Benefits for the persona (tied to the problem):
-- Risks (adoption, dependencies, business):
-- Customer value:
-- How customer value returns to the business (which business outcome):
-
-> Quality check: Is any benefit generic, or disconnected from the problem?
-> Quality check: Where could the value chain break?
-
-## Next Steps
-
-- [ ] Document and share session outcomes with stakeholders not in the room
-- [ ] Select the top candidate for Solution Hypothesis Statement (psk-solution-hypothesis)
-- [ ] Plan follow-up session if needed
-- [ ] Schedule prototype testing with real customers if applicable
-```
-
-###### Usage Guidance
-
-###### Session Flow
-
-A typical session follows this sequence:
-
-1. **Open (10 min)** - Facilitator reviews the problem statement and session goals. Participants align on what they are solving.
-2. **Generate (30-45 min)** - Run one or two generating methods. Focus on volume and creativity.
-3. **Prioritize (20-30 min)** - Run a prioritization method. Narrow the field to 3-5 candidates.
-4. **Test (30-45 min)** - Run a testing method on the top candidates. Expose ideas to customer reality.
-5. **Close (15 min)** - Document top ideas, prioritization rationale, and next steps.
-
-###### How Many Methods
-
-Select 3-4 methods for a single session:
-
-- 1-2 Generating methods (if using two, keep total generating time under 45 minutes)
-- 1 Prioritizing method
-- 1 Testing method
-
-If more methods are needed, plan a second session rather than cramming. Depth produces better ideas than breadth.
-
-###### Time Budgets
-
-| Session Type | Duration | Methods | Guidance |
-|-------------|----------|---------|----------|
-| Focused | 90 min | 3 methods | One generating, one prioritizing, one testing |
-| Standard | 2 hours | 3-4 methods | Two generating, one prioritizing, one testing |
-| Extended | 3 hours | 4 methods + breaks | Full cycle with deeper exploration |
-
-###### Connecting to Other Skills
-
-- **Upstream:** psk-framing-the-problem (validated problem statement is required input), psk-empathy-interviews (customer evidence grounds the session), psk-proto-persona (persona context), psk-jobs-to-be-done (jobs and outcomes to solve for)
-- **Downstream:** The top idea from this session feeds into the Solution Hypothesis Statement
-
-###### Capacity Reference
-
-| Field | Word Budget | Guidance |
-|-------|-------------|----------|
-| Session Goal | ~15-25 | Specific, tied to problem statement |
-| Method Rationale | ~15-25 | Why this method fits this session |
-| Setup Instructions | ~20-30 | What to prepare before starting |
-| Facilitation Step | ~10-15 | Clear, actionable instruction |
-| Idea Description | ~10-15 | Concrete enough to evaluate |
-| Prioritization Rationale | ~15-20 | Why this idea rose to the top |
+- The table condenses the Playbook's method-selection checklist. Prepare and rehearse here; the team generates and prioritizes ideas in the real session.
+- Include participant roles, resources, method rationale, usage guidance, timing, preparation, and follow-up in the session notes. Record the real team’s ideas and choice; AI does not make that decision.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
+- **Field capacity:** Session Goal: ~15-25; Method Rationale: ~15-25; Setup Instructions: ~20-30; Facilitation Step: ~10-15; Idea Description: ~10-15; Prioritization Rationale: ~15-20.
 
 #### psk-exploring-solution-space / Examples
 
@@ -5968,20 +4177,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-solution-hypothesis--template) for the full scaffold.
+Use [Output Template](playbook-skills.md#psk-solution-hypothesis--template) for the full scaffold.
 
 
-###### Required Output Convention
-
-Default to a **clean, paste-ready solution hypothesis artifact**.
-
-That means:
-
-- fill all five sections in order
-- keep each section within its word budget (see Capacity Reference below)
-- produce two hypothesis statements that chain together correctly
-- explanation belongs below the artifact, not inside the template fields
-- the artifact comes first; commentary is secondary
 
 ###### If the PM Brings a Draft
 
@@ -6107,9 +4305,12 @@ Present these as options, not as mandatory steps. The user decides what comes ne
 
 #### psk-solution-hypothesis / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Solution Hypothesis
 
 | Problem Statement | Solution Summary |
 |---|---|
@@ -6119,152 +4320,17 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 
 **Potential Risks:** {{risks and assumptions to investigate}}
 
-###### Solution hypothesis statement
+### Solution hypothesis statement
 
 | Customer-focused | Business-focused |
 |---|---|
 | If {{we provide this solution}}, then {{customer benefit}}. | If {{that customer benefit occurs}}, then {{business outcome}}. |
-
-Keep the customer benefit consistent across both hypotheses. A clearly written hypothesis still needs testing with real evidence.
-
-###### When to Use This
-
-Use this template during **Discover + Define** when you have a validated problem statement and have explored the solution space. You are ready to express your chosen solution direction as a testable hypothesis with expected customer and business outcomes.
-
-Upstream work that feeds this template: framing the problem (psk-framing-the-problem), exploring the solution space (psk-exploring-solution-space), positioning statement (psk-positioning-statement, if available).
-
-###### Template
-
-```markdown
-# Solution Hypothesis Statement
-
-## Product Context
-
-- Product or service:
-- Target market segment:
-- Primary customer (the person who uses or buys the product):
-
-## 1. Problem Statement
-
-Import from your Framing the Problem output. Do not rewrite.
-
-
-> Quality check: Is this a validated problem statement, or an assumption? If it is an assumption, flag it.
-> Quality check: Is the problem written from the customer's perspective, not the product team's?
-> Capacity check: ~40-50 words (matching the final problem statement from psk-framing-the-problem).
-
-## 2. Solution Summary
-
-Describe the proposed solution in one paragraph. What does the solution provide to the customer?
-
-
-> Quality check: Is this specific enough to be testable? "Build a better platform" is not testable.
-> Quality check: Does the summary describe what the solution does for the customer, not how it is built?
-> Quality check: Is there a clear connection between this solution and the problem statement above?
-> Capacity check: ~30-40 words.
-
-## 3. Solution Benefits
-
-List 3-5 specific benefits. Each benefit should describe an outcome, not a feature.
-
--
--
--
--
-
-> Quality check: Does each benefit answer "so what?" or does it just describe a capability?
-> Quality check: Are there both customer-facing and business-facing benefits in the list?
-> Quality check: Do benefits use role names ("HR specialists"), not persona names ("Henry")?
-> Capacity check: ~5-10 words per benefit, 3-5 benefits.
-
-## 4. Risks and Assumptions
-
-List 3-5 specific risks or assumptions that need to be validated.
-
--
--
--
--
-
-> Quality check: Is each risk specific enough to investigate? "Things might go wrong" is not specific.
-> Quality check: Are these risks relevant to this solution, not generic business risks?
-> Quality check: Could the team design a test or investigation for each risk?
-> Capacity check: ~5-10 words per risk, 3-5 risks.
-
-## 5. Solution Hypothesis Statement
-
-### Customer-Focused Hypothesis
-
-IF we [describe what the solution provides to customers],
-THEN [describe the specific benefit customers experience].
-
-
-### Business-Focused Hypothesis
-
-IF we [restate the customer benefit from above],
-THEN [describe the measurable business outcome].
-
-
-> Quality check: Does the THEN of the customer-focused hypothesis match the IF of the business-focused hypothesis? This chain must connect.
-> Quality check: Is the customer-focused hypothesis about customer value, not business metrics?
-> Quality check: Is the business-focused hypothesis about a measurable business outcome, not a vague improvement?
-> Quality check: Are both written as If/Then statements, not as feature descriptions?
-> Quality check: Do hypotheses use role names, not persona names?
-> Capacity check: ~30-40 words per hypothesis.
-
-## Evidence Notes (optional)
-
-- Upstream artifacts used:
-- What is well-supported by evidence:
-- What is still assumption:
-- Recommended next validation steps:
 ```
 
-###### Usage Guidance
-
-###### Filling the Template
-
-1. Start with **Product Context** to anchor who this is for and whose problem the solution addresses.
-2. **Import the Problem Statement** from psk-framing-the-problem. Do not rewrite it.
-3. Write the **Solution Summary** as one paragraph describing what the solution provides.
-4. List **Solution Benefits** as outcomes, not features. Push each one past "what it does" to "why it matters."
-5. List **Risks and Assumptions** with enough specificity that each one can be investigated.
-6. Write the **Customer-Focused Hypothesis** first. Then write the **Business-Focused Hypothesis** using the THEN of the first as the IF of the second.
-7. Verify the chain between the two hypotheses.
-8. The **Evidence Notes** section is optional and trailing. Do not let it displace or delay the main artifact.
-
-###### The Five Sections Build in Order
-
-Do not skip ahead to writing hypotheses without completing the preceding sections. The problem statement grounds the solution. The solution grounds the benefits. The benefits and risks inform the hypothesis. Writing the hypothesis without the groundwork produces untethered speculation.
-
-###### What Goes Where
-
-| Section | Contains | Does NOT Contain |
-|---------|----------|------------------|
-| Problem Statement | Validated problem from upstream | New problem framing or solution language |
-| Solution Summary | What the solution provides to customers | Implementation details, architecture, feature specs |
-| Solution Benefits | Outcomes for customers and the business | Feature names, capability descriptions |
-| Risks and Assumptions | Specific, testable failure modes or beliefs | Generic worries, vague concerns |
-| Customer Hypothesis | IF solution THEN customer benefit | Business metrics, revenue targets |
-| Business Hypothesis | IF customer benefit THEN business outcome | Feature lists, solution descriptions |
-
-###### Connecting to Other Skills
-
-- **Upstream:** psk-framing-the-problem provides the problem statement. psk-exploring-solution-space provides the chosen solution direction. psk-positioning-statement provides framing for how the solution fits the market.
-- **Downstream:** The validated hypothesis drives lo-fi experimentation, risk assessment, and roadmap planning. The business outcome in hypothesis 2 should connect to the outcome tree if one exists.
-
-###### Capacity Reference
-
-See [Template and capacity guidance](playbook-skills.md#psk-solution-hypothesis--template) for the exact word and character budgets per field.
-
-| Field | Word Budget | Guidance |
-|-------|-------------|----------|
-| Problem Statement | ~40-50 | Imported from psk-framing-the-problem |
-| Solution Summary | ~30-40 | One paragraph, specific and testable |
-| Solution Benefits | ~5-10 each | 3-5 outcome statements, not feature names |
-| Risks and Assumptions | ~5-10 each | 3-5 specific, testable risks |
-| Customer Hypothesis | ~30-40 | IF solution THEN customer benefit |
-| Business Hypothesis | ~30-40 | IF customer benefit THEN business outcome |
+- Keep the customer benefit consistent across both hypotheses. A clearly written hypothesis still needs testing with real evidence.
+- Complete problem, solution, benefits, risks, and the two hypotheses in order. Import the existing problem statement faithfully. The customer benefit in the first THEN must match the second IF; use role names and testable outcomes.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
+- **Field capacity:** Problem Statement: ~40-50; Solution Summary: ~30-40; Solution Benefits: ~5-10 each; Risks and Assumptions: ~5-10 each; Customer Hypothesis: ~30-40; Business Hypothesis: ~30-40.
 
 #### psk-solution-hypothesis / Examples
 
@@ -6446,23 +4512,7 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-positioning-statement--template) for the full scaffold.
-
-
-###### Required Output Convention
-
-Default to a **clean, paste-ready positioning statement artifact**.
-
-That means:
-
-- fill all seven elements of the formula
-- keep each element concise enough to fit the template fields (~10-20 words per element)
-- the "That" element states a benefit, not a feature
-- the "Unlike" element names a real alternative
-- the "Our product gives" element uses outcome language
-- explanation belongs below the artifact, not inside the formula fields
-
-The artifact comes first. Commentary is secondary.
+Use [Output Template](playbook-skills.md#psk-positioning-statement--template) for the canvas and its completion rules.
 
 ###### Draft First, Then Critique
 
@@ -6621,11 +4671,14 @@ Present these as options, not as mandatory steps. The user decides what comes ne
 
 #### psk-positioning-statement / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook's fields and layout; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Competitive matrix
+# Positioning Statement
+
+### Competitive matrix
 
 **X axis:** {{differentiating factor}}
 
@@ -6636,7 +4689,7 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | **High Y** | {{product or alternatives}} | {{product or alternatives}} |
 | **Low Y** | {{product or alternatives}} | {{product or alternatives}} |
 
-###### Positioning statement
+### Positioning statement
 
 | | Your statement |
 |---|---|
@@ -6647,139 +4700,13 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | **That** | {{key benefit}} |
 | **Unlike** | {{primary competitive alternative}} |
 | **Our product gives** | {{primary differentiation}} |
-
-Use one persona per statement. Keep benefits and differentiation about customer outcomes. Leave unsupported claims open for checking.
-
-###### When to Use This
-
-Use this template during **Discover + Define** to articulate your product's unique value proposition and differentiation. This is where you cross from investigation into definition - the positioning statement aligns stakeholders, guides marketing, and filters product decisions.
-
-Most Product Managers are working on a product already in market. If that is your situation, find your product's existing positioning statement first and evaluate whether it needs adjustment.
-
-###### Template
-
-```markdown
-# Positioning Statement
-
-## Product Context
-
-- Product or service:
-- Target market segment:
-- Primary user persona:
-- Buyer persona (if different):
-- Existing positioning (if any):
-
-## 1. Competitive Matrix (optional)
-
-Select two of the strongest differentiating factors in your industry.
-Map your product and competitors on the grid to identify positioning opportunity.
-
-| | Low [X-Axis Factor] | High [X-Axis Factor] |
-|---|---|---|
-| **High [Y-Axis Factor]** | [Competitor] | [Your Product / Competitor] |
-| **Low [Y-Axis Factor]** | [Competitor] | [Competitor] |
-
-- X-Axis differentiating factor:
-- Y-Axis differentiating factor:
-- Competitors mapped:
-- Positioning opportunity identified:
-
-## 2. Positioning Statement
-
-### Value Proposition
-
-**For** _______________________________________________
-[target customer]
-
-**Who** _______________________________________________
-[statement of the need or opportunity]
-
-**The** _______________________________________________
-[product name]
-
-**Is a** _______________________________________________
-[product category]
-
-**That** _______________________________________________
-[statement of key benefit]
-
-### Statement of Differentiation
-
-**Unlike** _______________________________________________
-[primary competitive alternative]
-
-**Our product gives** _______________________________________________
-[statement of primary differentiation]
-
-> Quality check: Is the "That" element a benefit (what the customer gets), not a feature (what the product does)?
-> Quality check: Does the "Unlike" name a REAL competitive alternative the customer would actually consider?
-> Quality check: Is the "Our product gives" element stated in outcome terms, not feature terms?
-> Quality check: Are claims credible and compatible with the company brand?
-> Quality check: Would a skeptical customer find this believable?
-> Quality check: Are there any empty adjectives (innovative, seamless, best-in-class, cutting-edge)?
-> Capacity check: For ~10-15 words. Who ~10-15 words. The ~3-5 words. Is a ~3-5 words. That ~10-15 words. Unlike ~8-12 words. Our product gives ~15-20 words.
-
-## Evidence Notes (optional)
-
-- What is well-supported by evidence:
-- What is still assumption:
-- Recommended next validation steps:
 ```
 
-###### Usage Guidance
-
-###### Filling the Template
-
-1. Start with **Product Context** to anchor who this is for and whether existing positioning exists.
-2. Optionally fill the **Competitive Matrix** to identify differentiating dimensions and positioning opportunity. Skip if you already know your competitive landscape.
-3. Fill the **Positioning Statement** elements in order - the seven elements are a fixed sequence. Do not reorder or skip elements.
-4. Run the quality checks before finalizing.
-5. The **Evidence Notes** section is optional and trailing. Do not let it displace or delay the main artifact.
-
-###### The Seven Elements
-
-The Productside formula has a fixed structure. Fill each element in order:
-
-| Element | What It Is | Word Budget | Guidance |
-|---------|-----------|-------------|----------|
-| For | Target customer | ~10-15 | Specific enough to picture, general enough to represent a segment |
-| Who | Need or opportunity | ~10-15 | Use language from validated discovery, not generic pain |
-| The | Product name | ~3-5 | Actual product name the customer knows |
-| Is a | Product category | ~3-5 | Category the customer would use when searching or describing |
-| That | Key benefit | ~10-15 | Outcome the customer experiences, NOT a feature |
-| Unlike | Competitive alternative | ~8-12 | Real alternative the customer would actually choose |
-| Our product gives | Primary differentiation | ~15-20 | Outcome-based, NOT feature-based |
-
-###### Hard Constraints
-
-These are not suggestions - they are rules:
-
-- **"That" must be a benefit.** If it describes what the product does instead of what the customer gets, rewrite it.
-- **"Unlike" must name a real alternative.** No strawmen. Status quo counts as a real alternative.
-- **"Our product gives" must use outcome language.** If it reads like a feature list, rewrite it as customer results.
-- **No empty adjectives.** Strip out "innovative," "seamless," "best-in-class," "cutting-edge," and similar filler.
-
-###### Connecting to Other Skills
-
-- **Upstream:** Proto-persona (the "For" element should match), JTBD (the "Who" element should echo validated jobs and outcomes), Problem Identification (validated problems inform the need)
-- **Downstream:** Solution hypothesis, product requirements, marketing messaging
-- **Parallel:** The competitive matrix can inform or be informed by market sizing work
-
-###### Capacity Reference
-
-See [Template and capacity guidance](playbook-skills.md#psk-positioning-statement--template) for the exact word and character budgets per field.
-
-| Field | Word Budget | Guidance |
-|-------|-------------|----------|
-| For (target customer) | ~10-15 | Specific role + context |
-| Who (need/opportunity) | ~10-15 | Echo validated discovery language |
-| The (product name) | ~3-5 | Actual product name |
-| Is a (product category) | ~3-5 | Customer-recognizable category |
-| That (key benefit) | ~10-15 | Outcome, not feature |
-| Unlike (competitor) | ~8-12 | Real alternative |
-| Our product gives (differentiation) | ~15-20 | Outcome-based differentiation |
-| Competitive matrix X-axis | ~3-5 | Differentiating factor label |
-| Competitive matrix Y-axis | ~3-5 | Differentiating factor label |
+- Keep one persona and all seven elements in the displayed order. Benefits and differentiation describe customer outcomes; the alternative must be one this customer would consider.
+- Include the competitive matrix only when supplied or requested. Preserve its axes and layout, and leave unsupported placements open.
+- Fit the fields: For, Who, and That about 10-15 words each; The and Is a about 3-5; Unlike about 8-12; Our product gives about 15-20. Axis labels should be about 3-5 words.
+- Put explanations, evidence notes, and claims to verify below the canvas. Do not invent support or add empty adjectives to make a claim sound stronger.
+- Follow the draft-first critique process above. Offer revisions for the user to accept, adapt, or reject; do not force a completed canvas during critique.
 
 #### psk-positioning-statement / Examples
 
@@ -6934,19 +4861,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-lofi-experimentation--template) for the scaffold.
+Use [Output Template](playbook-skills.md#psk-lofi-experimentation--template) for the scaffold.
 
 
-###### Required Output Convention
-
-Default to a **clean, paste-ready artifact** with all four sections complete:
-
-- exactly 2 key assumptions
-- 1 hypothesis statement for the selected assumption
-- a fully specified experiment design (all five elements)
-- an experiment description specific enough to run
-
-Explanation belongs below the artifact, not inside the fields.
 
 ###### Step 1: Apply the Tech-Role Bias Guard
 
@@ -7062,9 +4979,12 @@ After completing the artifact, offer three options:
 
 #### psk-lofi-experimentation / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Lo-fi Experimentation
 
 | Key Assumptions | Visual or detailed text for your experiment |
 |---|---|
@@ -7073,169 +4993,12 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | If {{test stimulus}}, then {{observable behavior you expect}}. | {{sketch, script, or prototype description}} |
 | **Design Experiment** | |
 | {{method, audience, measure, time window, and decision rule}} | {{details needed to run the test}} |
-
-Choose the assumption and define the pass/fail conditions before running the test. The experiment supplies the evidence; AI does not invent results.
-
-###### When to Use This
-
-Use this template during **Discover + Define** when you have a proposed solution direction (ideally from psk-solution-hypothesis) and need to validate the riskiest assumption about it before committing to build.
-
-Upstream work that feeds this template: psk-solution-hypothesis (the If/Then hypothesis to stress-test), psk-framing-the-problem (the validated problem statement), psk-exploring-solution-space (the solution method selected).
-
-This template produces a commitment artifact. By the time you complete it, you have identified what you believe, designed a test, and committed to acting on the results regardless of outcome.
-
-###### Template
-
-```markdown
-# Lo-fi Experimentation
-
-## Product Context
-
-- Product or service:
-- Proposed solution direction:
-- Primary customer (the person whose assumption we are testing):
-
-## 1. Key Assumptions
-
-Work with your cross-functional team to list the assumptions that must be true for your solution to create value for the customer and return value to the business. Draft them yourselves first. Keep the two that are make-or-break, about behavior or sentiment, and testable this week.
-
-**Assumption 1:**
-
-
-> Quality check: If this assumption is false, does the solution approach change significantly? (If not, this is not make-or-break.)
-> Quality check: Is this about customer behavior, feeling, or belief - not an internal technical capability?
-> Quality check: Can a test produce a clear result within days, not months?
-> Capacity check: ~25-40 words.
-
-**Assumption 2:**
-
-
-> Quality check: Same three tests as Assumption 1.
-> Quality check: Is this assumption distinct from Assumption 1, not a restatement?
-> Capacity check: ~25-40 words.
-
-## Finish Line (decide before designing)
-
-- Riskiest assumption (Assumption 1 or 2), and why it is riskiest (likelihood of being wrong x cost if wrong):
-- Decision this test will inform (what we will do differently based on the result):
-- Done: the behavior a pass requires, from how many people:
-- What failure looks like:
-
-> Quality check: If you cannot name the decision, the test is not worth running yet.
-
-## 2. Hypothesis Statement
-
-Select one assumption to test first. State which one and why (highest impact on the decision, lowest effort to stage, fastest time to a clear signal).
-
-**Testing Assumption [1 or 2] because:**
-
-
-**Hypothesis:**
-
-If we [describe the specific stimulus or test we will run],
-
-then [describe the specific, observable, measurable result we expect to see, including a numeric threshold or behavioral indicator].
-
-
-> Quality check: Does the IF describe a test this week, not a fully built solution?
-> Quality check: Does the THEN include a specific number or observable behavior - not "users will prefer it" or "adoption will improve"?
-> Quality check: Could this hypothesis be clearly falsified if the threshold is not met?
-> Capacity check: ~30-45 words for the full If/Then statement.
-
-## 3. Design Experiment
-
-Describe the smallest thing you will build or stage to test the hypothesis. Include all five elements.
-
-**Method:**
-(Specify the lo-fi approach: clickable prototype, Wizard-of-Oz, Concierge, Explainer Video, landing page, paper prototype, price sheet, ad concept, or a named equivalent.)
-
-
-> Quality check: Is this the smallest method that generates a clear signal? If staging this requires multiple sprints of engineering, choose a lighter approach.
-
-**Audience:**
-(Who will participate and how they will be recruited: role title, number of participants, recruitment source.)
-
-
-> Quality check: Is this the actual target customer, not a convenient internal proxy?
-> Quality check: Are these real people? Simulated or synthetic participants produce no customer evidence.
-
-**Metric(s):**
-(The specific observable, countable thing to measure.)
-
-
-> Quality check: Can this metric be observed and counted without subjective interpretation?
-> Quality check: Is this tied directly to the hypothesis threshold?
-
-**Time Window:**
-(Start date and end date or duration.)
-
-
-**Decision Rule:**
-
-- [Threshold A] or above: continue as planned
-- [Threshold B] to [Threshold A minus 1]: adjust - [specify what changes]
-- Below [Threshold B]: pivot - [specify what the pivot means for the solution direction]
-
-> Quality check: Do the three tiers create genuine decision points? A decision rule where all three tiers lead to "continue" is not a decision rule.
-> Quality check: Is the pivot tier specific enough that the team knows what to do, not just "reconsider"?
-
-## 4. Experiment Description
-
-Describe what will be shown, said, or demonstrated. Include the stimulus (mockup description, script, ad copy, price sheet text), the core wording the customer will encounter, and any task prompts or scenarios.
-
-Provide enough detail that someone could run this experiment without redesigning it from scratch.
-
-
-> Quality check: Would someone unfamiliar with the solution be able to run this experiment from this description alone?
-> Quality check: Does the description include both the stimulus and the task or question the participant is responding to?
-> Capacity check: ~100-150 words.
-
-## Evidence Notes (optional)
-
-- Upstream artifacts used:
-- What assumption remains untested after this experiment:
-- Recommended next experiment:
-- Open risks not addressed by this experiment:
 ```
 
-###### Usage Guidance
-
-###### Filling the Template
-
-1. Start with **Product Context** to anchor whose assumption is being tested and which solution direction is under examination.
-2. Write **both Key Assumptions** yourselves before selecting one to test. The act of writing both helps identify which is more critical.
-3. Fill in the **Finish Line**: choose the riskiest assumption and say why, name the decision the test informs, and define what a pass and a failure look like. Do not imply the selection.
-4. Write the **Hypothesis Statement** with a specific threshold before designing the experiment. The threshold drives the metric selection in section 3.
-5. Complete all five **Design Experiment** elements. The Decision Rule is required, not optional.
-6. Write the **Experiment Description** specific enough to run. This is the field that most often gets left vague.
-7. Add **Evidence Notes** only after the artifact is fully complete.
-
-###### What Goes Where
-
-| Section | Contains | Does NOT Contain |
-|---------|----------|------------------|
-| Key Assumptions | Make-or-break customer behavior or sentiment beliefs | Technical feasibility questions, feature specifications, team preferences |
-| Hypothesis Statement | Specific test description + measurable threshold | Full solution description, vague improvement language |
-| Design Experiment | Method, Audience, Metric, Time Window, Decision Rule (all five) | General approach without specifics, metric without threshold |
-| Experiment Description | Runnable stimulus and task prompts | Marketing pitch, comprehensive product spec |
-
-###### Connecting to Other Skills
-
-- **Upstream:** psk-solution-hypothesis provides the If/Then chain that surfaces the assumptions most worth testing. psk-framing-the-problem provides the validated problem that grounds the solution direction.
-- **Downstream:** Results from the experiment feed psk-risk-assessment (once the critical assumption is validated, risks become clearer). psk-product-outcome-canvas (Template 16) draws from a validated solution direction.
-
-###### Capacity Reference
-
-| Field | Guidance |
-|-------|----------|
-| Each Key Assumption | ~25-40 words |
-| Hypothesis Statement | ~30-45 words for the If/Then |
-| Method | 1-2 sentences |
-| Audience | 1-2 sentences including role, number, source |
-| Metric(s) | 1 sentence with the specific measure |
-| Time Window | Start and end or duration |
-| Decision Rule | Three tiers, each with a threshold and action |
-| Experiment Description | ~100-150 words |
+- Choose the assumption and define the pass/fail conditions before running the test. The experiment supplies the evidence; AI does not invent results.
+- Select exactly two key assumptions and one hypothesis to test. Specify method, audience, metric, time window, and decision rule. The user chooses the assumption and success criteria before the test; describe an experiment specific enough to run.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
+- **Field capacity:** Each Key Assumption: ~25-40 words; Hypothesis Statement: ~30-45 words for the If/Then; Method: 1-2 sentences; Audience: 1-2 sentences including role, number, source; Metric(s): 1 sentence with the specific measure; Time Window: Start and end or duration; Decision Rule: Three tiers, each with a threshold and action; Experiment Description: ~100-150 words.
 
 #### psk-lofi-experimentation / Examples
 
@@ -7394,7 +5157,7 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-storyboarding--template) for the scaffold.
+Use [Output Template](playbook-skills.md#psk-storyboarding--template) for the scaffold.
 
 
 ###### If the PM Brings a Draft
@@ -7502,9 +5265,12 @@ After completing the storyboard, offer three options:
 
 #### psk-storyboarding / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Storyboarding
 
 **Solution Hypothesis Statement:** If {{solution}}, then {{customer benefit}}.
 
@@ -7515,176 +5281,12 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | **4. Solution arrives** | **5. Solution in use** | **6. End: resolution** |
 | {{picture or visual description}} | {{picture or visual description}} | {{picture or visual description}} |
 | {{caption}} | {{caption}} | {{caption}} |
-
-Blank adaptation of the Playbook's illustrated six-panel example. Keep scenes hypothetical until tested; record real customer reactions separately.
-
-###### When to Use This
-
-Use this template during the **Create phase** after you have a Solution Hypothesis in hand. The storyboard validates your hypothesis by telling the customer's story - from their everyday world through the problem crisis into the solution and beyond.
-
-Upstream artifacts that feed this template:
-- Solution Hypothesis (psk-solution-hypothesis): the If/Then statement that anchors Panel 1 and must survive to Panel 6
-- User Persona (psk-proto-persona): the character - name, role, world, pains, goals
-- Problem Framing (psk-framing-the-problem): the source of the conflict in Panel 3
-
-You can run this with only a product description if needed. The hypothesis and persona can be sketched on the fly. Do not block the exercise on missing upstream artifacts.
-
-###### Template
-
-```markdown
-# Storyboard
-
-## Solution Hypothesis Statement
-
-IF we [describe the solution], THEN [describe the customer benefit].
-IF [customer benefit], THEN [describe the business outcome].
-
----
-
-## Three Story Elements Check
-
-Before writing the panels, confirm these three elements:
-
-- Character (who is the persona?):
-- Conflict (what is the problem - must echo the Problem Statement):
-- Resolution (what does the solution enable - must align with the Hypothesis):
-
----
-
-## Panel 1: "Once upon a time..."
-
-Introduce the persona and their world. Who are they, what is their day like, and what do they care about?
-
-[Write your caption here]
-
-Visual description: [optional - what image or icon would represent this moment?]
-
-> Quality check: Does the reader now know who this person is, what they do, and what matters to them? Avoid generic descriptions. Name the role and give one or two concrete details about their world.
-> Capacity check: 20-35 words per caption; 5-15 words for visual description.
-
----
-
-## Panel 2: "Every day..."
-
-Show the routine or status quo that leads toward the problem. What does the broken normal look like?
-
-[Write your caption here]
-
-Visual description: [optional]
-
-> Quality check: Is this a pattern, not an event? Panel 2 shows the friction that precedes the crisis. The crisis belongs in Panel 3.
-> Capacity check: 20-35 words.
-
----
-
-## Panel 3: "Until one day..."
-
-The escalation moment. Something tips from friction into failure. Make it specific and high-stakes.
-
-[Write your caption here]
-
-Visual description: [optional]
-
-> Quality check: Is the consequence specific and concrete? A vague conflict ("some challenges arose") produces no useful feedback. Name what breaks, who is affected, and what the cost is. This panel must earn the stakes of the story.
-> Capacity check: 25-40 words.
-
----
-
-## Panel 4: "Because of that..."
-
-The persona tries something new - first contact with the solution. Write the experience, not the feature list.
-
-[Write your caption here]
-
-Visual description: [optional]
-
-> Quality check: Is this written as an experience the persona has, or as a product capability list? "She discovered the system had already grouped the exceptions by type" is an experience. "The platform provides automated categorization, real-time alerts, and bulk actions" is a feature list. Write the experience.
-> Capacity check: 20-35 words.
-
----
-
-## Panel 5: "Until finally..."
-
-The Aha moment. Success arrives. Name the emotion.
-
-[Write your caption here]
-
-Visual description: [optional]
-
-> Quality check: Does this panel name a specific emotion (relief, confidence, pride, surprise) in addition to describing what the persona achieved? The emotion is what makes the story resonate with real users.
-> Capacity check: 20-35 words.
-
----
-
-## Panel 6: "And every day after that..."
-
-The lasting change. What is now possible that was not possible before? Show the behavioral difference, not just the happiness.
-
-[Write your caption here]
-
-Visual description: [optional]
-
-> Quality check: Does this panel describe a specific behavioral change - something the persona now does, builds, prevents, or decides that was out of reach before? "She feels much better" is not a lasting change. "She now closes the compliance cycle on Tuesday instead of Friday and uses the saved time to coach her junior analysts" is.
-> Capacity check: 20-35 words.
-
----
-
-## Hypothesis Alignment Check
-
-After completing all six panels, re-read the Solution Hypothesis Statement at the top. Then ask:
-
-- Does the conflict in Panel 3 match the problem named in the IF clause?
-- Does the solution in Panel 4 match the solution named in the IF clause?
-- Does the outcome in Panels 5 and 6 match the THEN clause?
-
-If the story has drifted from the hypothesis, revise before sharing.
-
----
-
-## Validation Plan
-
-Who will you show this storyboard to?
-
-- User validation (3-5 real users or customers):
-- Stakeholder validation (executive or cross-functional review):
-- Key question to test: [Which panel are you most uncertain about? What do you most need to hear from users?]
 ```
 
-###### Usage Guidance
-
-###### Filling the Template
-
-1. Paste or write the Solution Hypothesis Statement at the top before writing any panel.
-2. Fill in the Three Story Elements check - character, conflict, resolution - before Panel 1.
-3. Write all six panels in order. Resist the urge to skip to Panel 4.
-4. After writing all six panels, do the Hypothesis Alignment Check.
-5. Add visual descriptions last, if at all.
-
-###### What Goes Where
-
-| Panel | Contains | Does NOT Contain |
-|-------|----------|-----------------|
-| Panel 1 | Named persona, concrete world details | Generic "busy professional" descriptions |
-| Panel 2 | The recurring friction pattern | The crisis event (that belongs in Panel 3) |
-| Panel 3 | A specific, consequential failure event | Vague struggle or "some challenges" |
-| Panel 4 | The persona's experience of first contact | A feature list or product spec |
-| Panel 5 | A named emotion plus the success moment | The product's achievement (not the persona's) |
-| Panel 6 | Specific behavioral change going forward | Vague happiness or "life is better now" |
-
-###### Connecting to Other Skills
-
-- **Upstream:** psk-solution-hypothesis provides the If/Then statement; psk-proto-persona provides the character; psk-framing-the-problem provides the conflict source
-- **Downstream:** the storyboard feeds leadership alignment, executive communication, and Go-to-Market narrative
-
-###### Capacity Reference
-
-| Field | Target Length | Guidance |
-|-------|-------------|---------|
-| Solution Hypothesis Statement | 40-70 words | Full If/Then statement from psk-solution-hypothesis |
-| Panel 1-2 captions | 20-35 words each | One to three sentences; specific but not overlong |
-| Panel 3 caption | 25-40 words | Slightly more room - the conflict needs enough specificity to be testable |
-| Panel 4-6 captions | 20-35 words each | One to three sentences |
-| Visual descriptions | 5-15 words each | Optional; describe the image, not the story |
+- Blank adaptation of the Playbook's illustrated six-panel example. Keep scenes hypothetical until tested; record real customer reactions separately.
+- Keep all six panels tied to the same character, conflict, and hypothesis. Show experience rather than features, a concrete crisis, a specific emotion at success, and lasting behavioral change. Put the plan for real customer and stakeholder feedback below.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
+- **Field capacity:** Solution Hypothesis Statement: 40-70 words; Panel 1-2 captions: 20-35 words each; Panel 3 caption: 25-40 words; Panel 4-6 captions: 20-35 words each; Visual descriptions: 5-15 words each.
 
 #### psk-storyboarding / Examples
 
@@ -7808,21 +5410,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-risk-assessment--template) for the scaffold.
+Use [Output Template](playbook-skills.md#psk-risk-assessment--template) for the scaffold.
 
 
-###### Required Output Convention
-
-Default to a **clean, paste-ready artifact**.
-
-That means:
-
-- exactly 6 risks in the identification table
-- all three sections completed
-- Risk Management rows for at least the 2-3 highest-priority risks
-- mitigation and contingency clearly distinct in every row
-- no generic risk names like "Technical Risk" or "Market Concerns"
-- explanation belongs below the artifact, not inside the fields
 
 ###### If the PM Brings a Draft
 
@@ -7935,11 +5525,14 @@ At the end of the artifact, offer three options:
 
 #### psk-risk-assessment / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Identify risks
+# Risk Assessment
+
+### Identify risks
 
 | # | Risk Name | Risk Raised By |
 |---|---|---|
@@ -7950,182 +5543,24 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | 05 | {{specific risk}} | {{team member}} |
 | 06 | {{specific risk}} | {{team member}} |
 
-###### Plot level of risk
+### Plot level of risk
 
 | Impact Severity / Occurrence Probability | Low probability | High probability |
 |---|---|---|
 | **High severity** | {{risk numbers}} | {{risk numbers}} |
 | **Low severity** | {{risk numbers}} | {{risk numbers}} |
 
-###### Begin risk management
+### Begin risk management
 
 | Risk Name | Mitigation Tactics | Contingency Plans | Point of Contact | Notes |
 |---|---|---|---|---|
 | {{risk}} | {{proactive action}} | {{response if it occurs}} | {{agreed owner}} | {{triggers and open questions}} |
-
-The grid keeps the Playbook's high/low axis direction. Your team judges severity, likelihood, placement, and responses; placeholders are not probability estimates.
-
-###### When to Use This
-
-Use this template during **Discover + Define** after completing your solution hypothesis and before committing to a build plan. Run it as a collaborative session with your project manager and relevant stakeholders.
-
-Upstream artifacts that feed this template:
-- Solution hypothesis (psk-solution-hypothesis): defines what is being built and what must be true for it to succeed
-- Problem framing (psk-framing-the-problem): provides customer and context grounding for adoption risks
-- Stakeholder Alignment artifact (if available): helps identify Points of Contact for each risk
-
-###### Template
-
-```markdown
-# Risk Assessment
-
-## Product Context
-
-- Product or initiative:
-- Stage (discovery, build, pre-launch, post-launch):
-- Session participants:
-- Date of assessment:
-
----
-
-## Section 1: Identify Risks
-
-Brainstorm the risks that could impact the success of this product or initiative.
-Aim for exactly six. Cover adoption, technical, organizational, market, compliance, and resource categories.
-
-| # | Risk Name | Risk Raised By |
-|---|-----------|----------------|
-| 01 | | |
-| 02 | | |
-| 03 | | |
-| 04 | | |
-| 05 | | |
-| 06 | | |
-
-> Quality check: Does each Risk Name name a specific concern, not a category? ("Workflow Disruption: clinicians resist new documentation steps" not "User Resistance")
-> Quality check: Are risks spread across at least three distinct categories (adoption, technical, organizational, market, compliance, resource)?
-> Quality check: Is each Risk Raised By a specific person, not a team or function?
-> Capacity check: Risk Name should be ~5-8 words.
-
----
-
-## Section 2: Plot Level of Risk
-
-For each risk, classify Impact Severity and Occurrence Probability, then derive Priority.
-
-Impact Severity: How severely would this affect the business or product outcome if it occurred? (High / Medium / Low)
-Occurrence Probability: How likely is it to occur given what we know? (High / Medium / Low)
-
-Priority guide:
-- High Impact + High or Medium Probability = Critical
-- High Impact + Low Probability = Monitor
-- Medium Impact + High Probability = Critical
-- Medium Impact + Medium Probability = Manage
-- Medium Impact + Low Probability = Accept
-- Low Impact + any Probability = Manage or Accept
-
----
-
-Risk 01: [Risk Name]
-  Impact Severity: [High / Medium / Low]
-  Occurrence Probability: [High / Medium / Low]
-  Priority: [Critical / Monitor / Manage / Accept]
-
-Risk 02: [Risk Name]
-  Impact Severity: [High / Medium / Low]
-  Occurrence Probability: [High / Medium / Low]
-  Priority: [Critical / Monitor / Manage / Accept]
-
-Risk 03: [Risk Name]
-  Impact Severity: [High / Medium / Low]
-  Occurrence Probability: [High / Medium / Low]
-  Priority: [Critical / Monitor / Manage / Accept]
-
-Risk 04: [Risk Name]
-  Impact Severity: [High / Medium / Low]
-  Occurrence Probability: [High / Medium / Low]
-  Priority: [Critical / Monitor / Manage / Accept]
-
-Risk 05: [Risk Name]
-  Impact Severity: [High / Medium / Low]
-  Occurrence Probability: [High / Medium / Low]
-  Priority: [Critical / Monitor / Manage / Accept]
-
-Risk 06: [Risk Name]
-  Impact Severity: [High / Medium / Low]
-  Occurrence Probability: [High / Medium / Low]
-  Priority: [Critical / Monitor / Manage / Accept]
-
----
-
-> Quality check: Are priorities meaningfully differentiated? Not every risk should be Critical.
-> Quality check: Is Impact Severity rated on business impact, not team inconvenience?
-> Quality check: Are Critical risks clearly more urgent than Monitor or Manage risks?
-
----
-
-## Section 3: Begin Risk Management
-
-Complete this table for all Critical-priority risks. Include Monitor-priority risks if capacity allows.
-Accept-priority risks may be listed without management rows.
-
-| Risk Name | Mitigation Tactics | Contingency Plans | Point of Contact | Notes |
-|-----------|-------------------|-------------------|------------------|-------|
-| | | | | |
-| | | | | |
-| | | | | |
-
-> Quality check: Is each Mitigation Tactic a specific proactive action that reduces the chance the risk occurs? ("Run pilot with 10 early adopters before full rollout" not "test more thoroughly")
-> Quality check: Is each Contingency Plan a specific reactive response for if the risk occurs despite mitigation? ("Halt rollout and reconvene with adoption lead within 5 business days" not "communicate better")
-> Quality check: Are Mitigation and Contingency clearly distinct from each other for every row?
-> Quality check: Is each Point of Contact a named individual, not a team or role?
-> Capacity check: Mitigation Tactics ~15-25 words; Contingency Plans ~15-25 words; Notes ~10-20 words.
-
----
-
-## Revisit Note
-
-Mark at least one future decision point where this assessment will be reviewed and updated:
-
-- Next scheduled review:
-- Trigger for unscheduled review (e.g., "if competitive landscape changes" or "at first major build decision"):
 ```
 
-###### Usage Guidance
-
-###### Filling the Template
-
-1. Complete **Product Context** to anchor who is in the room and what stage the product is at.
-2. Work through **Section 1** as a group. Push for specificity in Risk Names and for breadth across categories.
-3. Complete **Section 2** risk by risk. Differentiate priorities. Resist the urge to rate everything Critical.
-4. Complete **Section 3** starting with the highest-priority risks. Mitigation before contingency for each row.
-5. Add the **Revisit Note** before closing the session.
-
-###### What Goes Where
-
-| Column | Contains | Does NOT Contain |
-|--------|----------|------------------|
-| Risk Name | Type + specific concern | Generic category labels |
-| Risk Raised By | Named individual | "Team" or "Stakeholders" |
-| Impact Severity | Business impact rating | Team inconvenience rating |
-| Mitigation Tactics | Proactive prevention actions | Responses to the risk occurring |
-| Contingency Plans | Reactive response if risk occurs | Duplicate of mitigation |
-| Point of Contact | Named accountable individual | Team, function, or role title |
-
-###### Connecting to Other Skills
-
-- **Upstream:** psk-solution-hypothesis provides the solution context that grounds the risk identification. psk-framing-the-problem provides the customer and problem context.
-- **Downstream:** psk-product-outcome-canvas (Batch 5) draws the risk summary from this assessment. psk-lofi-experimentation can convert high-priority testable assumptions from this assessment into structured experiments.
-
-###### Capacity Reference
-
-| Field | Target Length | Guidance |
-|-------|--------------|----------|
-| Risk Name | 5-8 words | Type label plus specific concern |
-| Risk Raised By | 2-3 words | First name and last name or role |
-| Mitigation Tactics | 15-25 words | Specific proactive action |
-| Contingency Plans | 15-25 words | Specific reactive response |
-| Notes | 10-20 words | Timing, dependencies, escalation |
+- The grid keeps the Playbook's high/low axis direction. Your team judges severity, likelihood, placement, and responses; placeholders are not probability estimates.
+- Identify six specific risks, then record management responses for the team’s 2-3 highest priorities. Mitigation is proactive; contingency is the response if the risk occurs. Leave unknown risks or ratings visible rather than inventing them.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
+- **Field capacity:** Risk Name: 5-8 words; Risk Raised By: 2-3 words; Mitigation Tactics: 15-25 words; Contingency Plans: 15-25 words; Notes: 10-20 words.
 
 #### psk-risk-assessment / Examples
 
@@ -8254,21 +5689,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-product-outcome-canvas--template) for the scaffold.
+Use [Output Template](playbook-skills.md#psk-product-outcome-canvas--template) for the scaffold.
 
 
-###### Required Output Convention
-
-Default to a **clean, paste-ready artifact**.
-
-That means:
-
-- all three sections completed
-- stories written in close-third or first-person with a concrete time anchor
-- The Ask specifies roles, percentages, and a timeline
-- Risks are named specifically (top 3 from the risk assessment)
-- no generic placeholders left in any field
-- explanation belongs below the artifact, not inside the fields
 
 ###### If the PM Brings a Draft
 
@@ -8418,17 +5841,20 @@ After delivering the artifact, offer three options:
 
 #### psk-product-outcome-canvas / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Core information
+# Product Outcome Canvas
+
+### Core information
 
 | Product Name | Date | Product Manager | Version |
 |---|---|---|---|
 | {{product}} | {{date}} | {{name}} | {{version}} |
 
-###### Summary
+### Summary
 
 | | |
 |---|---|
@@ -8442,7 +5868,7 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | **Key Features** | **Risks** |
 | {{main capabilities}} | {{top risks from your assessment}} |
 
-###### Project boundaries
+### Project boundaries
 
 | Business Outcomes | Product Outcomes |
 |---|---|
@@ -8453,245 +5879,12 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 **What's Next? - The Ask:** {{decision and resources requested}}
 
 **Introduction Date:** {{proposed date or unresolved}}
-
-Summarize evidence you actually have. Label illustrative stories and unsupported claims; the canvas does not establish funding, dates, or leadership approval.
-
-###### When to Use This
-
-Use this template at the **Go/No Go decision point** at the end of the Discover + Define phase, before the team commits to entering the Create (build) phase. Present the completed canvas to your leadership sponsor or investment committee.
-
-Upstream artifacts that feed this template:
-- Problem Statement (psk-framing-the-problem or equivalent)
-- Solution Summary (psk-solution-hypothesis or equivalent)
-- Positioning Statement (psk-positioning-statement or equivalent)
-- Business Outcomes, Product Outcomes, and Metrics (psk-outcome-tree or equivalent)
-- Top Risks (psk-risk-assessment or equivalent)
-- Persona context (psk-proto-persona or equivalent, for story anchoring)
-
-Loose coupling rule: if an upstream artifact is not available, provide the information directly or ask the agent to run the relevant skill before proceeding. No field should be left as TBD in the final canvas.
-
-###### Template
-
-```markdown
-# Product Outcome Canvas
-
-## Section 1: Core Information
-
-- Product Name:
-- Date:
-- Product Manager:
-- Version:
-
----
-
-## Section 2: Summary
-
-### Problem Statement
-
-[Describe the customer problem in 2-4 sentences. Who is affected, what are they trying to do, what is blocking them, and why does it matter to the business? No solution language.]
-
-> Quality check: Does the problem statement describe a current state without referencing the proposed solution?
-> Quality check: Is the problem specific enough that leadership can picture who is affected and why it matters?
-> Capacity check: 40-60 words.
-
----
-
-### Solution Summary
-
-[Describe the proposed solution in 1-2 sentences using If/Then format where possible. What does the product do, and what does it enable the customer to do that they cannot do today?]
-
-> Quality check: Is the solution summary specific enough to be meaningful but general enough not to lock in implementation details?
-> Quality check: Does the solution address the problem statement directly?
-> Capacity check: 30-50 words.
-
----
-
-### Positioning Statement
-
-[Seven-element formula: For [target customer], who [need or opportunity], the [product name] is a [product category] that [key benefit]. Unlike [primary competitive alternative], our product gives [primary differentiation].]
-
-> Quality check: Is the "That" element a benefit (what the customer achieves), not a feature (what the product does)?
-> Quality check: Does the "Unlike" element name a real competitive alternative the customer would actually choose?
-> Quality check: Does "Our product gives" use outcome language, not feature language?
-> Capacity check: 50-70 words.
-
----
-
-### Story 1: User Persona
-
-[Write a 2-4 sentence close-third or first-person narrative anchored to a specific moment. Use a concrete time anchor ("Six weeks after the launch of X, [Name]..."). Show the customer's experience before and after the product, or show a specific moment where the product makes a critical difference. The protagonist is the customer, not the PM, not the product team.]
-
-Narrative format guide:
-- Open with a concrete time anchor and a specific name and role
-- Show the specific friction or challenge the customer faces without the product, OR show the moment the product resolves it
-- Close with the customer's changed experience or outcome
-- Example anchor: "Before ClearRoute launched, Marcos Delgado, a procurement coordinator at a regional hospital network, spent three hours each Monday reconciling delivery confirmations across four supplier portals..."
-
-> Quality check: Is the protagonist the customer or buyer? The PM, an engineer, or a product team member should never be the protagonist.
-> Quality check: Does the story make a specific moment tangible rather than describing general benefits?
-> Quality check: Is the persona name specific and realistic (not a placeholder like "User A")?
-> Capacity check: 50-80 words.
-
----
-
-### Story 2: Buyer Persona
-
-[Write a 2-4 sentence narrative for the buyer persona: the person who approves or funds the product. Use the same format as Story 1. Buyer stories often center on visibility, accountability, risk reduction, or operational efficiency rather than day-to-day task completion. The protagonist is the buyer, not the PM, not the team.]
-
-> Quality check: Is the buyer persona distinct from the user persona? If they are the same person, note this and adjust the story accordingly.
-> Quality check: Does the story reflect a buyer's concern (investment, oversight, outcomes) rather than a user's concern (task completion)?
-> Capacity check: 50-80 words.
-
----
-
-### Key Features
-
-[List the top 3-5 capabilities of the proposed solution. These are what the product does, not what the customer achieves. Short bullets, paste-ready.]
-
-- [Feature 1: ~5-8 words]
-- [Feature 2: ~5-8 words]
-- [Feature 3: ~5-8 words]
-- [Feature 4: ~5-8 words (optional)]
-- [Feature 5: ~5-8 words (optional)]
-
-> Quality check: Are these features (capabilities) rather than outcomes (results)? "Real-time exception alerts" is a feature. "40% faster resolution" is an outcome.
-> Quality check: Are the features specific to this product rather than generic to any product in the category?
-> Capacity check: 3-5 bullets at 5-8 words each.
-
----
-
-## Section 3: Project Boundaries
-
-### Business Outcomes
-
-[What the business gains from this product's success. Use outcome language: revenue, efficiency, retention, compliance, market position. 1-2 sentences or a compact bulleted list.]
-
-> Quality check: Are these business-level outcomes (what the company gains), not product-level outcomes (what the customer achieves)?
-> Quality check: Do the outcomes connect to a measurable business goal?
-> Capacity check: 15-25 words.
-
----
-
-### Product Outcomes
-
-[What the customer/user achieves through using the product. Use role names, not persona names. Bulleted list.]
-
-- [Role] [achievement]: [context or measure]
-- [Role] [achievement]: [context or measure]
-
-> Quality check: Do these outcomes use role names (e.g., "logistics coordinators") not persona names (e.g., "Priya")?
-> Quality check: Are these outcomes (what the customer achieves) distinct from Key Features (what the product does)?
-> Capacity check: 15-25 words total.
-
----
-
-### Business Success Metrics
-
-[2-3 measurable business-level indicators. Each should be specific enough to track. Include direction, metric, and target where possible.]
-
-- [Metric 1: direction + metric + target, ~10-15 words]
-- [Metric 2: direction + metric + target, ~10-15 words]
-- [Metric 3: optional, ~10-15 words]
-
-> Quality check: Is each metric specific enough to measure ("NPS increases from 32 to 45 within 12 months") rather than directional only ("improve NPS")?
-> Capacity check: 2-3 items at 10-15 words each.
-
----
-
-### Product Success Metrics
-
-[2-3 measurable product-level indicators. These track customer behavior and product performance, not business-level results.]
-
-- [Metric 1: direction + metric + target, ~10-15 words]
-- [Metric 2: direction + metric + target, ~10-15 words]
-- [Metric 3: optional, ~10-15 words]
-
-> Quality check: Are these product-level indicators (usage, task completion, error rate) distinct from business success metrics (revenue, retention)?
-> Capacity check: 2-3 items at 10-15 words each.
-
----
-
-### Risks
-
-[Top 3 risks from the Risk Assessment, by priority. Names only; do not include the full mitigation and contingency plans. Format: [Risk Type]: [Specific Concern].]
-
-1. [Risk Name: 5-8 words]
-2. [Risk Name: 5-8 words]
-3. [Risk Name: 5-8 words]
-
-> Quality check: Are these the highest-priority risks (Critical first) rather than an exhaustive list?
-> Quality check: Does each risk name a specific concern, not just a category ("Carrier Data Gaps: top 3 carriers lack real-time API" not "Technical Risk")?
-> Capacity check: 3 items at 5-8 words each.
-
----
-
-### What's Next: The Ask
-
-[Name the resources needed to enter the Create phase: team roles, percentage of time, timeline, and any change management or infrastructure requirements. This must be specific enough for leadership to approve or negotiate.]
-
-Format guide:
-- Team: [Role] at [%] time, [Role] at [%] time
-- Timeline: [duration and start date or quarter]
-- Change management or infrastructure: [any requirements outside standard team capacity]
-
-> Quality check: Does The Ask name specific roles and percentages rather than generic functions ("engineering and design resources")?
-> Quality check: Is the timeline specific enough to evaluate (not "TBD" or "as soon as possible")?
-> Capacity check: 30-50 words.
-
----
-
-### Introduction Date
-
-[Target launch or release date: when the product reaches customers. Accept a specific date, a target quarter, or a milestone anchor.]
-
-> Quality check: Is the date specific enough to anchor planning? If TBD, note what decision would unlock it.
-> Capacity check: 5-10 words.
 ```
 
-###### Usage Guidance
-
-###### Filling the Template
-
-1. Start with **Section 1: Core Information** to anchor the document.
-2. Complete **Section 2: Summary** starting with the Problem Statement, which grounds everything that follows.
-3. Write the Positioning Statement before the stories; the positioning clarifies who each story is about.
-4. Write the stories last in Section 2, after confirming the persona identities from psk-proto-persona or direct PM input.
-5. Complete **Section 3: Project Boundaries** by importing from upstream artifacts wherever possible.
-6. Write The Ask after reviewing all other sections; the resource request should reflect the full scope of what the canvas describes.
-
-###### What Goes Where
-
-| Section | Contains | Does NOT Contain |
-|---------|----------|-----------------|
-| Problem Statement | Customer-facing problem in current state | Solution language, product features |
-| Solution Summary | What the product does and enables | Implementation details, technical specs |
-| Stories | Customer or buyer experience, specific moments | PM process, team activities, feature lists |
-| Key Features | Product capabilities (what it does) | Customer outcomes (what customers achieve) |
-| Product Outcomes | What customers achieve (role names) | Persona names, product features |
-| The Ask | Roles, percentages, timeline, requirements | Vague functions, TBD timelines |
-
-###### Connecting to Other Skills
-
-- **Upstream:** psk-framing-the-problem (Problem Statement), psk-solution-hypothesis (Solution Summary), psk-positioning-statement (Positioning Statement), psk-outcome-tree (Outcomes and Metrics), psk-risk-assessment (Risks), psk-proto-persona (persona context for stories)
-- **Downstream:** Go-to-Market Enablement (Template 20) imports Problem Statement, Positioning Statement, and Key Features
-
-###### Capacity Reference
-
-| Field | Target Length | Guidance |
-|-------|--------------|----------|
-| Problem Statement | 40-60 words | Describes current state without solution language |
-| Solution Summary | 30-50 words | If/Then format where possible |
-| Positioning Statement | 50-70 words | Seven-element formula, benefit not feature in "That" |
-| Story 1 | 50-80 words | Concrete time anchor, customer protagonist |
-| Story 2 | 50-80 words | Buyer protagonist, visibility or accountability focus |
-| Key Features | 3-5 bullets, 5-8 words each | Capabilities, not outcomes |
-| Business Outcomes | 15-25 words | Business-level, not product-level |
-| Product Outcomes | 15-25 words | Role names, not persona names |
-| Business Success Metrics | 2-3 items, 10-15 words each | Direction + metric + target |
-| Product Success Metrics | 2-3 items, 10-15 words each | Usage and behavior indicators |
-| Risks | 3 items, 5-8 words each | Top priority risks, names only |
-| The Ask | 30-50 words | Roles + percentages + timeline |
-| Introduction Date | 5-10 words | Specific date, quarter, or milestone |
+- Summarize evidence you actually have. Label illustrative stories and unsupported claims; the canvas does not establish funding, dates, or leadership approval.
+- Include two time-anchored stories, 3-5 key features, the top three risks, and an Ask with roles, allocation, and timeline. Label illustrative stories and distinguish proposed dates and requests from approved commitments.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
+- **Field capacity:** Problem Statement: 40-60 words; Solution Summary: 30-50 words; Positioning Statement: 50-70 words; Story 1: 50-80 words; Story 2: 50-80 words; Key Features: 3-5 bullets, 5-8 words each; Business Outcomes: 15-25 words; Product Outcomes: 15-25 words; Business Success Metrics: 2-3 items, 10-15 words each; Product Success Metrics: 2-3 items, 10-15 words each; Risks: 3 items, 5-8 words each; The Ask: 30-50 words; Introduction Date: 5-10 words.
 
 #### psk-product-outcome-canvas / Examples
 
@@ -8838,22 +6031,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-outcome-roadmap--template) for the scaffold.
+Use [Output Template](playbook-skills.md#psk-outcome-roadmap--template) for the scaffold.
 
 
-###### Required Output Convention
-
-Default to a **clean, paste-ready artifact**.
-
-That means:
-
-- Business Outcomes header is specific and measurable (not "grow revenue")
-- At least one product outcome in each column (Now, Next, Later)
-- At least two outputs in the Now release plan
-- Discovery sections (Tiny Acts, Assumptions to Validate, Assumptions to Research) are not left blank
-- Every Now output traces to a Now outcome
-- No outputs appear in the roadmap row; no outcomes appear in the release plan row
-- Explanation belongs below the artifact, not inside the fields
 
 ###### If the PM Brings a Draft
 
@@ -8983,20 +6163,23 @@ At the end of the artifact, offer three options:
 
 #### psk-outcome-roadmap / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Outcome-Based Roadmap & Release Plan
 
 **Business Outcomes:** {{business results this roadmap supports}}
 
-###### Roadmap
+### Roadmap
 
 | NOW | NEXT | LATER |
 |---|---|---|
 | **Product Outcomes to Pursue** | **Product Outcomes to Validate** | **Product Outcome Hypotheses** |
 | {{customer outcomes backed by validation}} | {{outcomes needing validation}} | {{outcome hypotheses needing research}} |
 
-###### Release plan
+### Release plan
 
 | NOW | NEXT | LATER |
 |---|---|---|
@@ -9004,222 +6187,12 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | {{outputs supporting Roadmap NOW}} | {{concepts needing tests}} | {{assumptions to move LATER to NEXT}} |
 | **Tiny Acts of Discovery** | **Assumptions to Validate** | |
 | {{small tests before release}} | {{assumptions to move NEXT to NOW}} | |
-
-Keep customer outcomes on the roadmap and outputs in the release plan. You choose the horizons from evidence; the canvas does not create dates or team commitments.
-
-###### When to Use This
-
-Use this template during the **Create** phase after completing your Outcome Tree and Output Prioritization. It is most powerful when Tiny Acts of Discovery results are available to populate the discovery sections.
-
-Upstream artifacts that feed this template:
-- Outcome Tree (psk-outcome-tree): Business Outcomes header and product outcomes for the roadmap row
-- Output Prioritization (psk-output-prioritization): Quadrant I outputs for Now release plan; Quadrant II outputs for Next output concepts
-- Tiny Acts of Discovery (psk-tiny-acts-discovery): specific experiments and assumptions for the discovery sections
-
----
-
-###### Template
-
-```markdown
-# Outcome-Based Roadmap and Release Plan
-
-**Product or initiative:**
-**Date:**
-**Team:**
-
----
-
-## Business Outcomes
-
-[One or two sentences from the Outcome Tree describing the business-level goal this roadmap serves. Include a measurable target if one exists. Example: "Reduce unplanned equipment downtime by 30% across field service regions by end of year, so regional operations teams can meet SLA commitments without emergency dispatch costs."]
-
----
-
-## Roadmap
-
-The roadmap row communicates in outcome language only - what customers achieve.
-Do not list outputs (features, capabilities, or deliverables) in this row.
-
----
-
-### NOW - High Confidence
-**Product Outcomes to Pursue**
-
-[List 1-2 product outcomes the team has validated and is committed to pursuing. Write from the customer's perspective: what they achieve, accomplish, or experience - not what the product does.
-
-Format: one outcome per bullet, 15-25 words each.]
-
-- [Outcome 1: what specific customer role achieves a specific result in a specific situation]
-- [Outcome 2: what specific customer role achieves a specific result in a specific situation]
-
-> Quality check: Are these written from the customer's point of view, not the engineering team's? Can each be measured once achieved? Do they trace to the Business Outcomes header above?
-> Capacity check: 1-2 outcomes; 15-25 words each.
-
----
-
-### NEXT - Medium Confidence
-**Product Outcomes to Validate**
-
-[List 1-2 product outcomes the team believes in but has not yet validated. These need testing before the team commits to pursuing them. Write in customer language - what customers would achieve if this outcome proved true.]
-
-- [Outcome 1: what specific customer role would achieve if the underlying assumption proves valid]
-- [Outcome 2: what specific customer role would achieve if the underlying assumption proves valid]
-
-> Quality check: Is there a clear validation question for each outcome - something that, if answered, would move it to Now? Are these distinct from the Now outcomes?
-> Capacity check: 1-2 outcomes; 15-25 words each.
-
----
-
-### LATER - Low Confidence
-**Product Outcome Hypotheses**
-
-[List 1-2 early-stage outcome ideas that require research before the team can evaluate them seriously. These are hypotheses, not validated outcomes. The team has a directional sense but not enough knowledge to design a test yet.]
-
-- [Hypothesis 1: a plausible outcome the team suspects might be valuable but cannot yet validate]
-- [Hypothesis 2: a plausible outcome the team suspects might be valuable but cannot yet validate]
-
-> Quality check: Is each written as a hypothesis, not a research question? Is there a clear research path that would move this to Next?
-> Capacity check: 1-2 hypotheses; 15-25 words each.
-
----
-
-## Release Plan
-
-The release plan row communicates in output language only - what gets built.
-Do not list customer outcomes in this row.
-
----
-
-### NOW
-**Outputs to Develop**
-
-[List 2-4 specific features or capabilities the team is actively building to drive the Now outcomes. Each output should trace to a Now outcome above. Use Quadrant I outputs from psk-output-prioritization if available.]
-
-- [Output 1: specific feature or capability name - 5-10 words]
-- [Output 2: specific feature or capability name - 5-10 words]
-- [Output 3: specific feature or capability name - 5-10 words]
-
-> Quality check: Does each output trace to a Now outcome above? Are these specific enough to build a sprint from? No outcomes should appear here.
-> Capacity check: 2-4 outputs; 5-10 words each.
-
-**Tiny Acts of Discovery**
-
-[List 1-2 small, fast experiments running now alongside output development. These are not future work - they run in parallel with the outputs above. Use Tiny Acts from psk-tiny-acts-discovery if available.
-
-Format: name the test, the method, and the participants. 10-20 words each.]
-
-- [Tiny Act 1: specific test with named method and participants, running in parallel with Now outputs]
-- [Tiny Act 2: specific test with named method and participants]
-
-> Quality check: Are these running now, not after Now outputs ship? Are they specific enough to execute this week? Do they connect to the outputs being built?
-> Capacity check: 1-2 Tiny Acts; 10-20 words each.
-
----
-
-### NEXT
-**Output Concepts to Validate**
-
-[List 1-2 output ideas that need validation before entering the release plan. These are candidates, not commitments. Use Quadrant II outputs from psk-output-prioritization if available - high value, high cost items that need more evidence before committing.]
-
-- [Output concept 1: specific feature or capability idea - 5-10 words]
-- [Output concept 2: specific feature or capability idea - 5-10 words]
-
-> Quality check: Does each concept trace to a Next outcome above? Is there a specific assumption that, if validated, would move this into Now outputs?
-> Capacity check: 1-2 output concepts; 5-10 words each.
-
-**Assumptions to Validate**
-
-[List 2-4 specific hypotheses about customer behavior or adoption that must be resolved before moving Next outcomes and output concepts to Now. Write as testable hypothesis statements, not as feature requests.
-
-Format: "We believe [customer segment] will [behavior] when [condition], because [reasoning]." 10-20 words each.]
-
-- [Assumption 1: testable hypothesis about customer behavior or adoption]
-- [Assumption 2: testable hypothesis about customer behavior or adoption]
-- [Assumption 3: testable hypothesis about customer behavior or adoption]
-
-> Quality check: Is each assumption specific enough to design a test around? Is it about customer behavior or sentiment - not a technical or feature decision? Does it connect to a Next outcome?
-> Capacity check: 2-4 assumptions; 10-20 words each.
-
----
-
-### LATER
-**Assumptions to Research**
-
-[List 2-4 open questions and broad hypotheses that must be explored before Later outcome hypotheses can graduate to Next. These are wider than testable assumptions - they need research to even know what to test.
-
-Format: an open question or early hypothesis. 10-20 words each.]
-
-- [Research question 1: open question or early hypothesis about the Later outcome area]
-- [Research question 2: open question or early hypothesis about the Later outcome area]
-- [Research question 3: open question or early hypothesis about the Later outcome area]
-
-> Quality check: Is each specific enough to guide a research method (interviews, observation, data pull)? Does it connect to a Later hypothesis above? Would answering this question move an item to Next?
-> Capacity check: 2-4 items; 10-20 words each.
-
----
-
-## Living Document Note
-
-Mark when and how this roadmap will be reviewed:
-
-- Next scheduled review:
-- Trigger for unscheduled review (e.g., "when a Tiny Act produces a result" or "when a Next assumption is resolved"):
-- Owner of the review cadence:
 ```
 
----
-
-###### Usage Guidance
-
-###### Filling the Template
-
-1. Complete **Business Outcomes** first. Everything below it must trace back to this header.
-2. Fill the **Roadmap row** (Now, Next, Later) using outcome language. Do not place any feature or output name in this row.
-3. Fill the **Release Plan row** (Now, Next, Later) using output language. Do not place any customer outcome statement in this row.
-4. Check that every Now output in the release plan traces to a Now outcome in the roadmap.
-5. Fill the discovery sections (Tiny Acts, Assumptions to Validate, Assumptions to Research). If any are blank, the artifact is not ready.
-6. Add the **Living Document Note** before sharing.
-
-###### What Goes Where
-
-| Section | Language | Contains | Does NOT Contain |
-|---------|----------|----------|-----------------|
-| Roadmap row | Outcome language | What customers achieve | Features, capabilities, deliverables |
-| Release plan row | Output language | What the team builds | Customer outcome statements |
-| Business Outcomes header | Business language | Business-level goal with measurable target | Vague directions like "grow revenue" |
-| Tiny Acts of Discovery | Action language | Specific tests running now | Future research phases |
-| Assumptions to Validate | Hypothesis language | Testable beliefs about customer behavior | Feature requests or build decisions |
-| Assumptions to Research | Question language | Open questions needing research | Assumptions already ready to test |
-
-###### The Graduation Path
-
-Items move left as confidence increases:
-
-- Later outcome hypothesis + research resolved = moves to Next as Product Outcome to Validate
-- Next outcome + assumptions validated = moves to Now as Product Outcome to Pursue
-- Next output concept + assumptions validated = moves to Now as Output to Develop
-- Now output shipped + outcome achieved = removed from roadmap; captured in metrics
-
-Items can move right if confidence decreases. A Now outcome with an unexpected discovery finding should move back to Next for additional validation rather than continuing to drive output development on a weakened foundation.
-
-###### Connecting to Other Skills
-
-- **Upstream:** psk-outcome-tree provides the Business Outcomes header and product outcomes for the roadmap row. psk-output-prioritization provides Quadrant I outputs for Now and Quadrant II outputs for Next output concepts. psk-tiny-acts-discovery provides specific experiments and assumptions.
-- **Downstream:** This artifact is the primary communication tool for the Create phase. Share the roadmap row (outcome language) with leadership and the release plan row (output language) with engineering.
-
-###### Capacity Reference
-
-| Section | Items | Words per Item | Notes |
-|---------|-------|---------------|-------|
-| Business Outcomes | 1-2 sentences | 20-35 words total | Specific + measurable target |
-| Product Outcomes - Now | 1-2 outcomes | 15-25 words each | Customer language only |
-| Product Outcomes - Next | 1-2 outcomes | 15-25 words each | Customer language only |
-| Product Outcome Hypotheses - Later | 1-2 hypotheses | 15-25 words each | Customer language only |
-| Outputs to Develop | 2-4 outputs | 5-10 words each | Specific feature or capability names |
-| Tiny Acts of Discovery | 1-2 acts | 10-20 words each | Running now, in parallel |
-| Output Concepts to Validate | 1-2 concepts | 5-10 words each | Candidate outputs, not commitments |
-| Assumptions to Validate | 2-4 assumptions | 10-20 words each | Hypothesis format |
-| Assumptions to Research | 2-4 questions | 10-20 words each | Open question or early hypothesis |
+- Keep customer outcomes on the roadmap and outputs in the release plan. You choose the horizons from evidence; the canvas does not create dates or team commitments.
+- Include a specific business outcome and at least one product outcome per horizon, with at least two supported Now outputs. Trace each Now output to its outcome. Keep outputs in the release plan, outcomes in the roadmap, and discovery work visible. Later concepts are hypotheses, not commitments.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
+- **Field capacity:** Business Outcomes: 1-2 sentences; Product Outcomes - Now: 1-2 outcomes; Product Outcomes - Next: 1-2 outcomes; Product Outcome Hypotheses - Later: 1-2 hypotheses; Outputs to Develop: 2-4 outputs; Tiny Acts of Discovery: 1-2 acts; Output Concepts to Validate: 1-2 concepts; Assumptions to Validate: 2-4 assumptions; Assumptions to Research: 2-4 questions.
 
 #### psk-outcome-roadmap / Examples
 
@@ -9374,22 +6347,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-tiny-acts-discovery--template) for the scaffold.
+Use [Output Template](playbook-skills.md#psk-tiny-acts-discovery--template) for the scaffold.
 
 
-###### Required Output Convention
-
-Default to a **clean, paste-ready artifact**.
-
-That means:
-
-- at least 3 items in the "what we know" list, grounded in evidence
-- at least 3 items in the "what we don't know" list, covering a range of assumption categories
-- all assumptions classified on both dimensions (impact and uncertainty)
-- a clear top-3 emerging from the classification
-- one If/Then hypothesis per top-priority assumption
-- one tiny act per hypothesis, with a specific metric and a named owner
-- explanation belongs below the artifact, not inside the fields
 
 ###### Step 1: Confirm Scope and Session Context
 
@@ -9534,15 +6494,18 @@ At the end of the artifact, offer three options:
 
 #### psk-tiny-acts-discovery / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Tiny Acts of Discovery
 
 | What do we know? | What do we not know? |
 |---|---|
 | {{facts and sources}} | {{unknowns and assumptions}} |
 
-###### Prioritize your assumptions
+### Prioritize your assumptions
 
 | Impact / Uncertainty | Low uncertainty | High uncertainty |
 |---|---|---|
@@ -9551,132 +6514,16 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 
 **Form Your Hypotheses:** If {{action or condition}}, then {{observable result}}.
 
-###### List your tiny act of discovery
+### List your tiny act of discovery
 
 | Tiny Act of Discovery | Measure / Metric to be Collected | Assigned |
 |---|---|---|
 | {{smallest useful action}} | {{signal you will look for}} | {{agreed owner}} |
+```
 
-Less certainty means more uncertainty on this grid. You judge the evidence, rank assumptions, and choose the act; no results or owners are invented.
-
-**Product:** [name the product]
-**Customer:** [name the role that uses or buys this product day-to-day - not the PM, not the team]
-**Date:** [date of session]
-**Participants:** [names and roles]
-
----
-
-###### Step 1: What Do We Know?
-
-List what the team currently knows about the product and its users. These are validated facts, observed behaviors, completed research, and confirmed assumptions. For each item, note the source.
-
-| What We Know | Source |
-|---|---|
-| [Specific, verified fact about customer behavior or product] | [interview date, data pull, completed test, field observation] |
-| [Specific, verified fact about customer behavior or product] | [interview date, data pull, completed test, field observation] |
-| [Specific, verified fact about customer behavior or product] | [interview date, data pull, completed test, field observation] |
-| [Add more rows as needed] | |
-
-**Quality check:** Can you name a source for each item? If not, move it to Step 2.
-
----
-
-###### Step 2: What Do We Not Know?
-
-List the gaps: unknown customer behaviors, unvalidated assumptions, open questions, missing data. Cover a range of categories - behavioral, adoption, organizational, market, value, and technical.
-
-- [Unknown or unvalidated assumption - behavioral]
-- [Unknown or unvalidated assumption - adoption or organizational]
-- [Unknown or unvalidated assumption - market or value]
-- [Unknown or unvalidated assumption - technical]
-- [Add more as needed]
-
-**Quality check:** Does this list include unknowns beyond technical ones? Are there behavioral, adoption, and organizational questions here?
-
----
-
-###### Step 3: Prioritize Your Assumptions
-
-Classify each item from Step 2 by Impact and Uncertainty.
-
-- **Impact:** H = product goal fails or major rework required if wrong; M = significant delay or partial goal failure; L = minor friction or rework
-- **Uncertainty:** H = little or no supporting evidence; M = some evidence, incomplete or indirect; L = reasonable evidence exists
-
-| Assumption | Impact (H/M/L) | Uncertainty (H/M/L) | Priority |
-|---|---|---|---|
-| [Assumption from Step 2] | H/M/L | H/M/L | Urgent / High / Medium / Low / Deprioritize |
-| [Assumption from Step 2] | H/M/L | H/M/L | Urgent / High / Medium / Low / Deprioritize |
-| [Assumption from Step 2] | H/M/L | H/M/L | Urgent / High / Medium / Low / Deprioritize |
-| [Add more rows as needed] | | | |
-
-**Priority reference:**
-
-| Impact | Uncertainty | Priority |
-|---|---|---|
-| H | H | Urgent |
-| H | M | High |
-| H | L | Monitor |
-| M | H | High |
-| M | M | Medium |
-| M | L | Low |
-| L | H | Medium |
-| L | M | Low |
-| L | L | Deprioritize |
-
-**Quality check:** Is everything Urgent? If so, push the team to differentiate. Are the top priorities spread across at least two different assumption categories?
-
----
-
-###### Step 4: Form Your Hypotheses
-
-Take the top 3 assumptions from Step 3 (Urgent or High priority). Write an If/Then hypothesis for each.
-
-**Format:** "If [we do or provide X], then [we expect a specific, observable Y] because [reasoning]."
-
-**Hypothesis 1** (for: [name the assumption])
-
-> If [action or stimulus], then [specific observable result], because [reasoning].
-
-**Hypothesis 2** (for: [name the assumption])
-
-> If [action or stimulus], then [specific observable result], because [reasoning].
-
-**Hypothesis 3** (for: [name the assumption])
-
-> If [action or stimulus], then [specific observable result], because [reasoning].
-
-**Quality check:** Does each THEN clause name a specific observable result? "Customers will complete the task in under 5 minutes" is testable. "Customers will be satisfied" is not.
-
----
-
-###### Step 5: List Your Tiny Acts of Discovery
-
-For each hypothesis, design one small, fast, cheap test. Each act should be completable in days, not weeks.
-
-| Hypothesis | Tiny Act of Discovery | Measure / Metric to be Collected | Assigned |
-|---|---|---|---|
-| Hypothesis 1 | [Specific test: 5-person walkthrough, data pull, short survey, etc.] | [Specific signal: threshold, count, or observable event] | [Named person] |
-| Hypothesis 2 | [Specific test: 5-person walkthrough, data pull, short survey, etc.] | [Specific signal: threshold, count, or observable event] | [Named person] |
-| Hypothesis 3 | [Specific test: 5-person walkthrough, data pull, short survey, etc.] | [Specific signal: threshold, count, or observable event] | [Named person] |
-
-**Quality check:**
-- Is each act completable in days, not weeks?
-- Does each act have a named metric? ("See if they like it" is not a metric.)
-- Does each act have a named owner? (Unowned acts do not get run.)
-
----
-
-###### Next Steps
-
-[ ] Run the tiny acts in the field
-[ ] Document results and return to update the assumption classification
-[ ] Schedule the next Tiny Acts session: [date]
-
-**When you return with findings:** Share what you observed. The agent will help document results, identify which hypotheses were supported or disproved, and decide what the next round of tiny acts should address.
-
-**If one assumption stands out as uniquely high-stakes:** Consider converting it into a formal Lo-fi Experimentation plan (Template 14) using psk-lofi-experimentation.
-
-**When acts are complete:** Feed confirmed results into the Outcome-Based Roadmap (Template 17) - specifically the "Outputs to Develop," "Output Concepts to Validate," "Assumptions to Validate," and "Assumptions to Research" sections.
+- Less certainty means more uncertainty on this grid. You judge the evidence, rank assumptions, and choose the act; no results or owners are invented.
+- Aim for at least three sourced knowns and three unknowns. Use the team’s impact and uncertainty judgments to choose the top three. Link each to an If/Then hypothesis, a tiny act, a metric, and an agreed owner; leave missing evidence or ownership open.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
 
 #### psk-tiny-acts-discovery / Examples
 
@@ -9834,21 +6681,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-output-prioritization--template) for the scaffold.
+Use [Output Template](playbook-skills.md#psk-output-prioritization--template) for the scaffold.
 
 
-###### Required Output Convention
-
-Default to a **clean, paste-ready artifact**.
-
-That means:
-
-- a named list of all candidate outputs (brainstorm phase)
-- one clearly named center point output with team rationale
-- a classification table with Value (H/M/L), Cost (H/M/L), and Quadrant for every output
-- a Quadrant Summary listing outputs by quadrant with action guidance
-- Quadrant I outputs linked to product outcomes
-- explanation belongs below the artifact, not inside the classification fields
 
 ###### Step 1: Confirm Who the Customer Is
 
@@ -9975,18 +6810,21 @@ After delivering the artifact, offer three options:
 
 #### psk-output-prioritization / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Identify outputs
+# Output Prioritization
+
+### Identify outputs
 
 | Output | Customer outcome it supports |
 |---|---|
 | {{candidate output}} | {{customer progress}} |
 | {{candidate output}} | {{customer progress}} |
 
-###### Plot your outputs
+### Plot your outputs
 
 | | High Cost | Low Cost |
 |---|---|---|
@@ -9994,117 +6832,11 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | **Low Value** | **IV:** {{outputs placed by the group}} | **III:** {{outputs placed by the group}} |
 
 **Center-point output:** {{medium-value, medium-cost reference chosen by the group}}
+```
 
-The Playbook puts high cost on the left and low cost on the right. Use relative comparisons; the real session supplies value, cost, and placement judgments.
-
-Use this scaffold to produce a paste-ready four-quadrant output prioritization artifact in Productside format.
-
-Complete all four sections in order. Do not skip the center point step - it is required for valid quadrant placements.
-
----
-
-###### Section 1: Identify Outputs
-
-List all candidate outputs (features, capabilities) that could be developed as part of the solution. This is a brainstorm - do not filter or rank yet. Include everything the team has proposed.
-
-**Product or initiative:** [name of the product or feature set being prioritized]
-**Customer role:** [who the product is built for - the person who uses or buys it]
-**Session participants:** [names and roles of everyone involved in this classification]
-**Date:** [date of session]
-
-**Candidate outputs:**
-
-- [Output 1: short name, 3-8 words]
-- [Output 2: short name, 3-8 words]
-- [Output 3: short name, 3-8 words]
-- [Output 4: short name, 3-8 words]
-- [Output 5: short name, 3-8 words]
-- [Output 6: short name, 3-8 words]
-- [Add additional outputs as needed]
-
-> **Quality check:** Does every item name a specific, buildable feature or capability? Remove anything that is an outcome ("faster resolution times"), a goal ("improve user satisfaction"), or a vague category ("better reporting"). Each item should be concrete enough that an engineer could scope it.
-
----
-
-###### Section 2: Center Point Output
-
-The team must agree on one output that is medium cost and medium value - the anchor for all other placements. All other outputs will be classified relative to this center point.
-
-**Center point output:** [name the output]
-
-**Why this is medium/medium:** [1-2 sentences explaining why the team agreed this output represents neither extreme on value or cost - not the most impactful for the customer, not the most expensive to build]
-
-> **Quality check:** Did the whole team agree on this anchor, or did the PM choose it alone? The center point requires team agreement. If only one person chose it, revisit before proceeding.
-
----
-
-###### Section 3: Four Quadrant Classification
-
-Classify each candidate output (except the center point) by Value and Cost relative to the center point. Then assign each to a quadrant.
-
-**Quadrant layout reference:**
-- Quadrant I: High Value, Low Cost (upper right) - start here
-- Quadrant II: High Value, High Cost (upper left) - plan carefully
-- Quadrant III: Low Value, Low Cost (lower right) - deprioritize
-- Quadrant IV: Low Value, High Cost (lower left) - avoid or cut
-
-| Output | Value (H/M/L) | Value Rationale | Cost (H/M/L) | Cost Rationale | Quadrant | Priority |
-|--------|--------------|-----------------|-------------|----------------|----------|----------|
-| [Center point output] | M | Anchor - all other outputs are relative to this | M | Anchor - all other outputs are relative to this | Center | Reference |
-| [Output 2] | [H/M/L] | [1-2 sentence customer-outcome rationale] | [H/M/L] | [1-2 sentence technical/engineering rationale] | [I/II/III/IV] | [Start / Plan / Deprioritize / Cut] |
-| [Output 3] | [H/M/L] | [1-2 sentence customer-outcome rationale] | [H/M/L] | [1-2 sentence technical/engineering rationale] | [I/II/III/IV] | [Start / Plan / Deprioritize / Cut] |
-| [Output 4] | [H/M/L] | [1-2 sentence customer-outcome rationale] | [H/M/L] | [1-2 sentence technical/engineering rationale] | [I/II/III/IV] | [Start / Plan / Deprioritize / Cut] |
-| [Output 5] | [H/M/L] | [1-2 sentence customer-outcome rationale] | [H/M/L] | [1-2 sentence technical/engineering rationale] | [I/II/III/IV] | [Start / Plan / Deprioritize / Cut] |
-| [Output 6] | [H/M/L] | [1-2 sentence customer-outcome rationale] | [H/M/L] | [1-2 sentence technical/engineering rationale] | [I/II/III/IV] | [Start / Plan / Deprioritize / Cut] |
-
-> **Quality check:** Review the Value column. Does every rationale name a customer benefit or a product outcome - not a business benefit, not an internal metric? If any rationale says "this will drive upsell" or "this will help sales," it is measuring business value, not customer value. Rewrite before finalizing. Review the Cost column. Did engineering or a project manager provide input on cost estimates, or is this PM intuition? Flag any row where cost was estimated without a technical voice.
-
----
-
-###### Section 4: Quadrant Summary and Action Guidance
-
-Organize outputs by quadrant and document the action for each.
-
-**Quadrant I - Start Here (Low Cost, High Value)**
-
-| Output | Product Outcome Supported |
-|--------|--------------------------|
-| [Output name] | [Name the product outcome this output drives - what does the customer achieve?] |
-| [Output name] | [Name the product outcome this output drives] |
-
-Action: Prioritize these outputs for the first development cycle. Carry them into the Outcome-Based Roadmap as "Outputs to Develop."
-
-**Quadrant II - Plan Carefully (High Cost, High Value)**
-
-| Output | Key Assumption to Validate | Recommendation |
-|--------|---------------------------|----------------|
-| [Output name] | [What assumption about value or cost needs to be validated before committing?] | [Lo-fi experiment / further technical sizing / staged delivery] |
-
-Action: Do not commit these to the build plan until the key assumption is validated. Place them in "Output Concepts to Validate" in the roadmap. Consider psk-lofi-experimentation for the highest-uncertainty items.
-
-**Quadrant III - Deprioritize (Low Cost, Low Value)**
-
-- [Output name] - Deferred. Easy to build but does not drive meaningful customer progress at this stage.
-- [Output name] - Deferred. Revisit if a product outcome changes or new discovery reveals higher value.
-
-Action: Remove from the current cycle. Do not build these because they are cheap - build them only if customer evidence improves the value case.
-
-**Quadrant IV - Avoid or Cut (High Cost, Low Value)**
-
-- [Output name] - Cut. Poor return on investment. [Note any stakeholder tradeoff that needs to be surfaced explicitly.]
-- [Output name] - Cut. [Note any dependencies or cleanup required.]
-
-Action: Do not schedule. If stakeholders press to keep these, document the specific Quadrant I or II investment that would be displaced and ask for an explicit decision.
-
-> **Quality check:** Is every output placed in exactly one quadrant? Is at least one output in Quadrant IV actually cut, not just deferred? If the entire list landed in Quadrant I and II, the classification has not done its job - revisit the center point and recheck the value rationales.
-
----
-
-**Next Steps**
-
-1. Feed Quadrant I outputs into the Outcome-Based Roadmap (Template 17) as "Outputs to Develop"
-2. Move Quadrant II outputs to "Output Concepts to Validate" and plan validation for the highest-uncertainty items
-3. Share the full classification with stakeholders to surface any Quadrant IV political items and document the tradeoff decisions
+- The Playbook puts high cost on the left and low cost on the right. Use relative comparisons; the real session supplies value, cost, and placement judgments.
+- List every candidate output and record the team’s center point and rationale. Add relative value, cost, and quadrant for each output, plus action guidance by quadrant and links from Quadrant I to product outcomes. Preserve high cost on the left and low cost on the right.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
 
 #### psk-output-prioritization / Examples
 
@@ -10254,22 +6986,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-go-to-market--template) for the scaffold.
+Use [Output Template](playbook-skills.md#psk-go-to-market--template) for the scaffold.
 
 
-###### Required Output Convention
-
-Default to a **clean, paste-ready artifact**.
-
-That means:
-
-- all six sections completed
-- Problem Statement in first-person persona voice, not third-person business case
-- Positioning Statement in the exact seven-element formula
-- Key Messages written as benefit bullets per persona, not feature descriptions
-- Launch Goals table with numeric targets in every row
-- no PM or technical jargon visible to a non-PM audience
-- commentary and explanation belong below the artifact, not inside the fields
 
 ###### Step 1: Tech-Role Bias Guard
 
@@ -10412,9 +7131,12 @@ At the end of the artifact, offer the user three options:
 
 #### psk-go-to-market / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Go-to-Market Enablement
 
 | Problem Statement | Target Audience |
 |---|---|
@@ -10422,203 +7144,24 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | **Solution Summary** | **Positioning Statement** |
 | {{plain-language solution summary}} | {{your seven-element positioning statement}} |
 
-###### Key messages
+### Key messages
 
 | Persona | Key Messages | Proof Points |
 |---|---|---|
 | {{user persona}} | {{benefit-led message}} | {{real proof or evidence still needed}} |
 | {{buyer persona}} | {{benefit-led message}} | {{real proof or evidence still needed}} |
 
-###### Launch goals
+### Launch goals
 
 | Goal / Objective | Measure / Metric | Target |
 |---|---|---|
 | {{in-market launch result}} | {{how you will measure it}} | {{justified target and timeframe}} |
-
-Draft your own messages and goals. AI can sharpen them, but cannot supply customer proof, baselines, or agreed targets.
-
-###### When to Use This
-
-Use this template during the **Create phase** after completing positioning, solution hypothesis, and proto-persona work. Run it collaboratively with sales, marketing, and customer support stakeholders before setting the launch timeline.
-
-Upstream artifacts that feed this template:
-- Problem framing (psk-framing-the-problem): provides the five-stem structure to translate into persona voice
-- Solution hypothesis (psk-solution-hypothesis): provides the solution framing for plain-language translation
-- Positioning statement (psk-positioning-statement): provides the seven-element formula to copy verbatim
-- Proto-persona (psk-proto-persona): identifies the personas and their pains for Key Messages and Target Audience
-
-###### Template
-
-```markdown
-# Go-to-Market Enablement
-
-## Product Context
-
-- Product or initiative:
-- Launch target date:
-- GTM participants and functions represented:
-- Date prepared:
-
----
-
-## Section 1: Problem Statement
-
-Write this section in first-person from the customer's perspective.
-Use this scaffold: "I am a [role] [doing/struggling with X]. [Pain]. Because [root cause]. Which makes me feel [emotional consequence]."
-
-[Write the persona-voice Problem Statement here]
-
-> Quality check: Is this written in first-person from the customer's perspective, not as a business case summary?
-> Quality check: Does it name a specific role, a specific pain, a root cause, and an emotional consequence?
-> Quality check: Could a sales representative read this aloud and recognize it as something a customer would actually say?
-> Capacity check: 50-80 words. This is a narrative, not a sentence.
-
----
-
-## Section 2: Target Audience
-
-Answer these three questions in prose:
-- Who is the target customer?
-- Who are the product personas?
-- What are the target market segments?
-
-[Write the Target Audience paragraph here]
-
-> Quality check: Are the personas the people who use or buy the product - not the PM or the product team?
-> Quality check: Are market segments specific enough to guide a sales territory or a marketing campaign?
-> Capacity check: 30-50 words. This is orientation, not a market analysis.
-
----
-
-## Section 3: Solution Summary
-
-Write a plain-language description of the product: what it is, what it does, what it improves.
-Do not use the If/Then hypothesis format. Do not use product jargon, technical vocabulary, or PM terminology.
-
-[Write the Solution Summary here]
-
-> Quality check: Could a customer support representative read this aloud to a customer who has never heard of the product?
-> Quality check: Is every technical or PM term translated into plain language a non-PM would understand?
-> Capacity check: 40-60 words.
-
----
-
-## Section 4: Positioning Statement
-
-Use the seven-element formula verbatim. Do not paraphrase or combine elements. Do not omit the "Unlike" element.
-
-For: [target customer]
-Who: [statement of need or opportunity]
-The: [product name]
-Is a: [product category]
-That: [key benefit - a customer outcome, not a feature]
-Unlike: [primary competitive alternative - name it, including "spreadsheets and manual processes" if that is the real alternative]
-Our product gives: [primary differentiation - outcome language, not feature language]
-
-> Quality check: Does "That" describe what the customer gains, not what the product does?
-> Quality check: Does "Unlike" name a real alternative that customers would actually choose instead?
-> Quality check: Does "Our product gives" use outcome language, not feature language?
-> Quality check: Are all seven elements present and clearly distinct?
-> Capacity check: 60-90 words for the full statement.
-
----
-
-## Section 5: Key Messages
-
-Complete one row per persona (2-3 personas typical), with at least one user and one buyer. Each bullet answers: what is in it for this person?
-Write benefit statements - what changes for the customer - not feature descriptions - what the product does. Back each persona's messages with proof points they would trust.
-
-| Persona | Key Messages | Proof Points |
-|---------|-------------|--------------|
-| [User persona] | - [Benefit bullet: what changes for this person in their work] | - [Proof this persona would trust, or "To gather: ..."] |
-| | - [Benefit bullet] | - [Proof] |
-| | - [Benefit bullet] | |
-| | - [Benefit bullet] | |
-| [Buyer persona] | - [Benefit bullet] | - [Proof] |
-| | - [Benefit bullet] | - [Proof] |
-| | - [Benefit bullet] | |
-| | - [Benefit bullet] | |
-| [Persona 3 role, if applicable] | - [Benefit bullet] | - [Proof] |
-| | - [Benefit bullet] | |
-| | - [Benefit bullet] | |
-
-> Quality check: Is every bullet written from the customer's perspective on what they gain, not from the product team's perspective on what they built?
-> Quality check: Would these bullets survive the "so what?" test? ("Automated routing" -> so what? -> "no more manual decisions on every order" -> that is a benefit)
-> Quality check: Does each persona row address that persona's specific concerns, not a generic product overview?
-> Quality check: Is there at least one user and one buyer persona? Do their messages differ?
-> Proof check: Is every proof point real (testimonial, pilot result, case study, benchmark)? Mark proof you don't have yet "To gather." Never invent it.
-> Capacity check: 3-5 bullets per persona, 10-15 words each.
-
----
-
-## Section 6: Launch Goals
-
-Complete 3-4 rows. These are launch-window success metrics, not long-term product success metrics.
-Every Target cell must contain a number or percentage - not "improve" or "increase."
-
-| Goal/Objective | Measure/Metric | Target |
-|----------------|----------------|--------|
-| [Named success area for the launch window] | [Specific thing being measured] | [Number or percentage] |
-| | | |
-| | | |
-| | | |
-
-> Quality check: Is every Target cell numeric or percentage-based? If it says "improve" or "increase," it is not a target.
-> Quality check: Are these launch-window metrics (30-90 days post-launch), not long-term product metrics?
-> Quality check: Is each a launch goal (the market responded), not a readiness goal (ready to ship) or a launch task?
-> Quality check: Does every target rest on a baseline, benchmark, or evidence, with a measure someone can actually collect?
-> Quality check: Is each Goal/Objective a named success area, not a vague aspiration?
-> Capacity check: Goal/Objective ~5-8 words; Measure/Metric ~5-10 words; Target ~3-8 words including the number.
-
----
-
-## Next Steps
-
-- [ ] Share with sales leadership for Key Messages review
-- [ ] Share with marketing as the messaging anchor for launch campaigns
-- [ ] Schedule launch readiness review with all GTM stakeholders
 ```
 
-###### Usage Guidance
-
-###### Filling the Template
-
-1. Complete **Product Context** to anchor who participated and what the launch timeline is.
-2. Write the **Problem Statement** last, after reading the framing from psk-framing-the-problem. Translate from analytical to emotional and first-person.
-3. Write **Target Audience** from the proto-persona work - personas should match what has already been validated.
-4. Write the **Solution Summary** as if explaining the product to a new support hire on day one.
-5. Copy the **Positioning Statement** verbatim from psk-positioning-statement output. If that play has not been run, construct it fresh using the formula.
-6. Build **Key Messages** persona by persona. Start with the primary user, then the buyer, then any other affected roles.
-7. Set **Launch Goals** by working backward from the launch date - what does success look like at 30, 60, and 90 days?
-
-###### What Goes Where
-
-| Section | Contains | Does NOT Contain |
-|---------|----------|-----------------|
-| Problem Statement | First-person customer narrative with emotion | Third-person business case language |
-| Target Audience | Named personas and market segments | The PM or product team as the audience |
-| Solution Summary | Plain-language product description | Technical vocabulary, PM jargon, hypothesis format |
-| Positioning Statement | Seven-element formula verbatim | Paraphrasing, narrative description, incomplete elements |
-| Key Messages | Benefit bullets per persona | Feature descriptions, capability lists |
-| Launch Goals | Numeric targets for the launch window | Directional language without numbers, long-term metrics |
-
-###### Connecting to Other Skills
-
-- **Upstream:** psk-framing-the-problem provides the Problem Statement structure for translation. psk-proto-persona provides the personas. psk-solution-hypothesis provides the solution framing. psk-positioning-statement provides the Positioning Statement verbatim.
-- **Downstream:** This skill is an endpoint. The artifact feeds into sales enablement, marketing campaigns, and launch readiness reviews - but no other playbook skills consume it.
-
-###### Capacity Reference
-
-| Field | Target Length | Guidance |
-|-------|--------------|----------|
-| Problem Statement | 50-80 words | First-person narrative, specific and emotional |
-| Target Audience | 30-50 words | Prose paragraph, orientation not analysis |
-| Solution Summary | 40-60 words | Plain product description, no jargon |
-| Positioning Statement | 60-90 words | Seven elements verbatim, all required |
-| Key Message bullet | 10-15 words | Benefit, not feature; customer perspective |
-| Launch Goal/Objective | 5-8 words | Named success area |
-| Measure/Metric | 5-10 words | Specific, countable signal |
-| Target | 3-8 words | Number or percentage required |
+- Draft your own messages and goals. AI can sharpen them, but cannot supply customer proof, baselines, or agreed targets.
+- Use first-person customer language for the problem, the seven-element positioning formula, benefit messages per persona with supporting proof, and measurable launch goals. Justify numeric targets or leave them visibly open.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
+- **Field capacity:** Problem Statement: 50-80 words; Target Audience: 30-50 words; Solution Summary: 40-60 words; Positioning Statement: 60-90 words; Key Message bullet: 10-15 words; Launch Goal/Objective: 5-8 words; Measure/Metric: 5-10 words; Target: 3-8 words.
 
 #### psk-go-to-market / Examples
 
@@ -10758,21 +7301,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-product-readiness--template) for the scaffold.
+Use [Output Template](playbook-skills.md#psk-product-readiness--template) for the scaffold.
 
 
-###### Required Output Convention
-
-Default to a **clean, paste-ready artifact**.
-
-That means:
-
-- all four Test Plan questions answered with specific content
-- Goals table with 4-5 rows, each including a numeric target
-- Go/No Go criteria explicitly named (which goals are must-pass)
-- Assumptions and Risks section with 3-5 specific, named scope limits
-- Quote capture plan mentioned or integrated into the team roles section
-- explanation belongs below the artifact, not inside the fields
 
 ###### If the PM Brings a Draft
 
@@ -10883,11 +7414,14 @@ After delivering the artifact, offer three options:
 
 #### psk-product-readiness / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
 
-###### Product readiness test plan
+# Product Readiness Testing
+
+### Product readiness test plan
 
 | | |
 |---|---|
@@ -10896,216 +7430,19 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | **How long will the test run?** | {{usage cycles or tasks and duration}} |
 | **Test team roles and responsibilities** | {{agreed people and responsibilities}} |
 
-###### Product readiness goals
+### Product readiness goals
 
 | Goal / Objective | Measure / Metric | Target |
 |---|---|---|
 | {{readiness goal}} | {{how it will be measured}} | {{justified pass/fail criterion}} |
 
 **Assumptions & Risks:** {{untested assumptions, risks, and scope limits}}
-
-Choose and justify the criteria before testing. Fill results from real customers; the authorized owner makes the launch decision.
-
-###### When to Use This
-
-Use this template when preparing a **pre-launch beta program** to validate the product with real customers before market release. This is a Key Decision Point: the results determine whether to launch (Go) or hold (No Go).
-
-Before running this template, confirm that earlier rounds of user testing have occurred. This is the final validation before launch, not the first time users see the product.
-
-Upstream artifacts that feed this template:
-- Solution hypothesis (psk-solution-hypothesis): defines what is being validated
-- Product success metrics from psk-outcome-tree: provides measurement anchors for the Goals table
-- Risk assessment (psk-risk-assessment): surfaces known risks that may define scope limits
-- Persona profiles (psk-proto-persona): helps define who to recruit as beta participants
-
----
-
-###### Template
-
-```markdown
-# Product Readiness Test Plan
-
-## Product Context
-
-- Product or initiative:
-- Stage: Pre-launch beta program
-- Date:
-- Test Lead (PM):
-
----
-
-## Section 1: Product Readiness Test Plan
-
-### Who are we testing with (Customer profiles)?
-
-Describe each type of participant. Go beyond job titles: include role, company type, company size, experience level, and what this profile represents in the target market.
-
-- Profile 1:
-- Profile 2:
-- Profile 3 (if applicable):
-
-> Quality check: Does each profile describe a real-context participant (role, company type, experience level, and what they represent) rather than just a job title?
-> Quality check: Do the profiles represent the actual customer population, not internal team members or users who are already familiar with the product?
-
----
-
-### How many customers will test?
-
-State the total count, broken down by participant type.
-
-Total: [number]
-  - [Type 1]: [count] participants
-  - [Type 2]: [count] participants (if applicable, e.g., internal cohort for comparison)
-
-> Quality check: Does the breakdown name the participant types and counts, not just a total number?
-> Capacity check: 1-2 lines, approximately 10-15 words total.
-
----
-
-### How long will the test run?
-
-Define the duration in terms of product usage cycles, minimum usage expectations, or task completion. Calendar days alone are not sufficient.
-
-Duration: [time box or cycle definition]
-Usage anchor: [one billing cycle / three sessions per week / first end-to-end workflow completed]
-
-> Quality check: Is the duration anchored to something meaningful about how the product is used, not only a calendar window?
-> Capacity check: 10-20 words total.
-
----
-
-### Test team roles and responsibilities
-
-Name a specific individual for each role. If a role is unfilled, flag it as an open assignment before starting the test.
-
-| Role | Name | Responsibility |
-|------|------|----------------|
-| Test Lead | | Runs the test, owns the schedule, holds the Go/No Go call |
-| Account/Client Contact | | Manages participant expectations, scheduling, and relationships |
-| Technical Support | | Triages bugs, handles configuration issues, responds to participant technical questions |
-| Quote Collector | | Captures memorable participant statements for use in launch communications |
-
-> Quality check: Is each role filled with a named individual, not a team or function?
-> Quality check: Is a Technical Support person named? If not, flag it as a risk before starting.
-> Quality check: Is a Quote Collector named? This is a deliverable, not optional.
-
----
-
-## Section 2: Product Readiness Goals
-
-| Goal/Objective | Measure/Metric | Target |
-|----------------|----------------|--------|
-| [Specific named goal, not "test the product"] | [Named metric: survey score, task completion rate, time-on-task, error count, uptime] | [Numeric or percentage threshold: e.g., 4.2/5 or 70% or 99.5%] |
-| | | |
-| | | |
-| | | |
-
-Suggested goal areas (4-5 rows covering distinct measurement types):
-- Row 1: Workload or efficiency (e.g., reduction in time spent on a named task)
-- Row 2: User satisfaction or experience (e.g., post-use survey score)
-- Row 3: Self-service adoption rate (e.g., task completion without support assistance)
-- Row 4: System reliability (e.g., uptime or error rate)
-- Row 5: Optional: coverage, volume, or secondary metric
-
-> Quality check: Does every Target cell contain a number or percentage, not a directional aspiration?
-> Quality check: Are goals specific and named (e.g., "Confirm the reconciliation workflow can be completed without support") rather than generic ("test usability")?
-> Capacity check: Goal/Objective approximately 4-8 words; Measure/Metric approximately 5-12 words; Target approximately 3-8 words.
-
----
-
-### Pre-Committed Go/No Go Criteria
-
-Complete this section BEFORE running the test.
-
-Must-pass goals (all must be met for a Go decision):
-- [Goal name from table above]
-- [Goal name from table above]
-
-Aspirational goals (failure does not block Go, but will be flagged and tracked):
-- [Goal name from table above]
-- [Goal name from table above]
-
-> Quality check: Have the must-pass goals been agreed in writing before the test begins?
-> Quality check: Is this section completed before any test results are visible?
-
----
-
-## Section 3: Assumptions and Risks
-
-What cannot be tested in this program? What assumptions remain open? Be specific about scope limits and why they exist.
-
-- [Scope limit 1: name the constraint and the reason it is out of scope]
-- [Scope limit 2]
-- [Scope limit 3]
-- [Scope limit 4 if applicable]
-- [Scope limit 5 if applicable]
-
-> Quality check: Does each bullet name a specific, real constraint rather than a generic acknowledgment that risks exist?
-> Quality check: Are there at least 3 specific scope limits named? If the list is empty, the test scope has not been fully examined.
-> Capacity check: Each bullet approximately 15-25 words.
-
----
-
-## Post-Test Go/No Go Call
-
-Complete after the test concludes.
-
-| Must-Pass Goal | Target | Actual Result | Met? |
-|----------------|--------|---------------|------|
-| | | | Yes / No |
-| | | | Yes / No |
-
-**Decision:**
-- [ ] Go: all must-pass goals met
-- [ ] No Go: one or more must-pass goals not met
-- [ ] Conditional Go: [describe condition]
-
-**Decision owner:**
-**Date of call:**
-**Memorable quotes captured:**
 ```
 
-###### Usage Guidance
-
-###### Filling the Template
-
-1. Complete **Product Context** to anchor the product, stage, and test lead.
-2. Answer all four **Test Plan questions** with specific content before planning the test logistics.
-3. Write the **Goals table** before recruiting participants. The goals define what the test is designed to measure.
-4. Complete **Pre-Committed Go/No Go Criteria** before the test begins. This is the most commonly skipped step.
-5. Fill the **Assumptions and Risks section** before finalizing participant communication.
-6. Return to complete the **Post-Test Go/No Go Call** after results are in.
-
-###### What Goes Where
-
-| Section | Contains | Does NOT Contain |
-|---------|----------|------------------|
-| Customer Profiles | Role + company type + experience level + what they represent | Job titles alone |
-| How Many | Total count broken down by participant type | A single total number |
-| Test Duration | Usage cycle or task completion anchor | Calendar days alone |
-| Test Team Roles | Named individuals with specific functions | "The PM" or "the engineering team" |
-| Goal/Objective | Specific named outcome the test confirms | Generic placeholders like "test usability" |
-| Target | Number or percentage | Directional aspirations |
-| Assumptions and Risks | Specific named scope limits with reasons | Blank or generic acknowledgment |
-
-###### Connecting to Other Skills
-
-- **Upstream:** psk-solution-hypothesis (defines what is being validated), psk-outcome-tree (product success metrics), psk-risk-assessment (known risks), psk-proto-persona (who to recruit)
-- **Downstream:** Post-launch retrospective; launch communications (customer quotes)
-- **Related:** psk-lofi-experimentation (if earlier rounds of user testing have not occurred, use this skill before planning a readiness test)
-
-###### Capacity Reference
-
-| Field | Target Length | Guidance |
-|-------|--------------|----------|
-| Customer Profile bullet | 15-25 words | Role, company type, experience level, what they represent |
-| How Many | 10-15 words total | Count broken down by type |
-| Test Duration | 10-20 words | Usage cycle or task completion anchor |
-| Team role responsibility | 10-15 words per role | Specific function, not generic ownership |
-| Goal/Objective | 4-8 words | Named outcome, not a category |
-| Measure/Metric | 5-12 words | Named, countable signal |
-| Target | 3-8 words | Numeric or percentage threshold |
-| Assumptions/Risks bullet | 15-25 words | Named constraint with reason |
+- Choose and justify the criteria before testing. Fill results from real customers; the authorized owner makes the launch decision.
+- Answer the four test-plan questions, add 4-5 measurable goals with justified targets, identify must-pass criteria, and capture 3-5 scope assumptions or risks. Include a quote-capture plan in team responsibilities. Leave unsupported targets open; record results only after testing.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
+- **Field capacity:** Customer Profile bullet: 15-25 words; How Many: 10-15 words total; Test Duration: 10-20 words; Team role responsibility: 10-15 words per role; Goal/Objective: 4-8 words; Measure/Metric: 5-12 words; Target: 3-8 words; Assumptions/Risks bullet: 15-25 words.
 
 #### psk-product-readiness / Examples
 
@@ -11262,23 +7599,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-measuring-outcomes--template) for the scaffold.
+Use [Output Template](playbook-skills.md#psk-measuring-outcomes--template) for the scaffold.
 
 
-###### Required Output Convention
-
-Default to a **clean, paste-ready artifact**.
-
-That means:
-
-- Business Outcome and Product Outcome copied verbatim from the Outcome Tree (or equivalent source)
-- 3-4 Product Success Metrics, each specifically named with a directional target
-- 3-4 Product Health Metrics, clearly distinct from the success metrics
-- Every metric has a named Measurement Tool (no "TBD" or "analytics")
-- Every metric has Baseline Data or a concrete plan to collect it
-- Quarterly and Annual Update columns left blank (to be filled post-launch)
-- A Metric Tension Review note at the end
-- Explanation belongs below the artifact, not inside the fields
 
 ###### Step 1: Tech-Role Bias Guard
 
@@ -11377,104 +7700,33 @@ After delivering the artifact, offer three options:
 
 #### psk-measuring-outcomes / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Measuring Outcomes
 
 **Business Outcomes:** {{business results from the Outcome Tree}}
 
 **Product Outcome:** {{customer progress to measure}}
 
-###### Product success metrics
+### Product success metrics
 
 | Product Success Metric | Measurement Tool | Baseline Data | Q1 Update | Q2 Update | Q3 Update | Annual Update |
 |---|---|---|---|---|---|---|
 | {{customer behavior}} | {{tool or source}} | {{known baseline or unknown}} | {{actual}} | {{actual}} | {{actual}} | {{actual}} |
 
-###### Product health metrics
+### Product health metrics
 
 | Product Health Metric | Measurement Tool | Baseline Data | Q1 Update | Q2 Update | Q3 Update | Annual Update |
 |---|---|---|---|---|---|---|
 | {{operational health measure}} | {{tool or source}} | {{known baseline or unknown}} | {{actual}} | {{actual}} | {{actual}} | {{actual}} |
+```
 
-Q1, Q2, and Q3 are the Playbook's quarterly updates. Add rows for your chosen metrics. Leave updates empty until you have real measurements.
-
-**Template 22 of 24 | Phase: Deliver | Type: Component**
-
----
-
-###### Header: Business Outcomes and Product Outcome
-
-**Business Outcomes**
-
-> _Copy the Business Outcome verbatim from your Outcome Tree. This is the business-level goal your product is intended to drive - a specific, measurable direction at the organizational level. Budget: 15-25 words._
-
-[Business Outcome from psk-outcome-tree]
-
-**Quality check:** Does this describe a business-level result (revenue, cost, efficiency, retention) with a measurable direction? If it describes what the product does rather than what the business achieves, revise before proceeding.
-
----
-
-**Product Outcome**
-
-> _Copy the Product Outcome verbatim from your Outcome Tree. This is what the customer achieves through using the product - the specific change in their behavior, capability, or results. Track one product outcome per dashboard. Budget: 15-25 words._
-
-[Product Outcome from psk-outcome-tree]
-
-**Quality check:** Does this describe what the customer achieves, not what the engineering team shipped? If the subject of this sentence is your product or your team rather than your customer, it needs to be reframed.
-
----
-
-###### Section 1: Product Success Metrics
-
-Product Success Metrics measure progress toward the specific product outcome above. Each metric answers: are customers achieving what the product promised them?
-
-| Product Success Metric | Measurement Tool | Baseline Data | Quarterly Update 1 | Quarterly Update 2 | Quarterly Update 3 | Annual Update |
-|---|---|---|---|---|---|---|
-| _[Metric Name: specific directional target. Example: "Reduce Manual Tasks: decrease manual data entry by 40%". Budget: 8-15 words.]_ | _[Name the actual platform or method - Power BI, Celonis, Qualtrics, Salesforce. Not "analytics" or "TBD". Budget: 2-5 words.]_ | _[Current state before or at launch - number, unit, timeframe. Example: "3.2 days average as of Q1 2026". Budget: 3-8 words.]_ | _[Fill post-launch]_ | _[Fill post-launch]_ | _[Fill post-launch]_ | _[Fill post-launch]_ |
-| _[Second success metric. Name specifically - what is being measured and in what direction. Budget: 8-15 words.]_ | _[Measurement tool name. Budget: 2-5 words.]_ | _[Baseline number, unit, timeframe. Budget: 3-8 words.]_ | | | | |
-| _[Third success metric. Cover a different dimension than rows 1 and 2 - time savings, error reduction, volume changes, or quality. Budget: 8-15 words.]_ | _[Measurement tool name. Budget: 2-5 words.]_ | _[Baseline number, unit, timeframe. Budget: 3-8 words.]_ | | | | |
-| _[Optional fourth success metric. Include only if it adds a dimension not covered above. Budget: 8-15 words.]_ | _[Measurement tool name. Budget: 2-5 words.]_ | _[Baseline number, unit, timeframe. Budget: 3-8 words.]_ | | | | |
-
-> **Quality check:** Every metric in this table should change when customers succeed - not when the team ships. If a metric would improve regardless of whether customers are achieving the product outcome, it belongs in the health metrics table or should be removed. Every Measurement Tool cell must name a real tool, not "TBD." Every Baseline Data cell must have a number or a concrete plan to collect one.
-
----
-
-###### Section 2: Product Health Metrics
-
-Product Health Metrics measure the day-to-day operational health of the product. Each metric answers: is the product working well and being used sustainably?
-
-These are different from Product Success Metrics. Success metrics measure outcome progress. Health metrics measure product performance. If your two tables overlap, one of them is misclassified.
-
-| Product Health Metric | Measurement Tool | Baseline Data | Quarterly Update 1 | Quarterly Update 2 | Quarterly Update 3 | Annual Update |
-|---|---|---|---|---|---|---|
-| _[Health metric name and directional target. Examples: "NPS: maintain above 40," "System Uptime: 99.5% or higher," "Churn Rate: under 5% monthly." Budget: 3-8 words.]_ | _[Name the actual tool - Qualtrics, Mixpanel, internal monitoring dashboard. Budget: 2-5 words.]_ | _[Baseline at launch or note if first measurement becomes baseline. Budget: 3-8 words.]_ | _[Fill post-launch]_ | _[Fill post-launch]_ | _[Fill post-launch]_ | _[Fill post-launch]_ |
-| _[Second health metric. Cover a different dimension - satisfaction, reliability, or usage pattern. Budget: 3-8 words.]_ | _[Measurement tool name. Budget: 2-5 words.]_ | _[Baseline number, unit, timeframe. Budget: 3-8 words.]_ | | | | |
-| _[Third health metric. Include at least one early warning indicator - something that would signal deterioration before it becomes a crisis. Budget: 3-8 words.]_ | _[Measurement tool name. Budget: 2-5 words.]_ | _[Baseline number, unit, timeframe. Budget: 3-8 words.]_ | | | | |
-| _[Optional fourth health metric. Include only if it signals something the other rows do not. Budget: 3-8 words.]_ | _[Measurement tool name. Budget: 2-5 words.]_ | _[Baseline number, unit, timeframe. Budget: 3-8 words.]_ | | | | |
-
-> **Quality check:** Every metric in this table should measure how the product performs operationally - not what customers achieve through it. If a health metric and a success metric are measuring the same thing, one is misclassified. Include at least one metric that would signal deterioration, not just metrics that track improvement.
-
----
-
-###### Metric Tension Review
-
-Before sharing this dashboard, check for patterns where improving one metric could put pressure on another:
-
-- Are any success metrics likely to improve in ways that strain health metrics? (Example: pushing volume throughput could increase error rates)
-- Are any health metrics likely to decline if success metrics are pushed aggressively? (Example: accelerating onboarding pace could lower CSAT)
-
-_[Note any tensions observed between your two tables. If none are apparent at launch, flag this as something to watch in Q1. A dashboard that never surfaces tension either has no tension to surface, or is not being read carefully enough.]_
-
----
-
-###### Update Cadence
-
-First quarterly update due: [date]
-
-Owner responsible for pulling data: [name and role]
-
-This dashboard is shared with: [audience - including leadership level]
+- Q1, Q2, and Q3 are the Playbook's quarterly updates. Add rows for your chosen metrics. Leave updates empty until you have real measurements.
+- Copy business and product outcomes from the Outcome Tree or equivalent source. Use 3-4 success metrics and 3-4 distinct health metrics, each with an actual measurement tool and baseline or collection plan. Leave update columns blank until measured. Put the Metric Tension Review below.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
 
 #### psk-measuring-outcomes / Examples
 
@@ -11633,7 +7885,7 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ##### Application
 
-Use [Template](playbook-skills.md#psk-process-retrospective--template) for the scaffold.
+Use [Output Template](playbook-skills.md#psk-process-retrospective--template) for the scaffold.
 
 
 ###### If the PM Brings a Draft
@@ -11746,9 +7998,12 @@ After completing the documented artifact, offer:
 
 #### psk-process-retrospective / Template
 
-###### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Process Retrospective
 
 **Retrospective for:** {{work or phase reviewed}}
 
@@ -11765,164 +8020,11 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | {{past obstacles}} | {{future obstacles}} |
 
 **Action Items:** {{actions, agreed owners, and dates from the team}}
-
-Prepare the session first. Fill reflections and agreed actions from the real team discussion, preserving disagreement rather than inventing consensus.
-
-###### When to Use This
-
-Use this template to prepare for, run, and document a team retrospective at the end of any phase, sprint, launch, or project. This is a process skill: the PM (or the agent) uses this scaffold to set up and document the session. The team supplies the content in the live discussion.
-
----
-
-###### Left Sidebar (Administrative)
-
-###### Retrospective For
-
-```
-[Product, project, or feature name - 3-8 words]
 ```
 
-> Quality check: Is this specific enough that a teammate not in the room would know exactly what is being reviewed?
-
-###### Date
-
-```
-[Date of the retrospective session]
-```
-
-###### Point of Contact
-
-The people in the room for this retro. Add or remove rows to match the actual team.
-
-| Role | Name and Title | Other |
-|------|---------------|-------|
-| Project Manager | | |
-| Executive Sponsor | | |
-| Product Manager | | |
-| Sales | | |
-| Marketing | | |
-| Communications | | |
-| Operations | | |
-| Customer Support | | |
-| Release Engineer | | |
-| Legal | | |
-
-> Quality check: Is every role either filled or explicitly marked as not applicable? An empty roster means no one has decided who should be in the room.
-> Quality check: Are the people listed the ones who actually did the work being reviewed?
-
-###### Action Items
-
-Complete this section after the session. Each item must have an owner, a specific action, and a date.
-
-Format: [Owner] will [specific action] by [date].
-
-```
--
--
--
-```
-
-> Quality check: Does every item name a specific person (not "the team")?
-> Quality check: Does every item have a concrete completion date?
-> Quality check: Is every action specific enough that the owner could verify it is done?
-> Capacity check: 15-25 words per action item.
-
----
-
-###### Main Canvas (Four-Quadrant Discussion Board)
-
-> **Phase gate:** The Left Sidebar (administrative section above) is completed by the PM and agent before the session. The four quadrants below are populated from the team's live discussion  -  not from project documents, history, or agent inference. Do not fill the quadrants before the session. Do not ask the agent to generate quadrant items. These sections belong to the team.
-
-The four quadrants use a nautical metaphor. Upper quadrants are positive (what helps, where we are headed). Lower quadrants are problems (what hindered, what lies ahead). Left quadrants are past-facing (what happened). Right quadrants are future-facing (what is coming).
-
----
-
-###### Wind in Our Sails (Upper-Left)
-
-*Past-facing, positive. What has helped the team move forward?*
-
-> "What has helped us move forward?"
-> "What has been successful so far?"
-> "What has excited or motivated us?"
-
-```
--
--
--
--
--
-```
-
-> Quality check: Are these specific wins, not generic praise ("good teamwork")?
-> Quality check: Does each item name something concrete that actually happened?
-> Capacity check: 5-8 words per item (sticky-note sized).
-
----
-
-###### Beacons on the Horizon (Upper-Right)
-
-*Future-facing, positive. What goals and milestones is the team working toward?*
-
-> "What milestones can we work toward?"
-> "What goals do we have?"
-> "What can we get excited about?"
-
-```
--
--
--
--
--
-```
-
-> Quality check: Are these forward-looking aspirations, not restatements of past wins?
-> Quality check: Is at least one item specific enough to know when it is achieved?
-> Capacity check: 5-8 words per item (sticky-note sized).
-
----
-
-###### Anchors Holding Us Back (Lower-Left)
-
-*Past-facing, problems. What has dragged the team down or blocked progress?*
-
-> "What is dragging us down?"
-> "What has kept us from making progress?"
-> "When did we fail or flounder?"
-
-```
--
--
--
--
--
-```
-
-> Quality check: Does each item name a specific event, process failure, or system gap - not an abstraction?
-> Quality check: Do any items name individuals? If yes, reframe toward the system or process.
-> Quality check: Is this quadrant as substantive as Wind in Our Sails? If it is much shorter, that is a signal of a psychological safety gap.
-> Capacity check: 5-8 words per item (sticky-note sized).
-
----
-
-###### Barriers We See Ahead (Lower-Right)
-
-*Future-facing, problems. What obstacles does the team anticipate in the next cycle?*
-
-> "What will we need to navigate around?"
-> "Where might we get stuck?"
-> "What problems might get worse?"
-
-```
--
--
--
--
--
-```
-
-> Quality check: Are these future-facing? If an item describes something that already happened, it belongs in Anchors.
-> Quality check: Are the most significant Barriers candidates for formal risk planning (psk-risk-assessment)?
-> Capacity check: 5-8 words per item (sticky-note sized).
+- Prepare the session first. Fill reflections and agreed actions from the real team discussion, preserving disagreement rather than inventing consensus.
+- Keep the session context, four reflection quadrants, and real agreed actions visible. Record an owner and date only when agreed by the team.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
 
 #### psk-process-retrospective / Examples
 

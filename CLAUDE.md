@@ -22,7 +22,7 @@ The separate [internal advanced workspace](https://github.com/Productside/produc
 ## Preserve the current experience
 
 - Playbook-supplied pages display the PowerPoint instructions and prompt verbatim. Only the original prompt goes in the copy box. Optional Guided / Expert / Discovery tips and `{{placeholders}}` working templates are labeled library additions. Library-authored pages are labeled as such.
-- Skills contain the matching compact canvas, a detailed scaffold, examples, and quality checks in one file. Keep each skill self-contained.
+- Skills contain one matching **Output Template** section, a copyable Markdown canvas, brief usage notes, examples, and quality checks in one file. Prompt pages use **Your working template** for the matching block. Keep each skill self-contained and remove overlapping template or output-format sections.
 - Keep all source instructions and prompt wording verbatim, including punctuation and typos. Do not prepend a coaching wrapper. Check the source manifest in `projects/prompt-sources.json`; never update its hashes without reviewing the actual source. Optional reader guidance and visible canvases stay outside the source instructions and copyable prompt. The shared interaction contract lives in [projects/project-instructions.md](projects/project-instructions.md); keep its copies and the compact instructions consistent.
 - `projects/` is an exposed, user-facing reference kit. Its three generated upload documents and the Project kit ZIP are supported reader routes. Keep them tracked; never confuse this folder with private customer projects.
 - Structural checks, reproducible archives, and template rendering do not establish live installation, customer evidence, or behavioral approval.

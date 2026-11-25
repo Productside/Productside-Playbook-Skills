@@ -16,7 +16,7 @@ A **Play** is an exercise that helps you work through a product question. A **pr
 
 Playbook-supplied prompt pages reproduce the PowerPoint instructions and prompt verbatim. Copy only the text inside the large prompt box, using its copy button if shown. Optional tips and working templates are clearly labeled library additions outside the box. Added coaching prompts are labeled library-authored.
 
-Each page also has a **Your working template** section. Copy its table into your notes or AI chat and replace the `{{placeholders}}` as you work. The full skill includes the same compact canvas with more detailed guidance.
+Each page also has a **Your working template** section. Copy its Markdown block into your AI chat after the prompt when you want the result in that layout. It uses `{{placeholders}}` and matches the skill’s single **Output Template** section.
 
 Nothing to install. You do the thinking, and AI pressure-tests it.
 

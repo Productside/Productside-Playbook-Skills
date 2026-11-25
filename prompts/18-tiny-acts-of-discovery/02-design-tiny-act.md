@@ -89,9 +89,12 @@ Constraints: do not pick the act for me, and do not invent results. Bias every s
 
 ## Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Tiny Acts of Discovery
 
 | What do we know? | What do we not know? |
 |---|---|
@@ -111,6 +114,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | Tiny Act of Discovery | Measure / Metric to be Collected | Assigned |
 |---|---|---|
 | {{smallest useful action}} | {{signal you will look for}} | {{agreed owner}} |
+```
 
 Less certainty means more uncertainty on this grid. You judge the evidence, rank assumptions, and choose the act; no results or owners are invented.
 

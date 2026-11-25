@@ -52,9 +52,12 @@ Constraints: do not answer for my sponsor, invent targets, fill the agreed-outco
 
 ## Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Outcome & Strategy Discussion
 
 ### Discussion
 
@@ -74,6 +77,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | Product Outcome | Product Outcome |
 |---|---|
 | {{customer outcome}} | {{customer outcome}} |
+```
 
 Before the real discussion, record questions to ask. Fill agreed outcomes and actions only after the sponsor conversation; rehearsal is not alignment.
 

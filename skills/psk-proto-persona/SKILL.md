@@ -28,7 +28,7 @@ scenarios:
 
 Create a **Productside-style proto-persona** for the person your product is serving.
 
-[Open the working template](#template)
+[Open the working template](#output-template)
 
 This skill is for the **Discover + Investigate** phase, when you need a usable customer profile before you have enough research to call it validated. It helps a Product Manager capture the person behind the segment in a way that is specific enough to guide discovery and prioritization, while staying honest about what is still assumption.
 
@@ -158,27 +158,7 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ## Application
 
-Use [Template](#template) for the full scaffold.
-
-
-### Required Output Convention
-
-Default to a **clean persona artifact** that a human can use directly.
-
-The artifact comes first. Commentary is secondary.
-
-That means:
-
-- fill every main section of the persona
-- keep each section sized to the canonical carrying capacity
-- do not add analysis, ranking, or advice before the artifact is complete
-
-The output comes in two stages:
-
-1. **Working draft.** Every line ends with its provenance tag (`[FROM YOU]`, `[RESEARCH]`, `[AI-SUGGESTED, VALIDATE THIS]`). Tags are the only annotation allowed inside the fields. They are short and sit at the end of the line, so the field content still fits the template.
-2. **Committed copy.** Once the PM accepts the draft, offer a clean, paste-ready copy with the tags removed, followed by a short **Riskiest Assumptions** list built from the AI-suggested lines, ranked by what to test first. The tags move out of the fields, but they never disappear.
-
-If the PM asks for a clean copy straight away, give it, but still end with the Riskiest Assumptions list.
+Use [Output Template](#output-template) for the canvas and its completion rules.
 
 ### If the PM Brings a Draft
 
@@ -198,7 +178,7 @@ There are two kinds of draft. Treat them differently.
 
 The canonical example page has real carrying-capacity limits. Respect them.
 
-Use the budgets in [Template and capacity guidance](#template).
+Use the budgets in [Template and capacity guidance](#output-template).
 
 Default expectations:
 
@@ -364,126 +344,26 @@ As research progresses:
 - split one proto-persona into two if the segment was too broad
 - retire fields that turn out to be wrong
 
-## Template
+## Output Template
 
-### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook's fields and layout; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Persona
 
 | Name | Bio & Demographics | Quotes |
 |---|---|---|
 | {{name and role}} | {{short backstory and relevant demographics}} | {{quotes}} |
-| **Portrait** | **Desired Outcomes &#124; Goals** | **Needs &#124; Pains** |
+| **Portrait** | **Desired Outcomes \| Goals** | **Needs \| Pains** |
 | {{photo or portrait description}} | {{what this person wants to achieve}} | {{needs, frustrations, and barriers}} |
-
-Keep each field short. In a working draft, mark supplied beliefs, research, and AI suggestions separately. Invented quotes are assumptions, never customer evidence.
-
-Use this template to build a **Productside-style proto-persona** for the primary user first, then optionally the buyer.
-
-Tag every line of the working draft with where it came from:
-
-- `[FROM YOU]` - the PM or their stakeholders supplied it
-- `[RESEARCH]` - it came from evidence; name the source under Proto-Persona Caveats
-- `[AI-SUGGESTED, VALIDATE THIS]` - a filled gap; a guess to test first
-
-Tags go at the end of the line and are the only annotation allowed inside the fields. When the PM commits the persona, the clean copy drops the tags from the fields and keeps the Riskiest Assumptions list.
-
-### When to Use This
-
-Use this when you need a working customer profile before full validation, and you want the team to have a shared understanding of who the product is serving.
-
-### Template
-
-```markdown
-# Proto-Persona
-
-## Persona Type
-- User, Buyer, or Influencer:
-- Validation status: Proto-persona / Validated persona
-- Confidence level: Low / Medium / High
-
-## Product Context
-- Product or service:
-- Problem space:
-- Why this persona matters:
-
-## Name & Portrait
-- Name (alliterative, first name + role, e.g. "Henry HR Specialist"):
-- Portrait description:
-
-> Quality check: The persona should feel specific enough to remember and discuss. Avoid placeholders like "User A" unless this is a temporary working draft.
-
-## Bio & Demographics
-- Role / title:
-- Industry or operating context:
-- Organization context:
-- Seniority or experience level:
-- Relevant demographics:
-- Backstory:
-
-> Quality check: Include only demographics and background that actually help the team understand product behavior, needs, or constraints.
-
-## Quotes
-- Quote 1:
-- Quote 2:
-- Quote 3:
-
-> Quality check: Quotes should reveal how this person thinks, speaks, or feels. Avoid generic lines like "I want better tools."
-> Provenance check: Invented quotes are always `[AI-SUGGESTED, VALIDATE THIS]`. Only words a real customer said are `[RESEARCH]`.
-> Capacity check: Keep quotes compact enough to fit the canonical quotes field.
-
-## Needs | Pains
-- Pain or need 1:
-- Pain or need 2:
-- Pain or need 3:
-- What they are trying to accomplish, and the behavior we observe:
-
-> Quality check: These should describe meaningful friction, unmet need, or frustration. Make them specific enough that the team can respond to them.
-> Capacity check: Keep this section concise enough to paste into the canonical pain field.
-
-## Desired Outcomes | Goals
-- Desired outcome or goal 1:
-- Desired outcome or goal 2:
-- Desired outcome or goal 3:
-- Attitudes and influences (beliefs, people and tools they trust, pressures):
-
-> Quality check: Keep this future-state oriented. These are not tasks or features. They are the improvements this person wants in their work or life.
-> Capacity check: Write compact future-state statements, not long rationale.
-
-## Proto-Persona Caveats
-- What still feels provisional:
-- What should be validated next:
-- Highest-priority research gaps:
-- Evidence sources (for `[RESEARCH]` lines):
-
-## Riskiest Assumptions
-The AI-suggested lines that would most change this persona if wrong, ranked by what to test first.
-1.
-2.
-3.
-
-> Quality check: Does every line above carry a provenance tag? Is any AI-suggested line passed off as the PM's belief or as research?
-> Focus check: Does this persona describe the center of one segment, or a blurry everyone?
-
-## Buyer Relationship
-- Is this person also the buyer?
-- If not, who likely buys or approves?
-- What tension might exist between user needs and buyer priorities?
-
-## Research Next Steps
-- Who should we interview next?
-- What should we validate first?
-- Which assumptions are riskiest?
 ```
 
-### Usage Guidance
-
-- Build the **user persona first**.
-- Only then create a separate buyer persona if the buyer is materially different.
-- Keep the proto nature explicit until research confirms the profile.
-- Do not use confidential client details in examples or shareable artifacts.
-- Keep provenance tags short and at the end of each line. Keep validation notes concise unless the user explicitly asks for heavier evidence annotation.
-- Complete every main persona section before adding any commentary.
+- Keep entries compact enough for the Playbook fields. The [capacity rules](#canonical-capacity-rules) apply; explanations belong below the canvas.
+- In a working draft, tag every line `[FROM YOU]`, `[RESEARCH]`, or `[AI-SUGGESTED, VALIDATE THIS]`. Only real customer words may be research quotes. Invented quotes must be tagged as assumptions.
+- When the user accepts the draft or asks for a clean copy, remove tags from the canvas and retain sources and a ranked **Riskiest Assumptions** list below it. Include validation status and necessary context there; a proto-persona stays provisional until supported by research.
+- For an existing research-based persona, follow the review process above. Improve only what the research supports; do not add content merely to fill a field.
 
 ## Examples
 

@@ -87,17 +87,21 @@ Constraints: Do not present any of you suggestions as fact. Keep every field tag
 
 ## Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
 
-Copy this table into your notes, or paste it into your AI chat with the prompt. Replace the `{{placeholders}}` as you work.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Persona
 
 | Name | Bio & Demographics | Quotes |
 |---|---|---|
 | {{name and role}} | {{short backstory and relevant demographics}} | {{quotes}} |
-| **Portrait** | **Desired Outcomes &#124; Goals** | **Needs &#124; Pains** |
+| **Portrait** | **Desired Outcomes \| Goals** | **Needs \| Pains** |
 | {{photo or portrait description}} | {{what this person wants to achieve}} | {{needs, frustrations, and barriers}} |
+```
 
-Keep each field short. In a working draft, mark supplied beliefs, research, and AI suggestions separately. Invented quotes are assumptions, never customer evidence.
+Keep working-draft provenance tags. Invented quotes are assumptions, never customer evidence.
 
 ## Optional tips (library-added)
 

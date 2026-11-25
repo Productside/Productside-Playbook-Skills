@@ -53,9 +53,12 @@ Constraints: do not invent validation, customer value, dates, or team commitment
 
 ## Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Outcome-Based Roadmap & Release Plan
 
 **Business Outcomes:** {{business results this roadmap supports}}
 
@@ -74,6 +77,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 | {{outputs supporting Roadmap NOW}} | {{concepts needing tests}} | {{assumptions to move LATER to NEXT}} |
 | **Tiny Acts of Discovery** | **Assumptions to Validate** | |
 | {{small tests before release}} | {{assumptions to move NEXT to NOW}} | |
+```
 
 Keep customer outcomes on the roadmap and outputs in the release plan. You choose the horizons from evidence; the canvas does not create dates or team commitments.
 

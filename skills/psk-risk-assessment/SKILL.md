@@ -25,7 +25,7 @@ scenarios:
 
 Create a **Productside-style Risk Assessment artifact** from a collaborative team review of a product in development.
 
-[Open the working template](#template)
+[Open the working template](#output-template)
 
 This skill helps a Product Manager and their project manager identify potential threats to a product build or launch, classify those threats by severity and likelihood, and build specific mitigation and contingency plans for the highest-priority risks.
 
@@ -73,7 +73,7 @@ The assessment is not a one-time checkpoint. Risks change as the product is buil
 
 Risk names, mitigation tactics, and contingency plans should be paste-ready for the playbook template. Keep entries specific but compact.
 
-See [Template and capacity guidance](#template) for canonical field budgets.
+See [Template and capacity guidance](#output-template) for canonical field budgets.
 
 ### How AI Supports This Play
 
@@ -103,21 +103,9 @@ Guided teaches while completing the work. Expert moves experienced users from co
 
 ## Application
 
-Use [Template](#template) for the scaffold.
+Use [Output Template](#output-template) for the scaffold.
 
 
-### Required Output Convention
-
-Default to a **clean, paste-ready artifact**.
-
-That means:
-
-- exactly 6 risks in the identification table
-- all three sections completed
-- Risk Management rows for at least the 2-3 highest-priority risks
-- mitigation and contingency clearly distinct in every row
-- no generic risk names like "Technical Risk" or "Market Concerns"
-- explanation belongs below the artifact, not inside the fields
 
 ### If the PM Brings a Draft
 
@@ -228,11 +216,14 @@ At the end of the artifact, offer three options:
 2. Carry the risk summary forward into psk-product-outcome-canvas when that play is run
 3. Share the assessment with stakeholders identified in the Risk Raised By column to validate completeness and confirm Points of Contact
 
-## Template
+## Output Template
 
-### Working canvas
+**Library-added output template:** Use this canvas-inspired layout for the completed artifact. During coaching or critique, stay with the current field until the user asks for the full canvas.
 
-Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Risk Assessment
 
 ### Identify risks
 
@@ -257,170 +248,12 @@ Replace the `{{placeholders}}` as you work. This compact canvas follows the Play
 | Risk Name | Mitigation Tactics | Contingency Plans | Point of Contact | Notes |
 |---|---|---|---|---|
 | {{risk}} | {{proactive action}} | {{response if it occurs}} | {{agreed owner}} | {{triggers and open questions}} |
-
-The grid keeps the Playbook's high/low axis direction. Your team judges severity, likelihood, placement, and responses; placeholders are not probability estimates.
-
-### When to Use This
-
-Use this template during **Discover + Define** after completing your solution hypothesis and before committing to a build plan. Run it as a collaborative session with your project manager and relevant stakeholders.
-
-Upstream artifacts that feed this template:
-- Solution hypothesis (psk-solution-hypothesis): defines what is being built and what must be true for it to succeed
-- Problem framing (psk-framing-the-problem): provides customer and context grounding for adoption risks
-- Stakeholder Alignment artifact (if available): helps identify Points of Contact for each risk
-
-### Template
-
-```markdown
-# Risk Assessment
-
-## Product Context
-
-- Product or initiative:
-- Stage (discovery, build, pre-launch, post-launch):
-- Session participants:
-- Date of assessment:
-
----
-
-## Section 1: Identify Risks
-
-Brainstorm the risks that could impact the success of this product or initiative.
-Aim for exactly six. Cover adoption, technical, organizational, market, compliance, and resource categories.
-
-| # | Risk Name | Risk Raised By |
-|---|-----------|----------------|
-| 01 | | |
-| 02 | | |
-| 03 | | |
-| 04 | | |
-| 05 | | |
-| 06 | | |
-
-> Quality check: Does each Risk Name name a specific concern, not a category? ("Workflow Disruption: clinicians resist new documentation steps" not "User Resistance")
-> Quality check: Are risks spread across at least three distinct categories (adoption, technical, organizational, market, compliance, resource)?
-> Quality check: Is each Risk Raised By a specific person, not a team or function?
-> Capacity check: Risk Name should be ~5-8 words.
-
----
-
-## Section 2: Plot Level of Risk
-
-For each risk, classify Impact Severity and Occurrence Probability, then derive Priority.
-
-Impact Severity: How severely would this affect the business or product outcome if it occurred? (High / Medium / Low)
-Occurrence Probability: How likely is it to occur given what we know? (High / Medium / Low)
-
-Priority guide:
-- High Impact + High or Medium Probability = Critical
-- High Impact + Low Probability = Monitor
-- Medium Impact + High Probability = Critical
-- Medium Impact + Medium Probability = Manage
-- Medium Impact + Low Probability = Accept
-- Low Impact + any Probability = Manage or Accept
-
----
-
-Risk 01: [Risk Name]
-  Impact Severity: [High / Medium / Low]
-  Occurrence Probability: [High / Medium / Low]
-  Priority: [Critical / Monitor / Manage / Accept]
-
-Risk 02: [Risk Name]
-  Impact Severity: [High / Medium / Low]
-  Occurrence Probability: [High / Medium / Low]
-  Priority: [Critical / Monitor / Manage / Accept]
-
-Risk 03: [Risk Name]
-  Impact Severity: [High / Medium / Low]
-  Occurrence Probability: [High / Medium / Low]
-  Priority: [Critical / Monitor / Manage / Accept]
-
-Risk 04: [Risk Name]
-  Impact Severity: [High / Medium / Low]
-  Occurrence Probability: [High / Medium / Low]
-  Priority: [Critical / Monitor / Manage / Accept]
-
-Risk 05: [Risk Name]
-  Impact Severity: [High / Medium / Low]
-  Occurrence Probability: [High / Medium / Low]
-  Priority: [Critical / Monitor / Manage / Accept]
-
-Risk 06: [Risk Name]
-  Impact Severity: [High / Medium / Low]
-  Occurrence Probability: [High / Medium / Low]
-  Priority: [Critical / Monitor / Manage / Accept]
-
----
-
-> Quality check: Are priorities meaningfully differentiated? Not every risk should be Critical.
-> Quality check: Is Impact Severity rated on business impact, not team inconvenience?
-> Quality check: Are Critical risks clearly more urgent than Monitor or Manage risks?
-
----
-
-## Section 3: Begin Risk Management
-
-Complete this table for all Critical-priority risks. Include Monitor-priority risks if capacity allows.
-Accept-priority risks may be listed without management rows.
-
-| Risk Name | Mitigation Tactics | Contingency Plans | Point of Contact | Notes |
-|-----------|-------------------|-------------------|------------------|-------|
-| | | | | |
-| | | | | |
-| | | | | |
-
-> Quality check: Is each Mitigation Tactic a specific proactive action that reduces the chance the risk occurs? ("Run pilot with 10 early adopters before full rollout" not "test more thoroughly")
-> Quality check: Is each Contingency Plan a specific reactive response for if the risk occurs despite mitigation? ("Halt rollout and reconvene with adoption lead within 5 business days" not "communicate better")
-> Quality check: Are Mitigation and Contingency clearly distinct from each other for every row?
-> Quality check: Is each Point of Contact a named individual, not a team or role?
-> Capacity check: Mitigation Tactics ~15-25 words; Contingency Plans ~15-25 words; Notes ~10-20 words.
-
----
-
-## Revisit Note
-
-Mark at least one future decision point where this assessment will be reviewed and updated:
-
-- Next scheduled review:
-- Trigger for unscheduled review (e.g., "if competitive landscape changes" or "at first major build decision"):
 ```
 
-### Usage Guidance
-
-#### Filling the Template
-
-1. Complete **Product Context** to anchor who is in the room and what stage the product is at.
-2. Work through **Section 1** as a group. Push for specificity in Risk Names and for breadth across categories.
-3. Complete **Section 2** risk by risk. Differentiate priorities. Resist the urge to rate everything Critical.
-4. Complete **Section 3** starting with the highest-priority risks. Mitigation before contingency for each row.
-5. Add the **Revisit Note** before closing the session.
-
-#### What Goes Where
-
-| Column | Contains | Does NOT Contain |
-|--------|----------|------------------|
-| Risk Name | Type + specific concern | Generic category labels |
-| Risk Raised By | Named individual | "Team" or "Stakeholders" |
-| Impact Severity | Business impact rating | Team inconvenience rating |
-| Mitigation Tactics | Proactive prevention actions | Responses to the risk occurring |
-| Contingency Plans | Reactive response if risk occurs | Duplicate of mitigation |
-| Point of Contact | Named accountable individual | Team, function, or role title |
-
-#### Connecting to Other Skills
-
-- **Upstream:** psk-solution-hypothesis provides the solution context that grounds the risk identification. psk-framing-the-problem provides the customer and problem context.
-- **Downstream:** psk-product-outcome-canvas (Batch 5) draws the risk summary from this assessment. psk-lofi-experimentation can convert high-priority testable assumptions from this assessment into structured experiments.
-
-#### Capacity Reference
-
-| Field | Target Length | Guidance |
-|-------|--------------|----------|
-| Risk Name | 5-8 words | Type label plus specific concern |
-| Risk Raised By | 2-3 words | First name and last name or role |
-| Mitigation Tactics | 15-25 words | Specific proactive action |
-| Contingency Plans | 15-25 words | Specific reactive response |
-| Notes | 10-20 words | Timing, dependencies, escalation |
+- The grid keeps the Playbook's high/low axis direction. Your team judges severity, likelihood, placement, and responses; placeholders are not probability estimates.
+- Identify six specific risks, then record management responses for the team’s 2-3 highest priorities. Mitigation is proactive; contingency is the response if the risk occurs. Leave unknown risks or ratings visible rather than inventing them.
+- Fill supported fields only. Keep evidence gaps, assumptions, explanations, and validation plans visible below the canvas; do not invent evidence or team decisions to complete it.
+- **Field capacity:** Risk Name: 5-8 words; Risk Raised By: 2-3 words; Mitigation Tactics: 15-25 words; Contingency Plans: 15-25 words; Notes: 10-20 words.
 
 ## Examples
 

@@ -55,9 +55,12 @@ Constraints: do not invent numbers, customer proof, resource commitments, or lea
 
 ## Your working template
 
-**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+```markdown
+When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
+
+# Product Outcome Canvas
 
 ### Core information
 
@@ -90,6 +93,7 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 **What's Next? - The Ask:** {{decision and resources requested}}
 
 **Introduction Date:** {{proposed date or unresolved}}
+```
 
 Summarize evidence you actually have. Label illustrative stories and unsupported claims; the canvas does not establish funding, dates, or leadership approval.
 
