@@ -10,6 +10,15 @@ This is the private primary reader library, `Productside/Productside-Playbook-Sk
 
 The separate [internal advanced workspace](https://github.com/Productside/productside-playbook-skills-advanced) uses `ps-` identifiers, separate templates/examples, source excerpts, and eval tooling. Adapt selected improvements deliberately; do not import its folder structure, configuration, or authoring machinery into this library. The personal private legacy copy is not the maintained source.
 
+## PowerPoint source text
+
+- PowerPoint instructions and prompts must stay **verbatim**, including wording, punctuation, capitalization, and source typos. Do not rewrite, simplify, correct, or optimize them.
+- Adapt only layout whitespace and Markdown heading formatting. Source punctuation takes precedence over house-style rules when reproducing source text.
+- Show the original instructions visibly on the prompt page, not only in metadata. Put only the original prompt in its copy box, with no coaching preamble or other injected text.
+- Keep our additions clearly separate and labeled: optional mode tips, usage advice, examples, and Markdown working-template adaptations belong outside the source instructions and prompt copy box.
+- Label library-authored prompts and instructions as additions. Never imply they came from the PowerPoint or that they change the Playbook's AI-Enabled designation.
+- Compare against the actual recorded PowerPoint version before claiming verbatim fidelity. Course prompts, transcripts, and previously copied text are not substitutes for that comparison. Do not refresh expected source hashes just to make a wording change pass.
+
 ## Preserve the current experience
 
 - Playbook-supplied pages display the PowerPoint instructions and prompt verbatim. Only the original prompt goes in the copy box. Optional Guided / Expert / Discovery tips and `{{placeholders}}` working templates are labeled library additions. Library-authored pages are labeled as such.

@@ -29,6 +29,15 @@ Read [README.md](README.md), [LICENSE](LICENSE), and this file first. [CLAUDE.md
 
 Keep `projects/` and its upload documents tracked and available on GitHub. Readers use them directly and through the Project kit download. They are reusable reference content, not private working projects. Keep private product or customer context outside this repository; do not hide the reference kit with `.gitignore`.
 
+## PowerPoint source text
+
+- PowerPoint instructions and prompts must stay **verbatim**, including wording, punctuation, capitalization, and source typos. Do not rewrite, simplify, correct, or optimize them.
+- Adapt only layout whitespace and Markdown heading formatting. Source punctuation takes precedence over house-style rules when reproducing source text.
+- Show the original instructions visibly on the prompt page, not only in metadata. Put only the original prompt in its copy box, with no coaching preamble or other injected text.
+- Keep our additions clearly separate and labeled: optional mode tips, usage advice, examples, and Markdown working-template adaptations belong outside the source instructions and prompt copy box.
+- Label library-authored prompts and instructions as additions. Never imply they came from the PowerPoint or that they change the Playbook's AI-Enabled designation.
+- Compare against the actual recorded PowerPoint version before claiming verbatim fidelity. Course prompts, transcripts, and previously copied text are not substitutes for that comparison. Do not refresh expected source hashes just to make a wording change pass.
+
 ## Preserve the reader experience
 
 - Preserve Productside frameworks, distinctions, templates, examples, guided mode, and human decision ownership.
