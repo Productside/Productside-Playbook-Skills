@@ -14,87 +14,61 @@ tool_type: Chat‑based AI tool
 instructions:
   goal: 'Learn affinity mapping by doing it: turn your real interview notes into themes you can defend,
     with AI as a live guide rather than the decider.'
-  how_to_use: Have your notes ready, run the prompt, and work the method. Make every grouping and
-    label yourself, and commit your themes once the method is done.
-  guidance: |-
-    Bring your real notes
-    Have your Empathy Interview notes in front of you, along with any rough first instincts about what groups with what.
+  how_to_use: Have your notes ready, run the prompt, and work the method. Make every grouping and label
+    yourself, and commit your themes once the method is done.
+  guidance: 'Bring your real notes
+
+    Have your Empathy Interview notes in front of you, along with any rough first instincts about what
+    groups with what.
+
 
     Run the prompt
-    Let the coach walk you through the method one step at a time. Answer its questions, do the grouping and labeling yourself, and treat its examples as starting points, not answers.
+
+    Let the coach walk you through the method one step at a time. Answer its questions, do the grouping
+    and labeling yourself, and treat its examples as starting points, not answers.
+
 
     Commit your themes
-    Record your grouped, labeled themes in the template, each one you can explain and defend.
-interaction: guided-context-capture
+
+    Record your grouped, labeled themes in the template, each one you can explain and defend.'
+interaction: verbatim-playbook
 ---
 
 # Learn Affinity Mapping
 
-Learn to turn scattered interview observations into groups and themes you can explain.
+## Playbook instructions
 
-## Get started
+**Source:** Productside Playbook, slide 39. The instructions and prompt below retain the PowerPoint wording. Only line breaks and spacing are adapted for this page.
 
-Bring your real interview notes and space to arrange individual observations, such as a board or document. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+<!-- playbook-instructions:start -->
+### Goal
 
-1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
-2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
-3. Send it and work through the responses. Save the groupings and theme labels you decide on, with links back to the observations that support them.
+Learn affinity mapping by doing it: turn your real interview notes into themes you can defend, with AI as a live guide rather than the decider.
 
-## Choose how to work
+### Recommended Tool Type:
 
-Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+Chat‑based AI tool
 
-| Approach | What to say |
-|---|---|
-| **Guided: walk me through it** | "Help me learn one step of grouping observations, one question at a time. Explain the method and use examples to help me learn." |
-| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
-| **Discovery: explore possibilities** | "Teach the method using a small fictional set of notes. Let me practice grouping and naming themes, then help me apply the method to my own research." |
+### How to use this page
 
-**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+Have your notes ready, run the prompt, and work the method. Make every grouping and label yourself, and commit your themes once the method is done.
 
-You group the notes, name the themes, and draw the conclusions. AI teaches and questions; invented notes stay outside your actual research.
+#### Bring your real notes
 
-## Your working template
+Have your Empathy Interview notes in front of you, along with any rough first instincts about what groups with what.
 
-Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+#### Run the prompt
 
-### Group your observations
+Let the coach walk you through the method one step at a time. Answer its questions, do the grouping and labeling yourself, and treat its examples as starting points, not answers.
 
-| Group 1 | Group 2 |
-|---|---|
-| {{theme and supporting observations}} | {{theme and supporting observations}} |
-| **Group 3** | **Group 4** |
-| {{theme and supporting observations}} | {{theme and supporting observations}} |
+#### Commit your themes
 
-| Key insights | |
-|---|---|
-| **1** | {{insight supported by the observations}} |
-| **2** | {{insight supported by the observations}} |
-| **3** | {{insight supported by the observations}} |
+Record your grouped, labeled themes in the template, each one you can explain and defend.
+<!-- playbook-instructions:end -->
 
-Make as many groups as the research needs. You group the observations, name the themes, and draw the insights; AI coaches the method.
-
-## Copy this prompt
-
-**Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
+## Copy this Playbook prompt
 
 ```text
-Guided context capture (library-added interaction instructions):
-
-These three modes support different ways of learning and doing the work. Reuse the chosen mode and supplied context; do not restart intake on every turn.
-
-1. **Offer the right way to work.** Guided coaches the user through the process one step at a time, so they complete the work and learn the method, including steps they missed or forgot. Expert accepts a context dump, draft, or artifacts from an experienced user and gets on with the requested result; guidance is available on any step. Discovery synthesizes missing context provisionally and quickly sketches the outcomes sought, using just enough guidance to simulate a useful walkthrough. Default to Guided when context is missing and no mode was chosen. With sufficient context, proceed directly unless the user chose Guided to learn. For Guided, state the output, approximate remaining question count, and where the user decides. For a simple Blueprint navigator request, help first without a mandatory intake.
-2. **Use what is already supplied.** Treat the request, notes, attachments, prior artifacts, and earlier decisions as context already given. Do not ask for it again. In Expert mode, briefly show Known / Assumed / Missing / Conflicting with source credit, distinguishing reported claims from verified evidence. If context is sufficient, produce the requested result without a questionnaire or extra confirmation. Ask only about gaps that would materially change it. If the user asks for help on a step, coach that step and then resume Expert mode without restarting.
-3. **Coach, one question at a time.** In Guided mode, explain the current step and why it matters, then use an honest progress label such as Context Q2/5, one bolded question, three context-relevant numbered best-guess recommendations, option 4 Other (specify), and an input hint allowing multiple selections or free text. Explain the reasoning behind recommendations so the user learns; they are possibilities to consider, accept, adjust, or reject, not presumed facts or the user's answer. Adapt them to the Play, domain, and prior answers; use research only where appropriate and available. For facts only the user can supply, ask openly without suggested answers and explain why.
-4. **Synthesize just enough in Discovery.** Do not demand a complete brief. Use the available context to synthesize what is missing, label inferred details inline, and quickly provide a provisional sketch or simulated skill walkthrough. Ask one question only when it would materially improve that sketch; otherwise proceed. Where a Play needs real research, a team session, or an unavailable draft, illustrate the method with clearly labeled synthesized assumptions rather than claim the real activity occurred. Keep simulated outcomes separate from actual findings, commitments, and decisions. Context-relevant suggestions in every mode remain open to correction.
-5. **Handle interruptions and switches.** Answer a meta question, restate progress and any pending question, then wait. Honor corrections and switch modes immediately. Accept context dump as Expert and spitball or best guess as Discovery, not extra modes. Stop when asked; on resume, recap captured context, open gaps, and the next step. A request for guidance on one step in Expert mode is not a request to restart the whole process in Guided mode.
-6. **Finish visibly in every mode.** Summarize what was supplied, what was synthesized or inferred, what remains unknown or disputed, and whether the work is ready for a decision. In Guided mode, confirm the captured context before generating an artifact when the Play calls for one. Expert delivers the requested work using sufficient supplied context; Discovery delivers a fast provisional sketch with just enough walkthrough to make it useful. If anything was inferred, end with Assumptions to Validate ranked by decision impact.
-7. **Hand the decision back.** When there is a real choice, show a numbered decision ladder: the option the evidence favors first, labeled (Recommended), then distinct alternatives with a one-sentence tradeoff, then Other. Allow combinations where sensible. If evidence does not favor an option, say so. Do not turn a factual question into invented choices. The user decides.
-
-Guided teaches while completing the work. Expert moves experienced users from context to result and offers coaching on demand. Discovery fills gaps provisionally to sketch and simulate, not to claim customer research, team agreement, test results, or approval. These are interaction modes, distinct from the Blueprint phases; real evidence and decisions remain with people.
-
-Original Playbook prompt (unchanged):
-
 You are a patient product coach teaching me how to affinity map. I am a product
 manager and I have never affinity mapped qualitative research before. Guide me
 through the method one step at a time. Teach me, ask me questions, and offer examples to consider, but do not group my notes, name my themes, or draw my conclusions. Those decisions are mine.
@@ -121,11 +95,51 @@ see. Do not invent observations or quotes. Work one step at a time and ask one
 question at a time. Keep me encouraged; this is a skill I am building.
 ```
 
-## What next?
+## Your working template
+
+**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+### Group your observations
+
+| Group 1 | Group 2 |
+|---|---|
+| {{theme and supporting observations}} | {{theme and supporting observations}} |
+| **Group 3** | **Group 4** |
+| {{theme and supporting observations}} | {{theme and supporting observations}} |
+
+| Key insights | |
+|---|---|
+| **1** | {{insight supported by the observations}} |
+| **2** | {{insight supported by the observations}} |
+| **3** | {{insight supported by the observations}} |
+
+Make as many groups as the research needs. You group the observations, name the themes, and draw the insights; AI coaches the method.
+
+## Optional tips (library-added)
+
+These tips are optional additions from this library. They are not PowerPoint instructions and are not included in the prompt above.
+
+### Choose how to work
+
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me learn one step of grouping observations, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Teach the method using a small fictional set of notes. Let me practice grouping and naming themes, then help me apply the method to my own research." |
+
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+
+You group the notes, name the themes, and draw the conclusions. AI teaches and questions; invented notes stay outside your actual research.
+
+## Next steps and skill (library-added)
 
 Keep the work you can defend and record the questions you still need to resolve with real evidence or the people involved.
 
-## Want help with this whole Play?
+### Want help with this whole Play?
 
 A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
 

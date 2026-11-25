@@ -47,10 +47,18 @@ python3 projects/build.py --check
 python3 -m unittest discover -s projects -p 'test_*.py'
 ```
 
-Edit the source skills/prompts, then rebuild. Do not edit uploads/ by hand. New Plays require updating skills/README.md and the title mapping in build.py. The shared capture contract lives in project-instructions.md under **Shared interaction contract**, ending before **Play boundaries**; keep its copies aligned with skills and prompt wrappers. Keep compact instructions behaviorally consistent and within 7,700 characters, including whitespace and newlines. The build enforces the limit and checks consistency, references, ordering, and prompt inclusion.
+Edit the source skills/prompts, then rebuild. Do not edit uploads/ by hand. New Plays require updating skills/README.md and the title mapping in build.py. The shared capture contract lives in project-instructions.md under **Shared interaction contract**, ending before **Play boundaries**; keep its copies aligned with skills. Standalone prompts do not contain that contract or a coaching wrapper. Keep compact instructions behaviorally consistent and within 7,700 characters, including whitespace and newlines. The build enforces the limit and checks consistency, references, ordering, and prompt inclusion.
 
 Packaging checks do not establish platform installation, live behavior, sharing access, or Productside approval.
 
 ## Plugin format validation
 
 All six plugin manifests and expected skill discovery passed strict local validation with Claude Code 2.1.328 before the documentation update. This does not establish live installation or behavior.
+
+## Preserve PowerPoint instructions and prompts
+
+Playbook-supplied prompt pages show the slide's instructions verbatim and keep only the original prompt in the copy box. Templates and optional tips are separate library additions. Library-authored pages must not claim PowerPoint provenance.
+
+`projects/prompt-sources.json` records the reviewed deck filename and SHA-256, each source slide and text-box ID, and hashes of its instructions and prompt. `projects/build.py` checks source wording and punctuation while ignoring layout whitespace and Markdown heading markers. The deck stays outside Git and is not needed to build or use the library.
+
+When the source deck changes, compare its actual text boxes before deliberately updating the pages and verification manifest together. Preserve source typos unless the source is revised. Never refresh expected hashes merely to make a wording failure pass. Source checks establish fidelity to the recorded deck, not model behavior.

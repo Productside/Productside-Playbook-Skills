@@ -12,7 +12,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 REPOSITORY = "https://github.com/Productside/Productside-Playbook-Skills"
 COLLECTIONS = {
     "context": "Context",
@@ -67,7 +67,7 @@ Package version: {VERSION}.
     text += f"## Included skills ({len(plays)})\n\n"
     text += "\n".join(f'- [{p["title"]}](skills/{p["id"]}/SKILL.md) (`{p["id"]}`)' for p in plays)
     if kind == "bundle":
-        text += f"\n\nIncludes {len(prompts)} matching prompt files. The original Playbook tasks and library-added interaction instructions are labeled separately.\n"
+        text += f"\n\nIncludes {len(prompts)} matching prompt files. Playbook instructions and prompt wording are reproduced verbatim. Markdown templates and optional library tips are separate from each prompt copy box.\n"
         text += "\nFor a shared prompt library, copy the prompts/ folder to an approved SharePoint library, shared drive, or wiki. Add a simple index and keep one reviewed version for your team. A shared folder does not install skills or automatically connect an AI assistant.\n"
     text += "\nOutcome Tree Sections One and Two share one skill, packaged in Context and the full library. The Blueprint navigator is in the full library only.\n"
     text += "\n## Status and license\n\nContent follows the November 2026 B2B work-in-progress Playbook, not yet ratified. The package files have been checked for completeness. Live installation and AI responses still need testing; try one Play before sharing a setup.\n\n"

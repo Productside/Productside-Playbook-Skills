@@ -101,30 +101,56 @@ class ProjectKitTests(unittest.TestCase):
             self.assertEqual(name, play["id"])
         self.assertFalse(list((build.ROOT / "skills").glob("ps-*")))
 
-    def test_guided_capture_reaches_every_standalone_skill_and_prompt(self):
+    def test_guided_capture_stays_in_skills_and_outside_prompt_copy_boxes(self):
         capture = build.capture_contract()
         for play in self.plays:
             text = (play["folder"] / "SKILL.md").read_text()
             self.assertEqual(text.count(capture), 1)
         for path in (build.ROOT / "prompts").glob("*/*.md"):
             body = re.search(r"```text\n(.*?)```", path.read_text(), re.S).group(1)
-            self.assertEqual(body.count(capture), 1)
-            marker = "Original Playbook prompt (unchanged):" if build.prompt_group(path) == "Deck" else "Play coaching prompt:"
-            self.assertTrue(body.split(marker + "\n\n", 1)[1].strip())
+            self.assertNotIn(capture, body)
+            self.assertNotIn("Guided context capture (library-added interaction instructions):", body)
+            self.assertIn("## Optional tips (library-added)", path.read_text())
 
-    def test_missing_capture_in_one_prompt_fails_the_build(self):
+    def assert_prompt_edit_rejected(self, relative, old, new, message):
         original_read = Path.read_text
-        prompt = next((build.ROOT / "prompts/15-risk-assessment").glob("*.md"))
+        prompt = build.ROOT / relative
+        self.assertIn(old, original_read(prompt))
 
         def read(path, *args, **kwargs):
             text = original_read(path, *args, **kwargs)
             if path == prompt:
-                return text.replace("interaction: guided-context-capture", "interaction: missing")
+                return text.replace(old, new, 1)
             return text
 
         with patch.object(Path, "read_text", read):
-            with self.assertRaisesRegex(ValueError, "shared guided capture contract"):
+            with self.assertRaisesRegex(ValueError, message):
                 build.build()
+
+    def test_rewritten_playbook_prompt_fails_the_build(self):
+        self.assert_prompt_edit_rejected(
+            "prompts/06-personas-proto-personas/01-draft-proto-persona.md",
+            "You are a product management expert guiding me through building a proto-persona.",
+            "Create a polished persona for me.", "prompt differs from verified PowerPoint text")
+
+    def test_rewritten_powerpoint_instructions_fail_the_build(self):
+        self.assert_prompt_edit_rejected(
+            "prompts/06-personas-proto-personas/01-draft-proto-persona.md",
+            "### How to use this page\n\nRun the prompt to draft your proto-persona.",
+            "### How to use this page\n\nLet AI complete the persona for you.",
+            "instructions differ from verified PowerPoint text")
+
+    def test_coaching_wrapper_cannot_be_added_to_a_copy_box(self):
+        self.assert_prompt_edit_rejected(
+            "prompts/06-personas-proto-personas/01-draft-proto-persona.md",
+            "```text\n", "```text\nGuided context capture (library-added interaction instructions):\n",
+            "Library wrapper inside prompt copy box")
+
+    def test_library_authored_instructions_cannot_claim_powerpoint_provenance(self):
+        self.assert_prompt_edit_rejected(
+            "prompts/15-risk-assessment/01-pressure-test-risk-assessment.md",
+            "interaction: library-authored", "interaction: verbatim-playbook",
+            "Library-authored instructions must be labeled")
 
     def test_overlong_compact_instructions_fail_the_build(self):
         original_read = Path.read_text

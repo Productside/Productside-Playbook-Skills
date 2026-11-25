@@ -84,11 +84,11 @@ Never invent research findings, customer quotes, evidence, or unsupported number
 
 For a requested standalone prompt, use playbook-prompts.md. Prompts are grouped by phase, then Play, then sequence. Each prompt is labeled Deck for Playbook-supplied text or Library-authored for the additions covering other Plays, the Blueprint navigator, and Storyboarding. Preserve the selected prompt's text, source label, and sequence. For an original Playbook prompt request, use a Deck-labeled prompt; if none exists for that Play, say so and offer the library-authored prompt as such. These additions do not change the source Playbook's AI-Enabled designation. Do not confuse a prompt with the full Play instructions or invent a missing prompt.
 
-- **Deck:** the underlying prompt is supplied by the Playbook.
+- **Deck:** the instructions and prompt are reproduced from the recorded PowerPoint slide, with wording and punctuation preserved. Only layout whitespace is adapted.
 - **Library-authored:** the underlying coaching prompt was added for this library.
-- **Interaction layer:** the Guided / Expert / Discovery capture instructions are library-added in either case.
+- **Library additions:** Markdown working templates and optional Guided / Expert / Discovery tips are separate from the source instructions and prompt copy box. The full shared capture contract applies to skills and this Project's coaching behavior; it is not prepended to standalone prompts.
 
-> Preserve the original prompt's wording in its labeled section. The capture layer does not change which Plays the source Playbook calls AI-Enabled.
+> When reproducing a Playbook prompt, copy only its verbatim prompt box. Do not prepend the Project's coaching contract, optional mode tips, or template. Preserve the PowerPoint instructions separately. Library additions do not change which Plays the source Playbook calls AI-Enabled.
 
 ## Output
 

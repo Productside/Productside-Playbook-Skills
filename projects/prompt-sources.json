@@ -1,0 +1,312 @@
+{
+  "deck": {
+    "file": "Productside_Playbook_B2B_3.3.1_In_Process.17Nov26.pptx",
+    "sha256": "bf6d27fc938e8b2d6614ced927a6b3206ba55b9f793ffbfb865bc432bb85a387"
+  },
+  "verified_on": "2026-11-25",
+  "normalization": "Whitespace only: PowerPoint soft line breaks and paragraph spacing are adapted for Markdown. Words, punctuation, capitalization, and source typos are preserved.",
+  "prompts": {
+    "prompts/04-market-selection-sizing/01-pressure-test-the-market.md": {
+      "slide": 17,
+      "prompt_shape_id": 19,
+      "prompt_part": 1,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "93505c2d40f6c225d381b0d6e9ade14614d6df04c0fcad0a54a5df65f5c749be",
+      "instructions_sha256": "bf5bae95972582dee6c553c3335a91d1a69164873217c4c802d04cc294c563c9"
+    },
+    "prompts/04-market-selection-sizing/02-build-the-pestel-together.md": {
+      "slide": 17,
+      "prompt_shape_id": 19,
+      "prompt_part": 2,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "34d6c70e21c6b7ddaf932ce5ea3f59b81927b70dfc2c0e315c8839edb6f17f29",
+      "instructions_sha256": "bf5bae95972582dee6c553c3335a91d1a69164873217c4c802d04cc294c563c9"
+    },
+    "prompts/04-market-selection-sizing/03-segment-the-market.md": {
+      "slide": 17,
+      "prompt_shape_id": 19,
+      "prompt_part": 3,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "d31b4119f6f8d4bbc861fcd96146321b6e601e8d0e7bc96ee25e8cc22b122a9a",
+      "instructions_sha256": "bf5bae95972582dee6c553c3335a91d1a69164873217c4c802d04cc294c563c9"
+    },
+    "prompts/04-market-selection-sizing/04-first-pass-market-sizing.md": {
+      "slide": 17,
+      "prompt_shape_id": 19,
+      "prompt_part": 4,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "6390f6e3e0fe53007b7250f80b59e12b15d99bb04824608b791a2ea0e328cfd6",
+      "instructions_sha256": "bf5bae95972582dee6c553c3335a91d1a69164873217c4c802d04cc294c563c9"
+    },
+    "prompts/05-jobs-to-be-done-outcomes/01-check-job-statements.md": {
+      "slide": 22,
+      "prompt_shape_id": 19,
+      "prompt_part": null,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "ef993400da058921e2724f037229a88e4584aa181b286808b011d2513d59ac66",
+      "instructions_sha256": "2f612e670760e0339ff1b421e8e8efa6588f5b9e6e33c22393bffc225032c67f"
+    },
+    "prompts/05-jobs-to-be-done-outcomes/02-check-product-outcomes.md": {
+      "slide": 23,
+      "prompt_shape_id": 19,
+      "prompt_part": null,
+      "instruction_shape_ids": [
+        13,
+        14,
+        4
+      ],
+      "prompt_sha256": "c8f2dd06966f0af1126fd9d30e05ffd3a2be5fc39d93e30f9febc4c485a702ed",
+      "instructions_sha256": "7448a8896b7d3b9dff56c16fd8398d9761a798403f5f22fdb3efa2e4f00df283"
+    },
+    "prompts/06-personas-proto-personas/01-draft-proto-persona.md": {
+      "slide": 28,
+      "prompt_shape_id": 19,
+      "prompt_part": null,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "97d8e6cc46b461509184bf79105f6a85ee21f08379b95d8d59123a9608c2b3a4",
+      "instructions_sha256": "ace7b34efe0151168158c1d1fc2815660fdca42b75ecb97ed59980244427c132"
+    },
+    "prompts/06-personas-proto-personas/02-review-research-based-persona.md": {
+      "slide": 29,
+      "prompt_shape_id": 19,
+      "prompt_part": null,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "f188f70fb4b7d4a5aefd781ae498a58602b882e12c91dec3b4b6e23c10dfa34d",
+      "instructions_sha256": "440b5c3853954ae872355b44de1203ecb8bd68d0be3e671c2411c43d72b546d7"
+    },
+    "prompts/07-empathy-interviews/01-prepare-interview-guide.md": {
+      "slide": 34,
+      "prompt_shape_id": 19,
+      "prompt_part": 1,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12,
+        2
+      ],
+      "prompt_sha256": "fa03b7f0e99aa70fdf18325bc1e523ec4cba8cea32ad629f69534f9bf2706205",
+      "instructions_sha256": "06ee2b179dcd2045ad8ad584746bdd52db753a6ef96acf0c6cbaf0336d2cdb96"
+    },
+    "prompts/07-empathy-interviews/02-rehearse-your-technique.md": {
+      "slide": 34,
+      "prompt_shape_id": 19,
+      "prompt_part": 2,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12,
+        2
+      ],
+      "prompt_sha256": "71236f72629095ce1be5851e069fb06fcb43f3e6cdaa699d3875e65ea3b4619e",
+      "instructions_sha256": "06ee2b179dcd2045ad8ad584746bdd52db753a6ef96acf0c6cbaf0336d2cdb96"
+    },
+    "prompts/08-affinity-mapping/01-learn-affinity-mapping.md": {
+      "slide": 39,
+      "prompt_shape_id": 19,
+      "prompt_part": null,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "8a3495de2ca59632719f7c80f6f40d029623152aee377cefc409a8e8d0c46a16",
+      "instructions_sha256": "263105871c3992879bb0c7d2395122fe604963bc4ffea86181e1cfbefaaada54"
+    },
+    "prompts/09-problem-identification/01-refine-problem-statements.md": {
+      "slide": 44,
+      "prompt_shape_id": 19,
+      "prompt_part": null,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "297e2aff15085ab02ad64f4e6c0e83880a004f406ded0aac7e890cb5cf55f567",
+      "instructions_sha256": "2b2d9b97872313c2cf1a47afee12aabbfe8b435725da1194a6f565c9c8fd9848"
+    },
+    "prompts/11-exploring-the-solution-space/01-scope-how-might-we-questions-slide-53-alternate.md": {
+      "slide": 53,
+      "prompt_shape_id": 19,
+      "prompt_part": null,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "4cce4cd968fcc7c8997f06efbab36d4da81b6a30001df85b8fec23e05afafae7",
+      "instructions_sha256": "224280817d6180b693b025d7e80f19f409576d75213afcd10709c6d4d64e4f3d"
+    },
+    "prompts/11-exploring-the-solution-space/01-scope-how-might-we-questions.md": {
+      "slide": 52,
+      "prompt_shape_id": 19,
+      "prompt_part": null,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "c78a458856962cb2ce4b69c168c24428983455664c891ecf073b5eb9b2d7fd46",
+      "instructions_sha256": "224280817d6180b693b025d7e80f19f409576d75213afcd10709c6d4d64e4f3d"
+    },
+    "prompts/11-exploring-the-solution-space/02-plan-ideation-session.md": {
+      "slide": 54,
+      "prompt_shape_id": 19,
+      "prompt_part": null,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "f1cce5a2029c5d3a8077f1eb6423dd67e011e0763f5438affaeae95956a1c48c",
+      "instructions_sha256": "78fca901fe6c73b8055c960d59cca4630fa83f550f594d24055d5623b6c76408"
+    },
+    "prompts/11-exploring-the-solution-space/03-sharpen-solution-summary.md": {
+      "slide": 55,
+      "prompt_shape_id": 19,
+      "prompt_part": null,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "ed84f74c31e534b0054bfb5768ecdfb8e0c118e7aee9f618014c7cbce203e446",
+      "instructions_sha256": "f78db49b98c213c087a23bb7a3d3f42d383ac7299e653b593abc6117332f08e0"
+    },
+    "prompts/13-positioning-statement/01-pressure-test-positioning.md": {
+      "slide": 63,
+      "prompt_shape_id": 19,
+      "prompt_part": null,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "0b2dd8bcd6f5e47c65ed3b16026449038f0a8c2d73b2377721078ce183de3339",
+      "instructions_sha256": "fbd0947b2a35ad24ab1d807e74773468d0a50881e32ca6334361819a776350b1"
+    },
+    "prompts/14-lo-fi-experimentation/01-define-riskiest-assumption.md": {
+      "slide": 68,
+      "prompt_shape_id": 19,
+      "prompt_part": null,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "afce8f31b314918c3bca33e493085e4e030b33bc098d181fb4d1136d7b4b72e3",
+      "instructions_sha256": "a2bafe3ec533fcddf2950d3bf619854b6d6ff1589e9aa761cac1e478da4b72f0"
+    },
+    "prompts/14-lo-fi-experimentation/02-design-lean-experiment.md": {
+      "slide": 69,
+      "prompt_shape_id": 19,
+      "prompt_part": null,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "d90750282953e001bbf6de6808621ccbee3e86264843681f216f713bf460a3a5",
+      "instructions_sha256": "1f7c26d1456789e2d4f9350ea1fc098238d91a7714e7c53ea90655bfcf241285"
+    },
+    "prompts/18-tiny-acts-of-discovery/01-prioritize-assumptions.md": {
+      "slide": 84,
+      "prompt_shape_id": 19,
+      "prompt_part": null,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "b5a70b73c69551e8c21245eedc06f0220a990af470198c84e540439999cebe65",
+      "instructions_sha256": "c279aa0e93683d03920336ab1c4dbfabbafb38033b09cd9b64cf6cfd8f136827"
+    },
+    "prompts/18-tiny-acts-of-discovery/02-design-tiny-act.md": {
+      "slide": 85,
+      "prompt_shape_id": 19,
+      "prompt_part": null,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "e130e82b064e4155b28fdc5a5832dedc6ffc2982a9351bab338356cd1371f80a",
+      "instructions_sha256": "86f98ecf5db7a61e71c6dba5914b3744f5f35add0d93a5d214d22e67e3173cad"
+    },
+    "prompts/19-output-prioritization/01-rehearse-prioritization-session.md": {
+      "slide": 90,
+      "prompt_shape_id": 19,
+      "prompt_part": null,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "a574323910c93b098ccd94d7acfee85cee373bca9f176e982decbbefc68552c6",
+      "instructions_sha256": "8fa16d535ff86c00496cfb039256b7aa1105d7a02c6e9fed323019f103a080b5"
+    },
+    "prompts/20-go-to-market-enablement/01-pressure-test-key-messages.md": {
+      "slide": 95,
+      "prompt_shape_id": 19,
+      "prompt_part": null,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "9a071458a7385e08dbbd188512caea1f1c1cf4a6a6ff3d2d8c018783439f18d1",
+      "instructions_sha256": "a95c9996ea2dcaa961b11a07dcb87f457dcc44ebcc28969d393089a976459856"
+    },
+    "prompts/20-go-to-market-enablement/02-pressure-test-launch-goals.md": {
+      "slide": 96,
+      "prompt_shape_id": 19,
+      "prompt_part": null,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "2ecdc6db7ece917b7be1104f7f8d06c3de4ef20aad33990f3457ace796252d5b",
+      "instructions_sha256": "154eb9c5d730f58a449198d403c842247b8a7c6f5691b04376467c56617b1acc"
+    },
+    "prompts/22-measuring-outcomes/01-review-success-metrics.md": {
+      "slide": 104,
+      "prompt_shape_id": 19,
+      "prompt_part": null,
+      "instruction_shape_ids": [
+        13,
+        14,
+        12
+      ],
+      "prompt_sha256": "63770efa79951bd6c33eea994e7747b5e5b2e62230badc4b212301a4f1365ca6",
+      "instructions_sha256": "307ba94d572cfed600a325c3d54486b52201542b69e42ff7296538d61806961a"
+    }
+  }
+}

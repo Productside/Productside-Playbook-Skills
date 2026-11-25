@@ -12,51 +12,82 @@ source:
   status: work-in-progress
 tool_type: Chat‑based AI tool
 instructions:
-  goal: Design a solution ideation session that feels safe and fun, so your team produces a high
-    quantity of ideas and narrows them to a prioritized shortlist.
+  goal: Design a solution ideation session that feels safe and fun, so your team produces a high quantity
+    of ideas and narrows them to a prioritized shortlist.
   how_to_use: This is step 2 of 3. Work the steps, run the prompt, and commit your session plan before
     moving to the next page.
-  guidance: |-
-    Gather Your inputs
-    Bring your scoped How Might We questions, your participant list, and your session resources. Fix your goal in mind: a high quantity of ideas in a safe space, narrowed to a prioritized shortlist.
+  guidance: 'Gather Your inputs
+
+    Bring your scoped How Might We questions, your participant list, and your session resources. Fix your
+    goal in mind: a high quantity of ideas in a safe space, narrowed to a prioritized shortlist.
+
 
     Run the prompt to build the session
-    Choose an ideation technique, set rules that protect divergence, so your team doesn’t kill ideas early, lay out the session timeline, and rehearse the hard moments. The tool plans the session, it does not supply the ideas.
+
+    Choose an ideation technique, set rules that protect divergence, so your team doesn’t kill ideas early,
+    lay out the session timeline, and rehearse the hard moments. The tool plans the session, it does not
+    supply the ideas.
+
 
     Commit to the plan, then run the session
-    Lock your method selection and session plan into the template and go facilitate.
+
+    Lock your method selection and session plan into the template and go facilitate.'
 previous_prompt: 01-scope-how-might-we-questions.md
 next_prompt: 03-sharpen-solution-summary.md
-interaction: guided-context-capture
+interaction: verbatim-playbook
 ---
 
 # Plan an Ideation Session
 
-Prepare to facilitate a brainstorm where people can generate ideas safely before narrowing the options.
+## Playbook instructions
 
-## Get started
+**Source:** Productside Playbook, slide 54. The instructions and prompt below retain the PowerPoint wording. Only line breaks and spacing are adapted for this page.
 
-Bring your scoped How Might We questions, participants, available time and materials, and any facilitation concerns. Plain-language notes are fine; completed Playbook templates are optional. Start with about five minutes to share your context, then continue at your own pace.
+<!-- playbook-instructions:start -->
+### Goal
 
-1. Copy the whole text box under **Copy this prompt** into ChatGPT or Claude. Continue in the same chat when this builds on an earlier prompt.
-2. Replace the square-bracketed placeholders with your context. Paste notes or attach screenshots where requested. Write "I don't know yet" for missing information.
-3. Send it and work through the responses. Save the agenda, methods, and facilitation rules you decide to use.
+Design a solution ideation session that feels safe and fun, so your team produces a high quantity of ideas and narrows them to a prioritized shortlist.
 
-## Choose how to work
+### Recommended Tool Type:
 
-Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
+Chat‑based AI tool
 
-| Approach | What to say |
-|---|---|
-| **Guided: walk me through it** | "Help me plan one part of the brainstorm, one question at a time. Explain the method and use examples to help me learn." |
-| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
-| **Discovery: explore possibilities** | "Rehearse a difficult facilitation moment with me, such as silence or one person dominating. Explore ways to respond without generating the team's solution ideas." |
+### How to use this page
 
-**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
+This is step 2 of 3. Work the steps, run the prompt, and commit your session plan before moving to the next page.
 
-Build and justify the agenda yourself. The team generates and prioritizes ideas in the actual session.
+#### Gather Your inputs
+
+Bring your scoped How Might We questions, your participant list, and your session resources. Fix your goal in mind: a high quantity of ideas in a safe space, narrowed to a prioritized shortlist.
+
+#### Run the prompt to build the session
+
+Choose an ideation technique, set rules that protect divergence, so your team doesn’t kill ideas early, lay out the session timeline, and rehearse the hard moments. The tool plans the session, it does not supply the ideas.
+
+#### Commit to the plan, then run the session
+
+Lock your method selection and session plan into the template and go facilitate.
+<!-- playbook-instructions:end -->
+
+## Copy this Playbook prompt
+
+```text
+You are a facilitation coach helping me plan a solution ideation session. I am a product manager with no formal facilitation training, running a session with my technical team. Do not generate solution ideas. Help me design how the session runs.
+
+Context: my scoped How Might We questions are [paste, or screenshot the worked HMW questions]. My participants are [list] and my session resources are [list]. My goal is a high quantity of ideas in a safe space, then a prioritized shortlist.
+
+Task:
+- Help me pick methods from the template, generating tools first, then prioritizing tools. Ask me what each one should produce before I commit to it.
+- Engineers tend to kill ideas on feasibility before any exist. Help me set rules that protect divergence, like quantity over quality and no judgment while generating.
+- Walk me through the session as a timeline, and ask me how I will keep it safe, engaging, and fun.
+- Rehearse the hard moments with me. What do I do when the room goes quiet, when one person dominates, or when someone shoots down every idea?
+
+Constraints: do not produce the ideas, that is the team's job in the room. Do not set the agenda for me. Build it with me and make me justify each choice. Ask one question at a time.
+```
 
 ## Your working template
+
+**Library adaptation:** This Markdown layout is provided for convenience; it is separate from the verbatim Playbook text.
 
 Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
 
@@ -81,47 +112,31 @@ Copy these fields into your notes, or paste them into your AI chat with the prom
 
 The table condenses the Playbook's method-selection checklist. Prepare and rehearse here; the team generates and prioritizes ideas in the real session.
 
-## Copy this prompt
+## Optional tips (library-added)
 
-**Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
+These tips are optional additions from this library. They are not PowerPoint instructions and are not included in the prompt above.
 
-```text
-Guided context capture (library-added interaction instructions):
+### Choose how to work
 
-These three modes support different ways of learning and doing the work. Reuse the chosen mode and supplied context; do not restart intake on every turn.
+Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to switch modes.
 
-1. **Offer the right way to work.** Guided coaches the user through the process one step at a time, so they complete the work and learn the method, including steps they missed or forgot. Expert accepts a context dump, draft, or artifacts from an experienced user and gets on with the requested result; guidance is available on any step. Discovery synthesizes missing context provisionally and quickly sketches the outcomes sought, using just enough guidance to simulate a useful walkthrough. Default to Guided when context is missing and no mode was chosen. With sufficient context, proceed directly unless the user chose Guided to learn. For Guided, state the output, approximate remaining question count, and where the user decides. For a simple Blueprint navigator request, help first without a mandatory intake.
-2. **Use what is already supplied.** Treat the request, notes, attachments, prior artifacts, and earlier decisions as context already given. Do not ask for it again. In Expert mode, briefly show Known / Assumed / Missing / Conflicting with source credit, distinguishing reported claims from verified evidence. If context is sufficient, produce the requested result without a questionnaire or extra confirmation. Ask only about gaps that would materially change it. If the user asks for help on a step, coach that step and then resume Expert mode without restarting.
-3. **Coach, one question at a time.** In Guided mode, explain the current step and why it matters, then use an honest progress label such as Context Q2/5, one bolded question, three context-relevant numbered best-guess recommendations, option 4 Other (specify), and an input hint allowing multiple selections or free text. Explain the reasoning behind recommendations so the user learns; they are possibilities to consider, accept, adjust, or reject, not presumed facts or the user's answer. Adapt them to the Play, domain, and prior answers; use research only where appropriate and available. For facts only the user can supply, ask openly without suggested answers and explain why.
-4. **Synthesize just enough in Discovery.** Do not demand a complete brief. Use the available context to synthesize what is missing, label inferred details inline, and quickly provide a provisional sketch or simulated skill walkthrough. Ask one question only when it would materially improve that sketch; otherwise proceed. Where a Play needs real research, a team session, or an unavailable draft, illustrate the method with clearly labeled synthesized assumptions rather than claim the real activity occurred. Keep simulated outcomes separate from actual findings, commitments, and decisions. Context-relevant suggestions in every mode remain open to correction.
-5. **Handle interruptions and switches.** Answer a meta question, restate progress and any pending question, then wait. Honor corrections and switch modes immediately. Accept context dump as Expert and spitball or best guess as Discovery, not extra modes. Stop when asked; on resume, recap captured context, open gaps, and the next step. A request for guidance on one step in Expert mode is not a request to restart the whole process in Guided mode.
-6. **Finish visibly in every mode.** Summarize what was supplied, what was synthesized or inferred, what remains unknown or disputed, and whether the work is ready for a decision. In Guided mode, confirm the captured context before generating an artifact when the Play calls for one. Expert delivers the requested work using sufficient supplied context; Discovery delivers a fast provisional sketch with just enough walkthrough to make it useful. If anything was inferred, end with Assumptions to Validate ranked by decision impact.
-7. **Hand the decision back.** When there is a real choice, show a numbered decision ladder: the option the evidence favors first, labeled (Recommended), then distinct alternatives with a one-sentence tradeoff, then Other. Allow combinations where sensible. If evidence does not favor an option, say so. Do not turn a factual question into invented choices. The user decides.
+| Approach | What to say |
+|---|---|
+| **Guided: walk me through it** | "Help me plan one part of the brainstorm, one question at a time. Explain the method and use examples to help me learn." |
+| **Expert: use my materials** | "Use the context and drafts I supplied. Work on the requested result, and ask only about gaps that would materially change it. Coach me on a step if I ask." |
+| **Discovery: explore possibilities** | "Rehearse a difficult facilitation moment with me, such as silence or one person dominating. Explore ways to respond without generating the team's solution ideas." |
 
-Guided teaches while completing the work. Expert moves experienced users from context to result and offers coaching on demand. Discovery fills gaps provisionally to sketch and simulate, not to claim customer research, team agreement, test results, or approval. These are interaction modes, distinct from the Blueprint phases; real evidence and decisions remain with people.
+**Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
 
-Original Playbook prompt (unchanged):
+Build and justify the agenda yourself. The team generates and prioritizes ideas in the actual session.
 
-You are a facilitation coach helping me plan a solution ideation session. I am a product manager with no formal facilitation training, running a session with my technical team. Do not generate solution ideas. Help me design how the session runs.
-
-Context: my scoped How Might We questions are [paste, or screenshot the worked HMW questions]. My participants are [list] and my session resources are [list]. My goal is a high quantity of ideas in a safe space, then a prioritized shortlist.
-
-Task:
-- Help me pick methods from the template, generating tools first, then prioritizing tools. Ask me what each one should produce before I commit to it.
-- Engineers tend to kill ideas on feasibility before any exist. Help me set rules that protect divergence, like quantity over quality and no judgment while generating.
-- Walk me through the session as a timeline, and ask me how I will keep it safe, engaging, and fun.
-- Rehearse the hard moments with me. What do I do when the room goes quiet, when one person dominates, or when someone shoots down every idea?
-
-Constraints: do not produce the ideas, that is the team's job in the room. Do not set the agenda for me. Build it with me and make me justify each choice. Ask one question at a time.
-```
-
-## What next?
+## Next steps and skill (library-added)
 
 [Previous: Scope How Might We Questions](01-scope-how-might-we-questions.md)
 
 [Next: Sharpen a Solution Summary](03-sharpen-solution-summary.md)
 
-## Want help with this whole Play?
+### Want help with this whole Play?
 
 A skill gives your AI assistant reusable instructions, a working template, and examples for this Productside Playbook exercise. Open the skill, choose **Download raw file**, and attach it to your chat.
 

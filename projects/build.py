@@ -3,6 +3,7 @@
 
 import argparse
 import hashlib
+import json
 from pathlib import Path
 import re
 import sys
@@ -15,6 +16,7 @@ PHASES = ("Navigator (cross-phase)", "Context", "Discover + Investigate",
 GUIDE = "playbook-plays.md"
 SKILLS = "playbook-skills.md"
 PROMPTS = "playbook-prompts.md"
+PROMPT_SOURCES = HERE / "prompt-sources.json"
 TITLES = {
     "blueprint-advisor": "Blueprint navigator",
     "outcome-strategy-discussion": "Outcome & Strategy Discussion",
@@ -158,18 +160,67 @@ def capture_contract():
     return match.group(1).strip()
 
 
+def source_digest(text):
+    """Ignore layout whitespace, preserving every word and punctuation mark."""
+    return hashlib.sha256(re.sub(r"\s+", " ", text).strip().encode()).hexdigest()
+
+
+def validate_prompt(path, group, sources):
+    """Keep original slide text separate from optional library additions."""
+    text = path.read_text()
+    front = text.split("---", 2)[1]
+    boxes = list(re.finditer(r"```text\n(.*?)```", text, re.S))
+    if len(boxes) != 1 or not boxes[0].group(1).strip():
+        raise ValueError(f"Expected one nonempty prompt copy box: {path.name}")
+    body = boxes[0].group(1)
+    if body.startswith("Guided context capture (library-added interaction instructions):"):
+        raise ValueError(f"Library wrapper inside prompt copy box: {path.name}")
+    for heading in ("## Your working template", "## Optional tips (library-added)"):
+        if heading not in text:
+            raise ValueError(f"Missing separate template or optional tips: {path.name}")
+        if text.index(heading) < boxes[0].end():
+            raise ValueError(f"Library additions must follow the prompt copy box: {path.name}")
+    if group == "Library-authored":
+        if "\ninteraction: library-authored\n" not in front or "## Library instructions" not in text:
+            raise ValueError(f"Library-authored instructions must be labeled: {path.name}")
+        return
+    relative = path.relative_to(ROOT).as_posix()
+    record = sources["prompts"].get(relative)
+    if not record:
+        raise ValueError(f"Missing PowerPoint source verification: {relative}")
+    slide = re.search(r"^  slide: (\d+)$", front, re.M)
+    filename = re.search(r"^  file: (.+)$", front, re.M)
+    if ("\ninteraction: verbatim-playbook\n" not in front or not slide or not filename
+            or int(slide.group(1)) != record["slide"]
+            or filename.group(1) != "intake/" + sources["deck"]["file"]):
+        raise ValueError(f"PowerPoint provenance does not match verification: {relative}")
+    if source_digest(body) != record["prompt_sha256"]:
+        raise ValueError(f"Playbook prompt differs from verified PowerPoint text: {relative}")
+    instructions = re.findall(
+        r"<!-- playbook-instructions:start -->\n(.*?)\n<!-- playbook-instructions:end -->", text, re.S)
+    if len(instructions) != 1:
+        raise ValueError(f"Missing verbatim PowerPoint instruction block: {relative}")
+    wording = re.sub(r"^#{1,6} ", "", instructions[0], flags=re.M)
+    if source_digest(wording) != record["instructions_sha256"]:
+        raise ValueError(f"Playbook instructions differ from verified PowerPoint text: {relative}")
+
+
 def build():
     compact = (HERE / "project-instructions-compact.txt").read_text()
     if not compact.strip() or len(compact) > 7700:
         raise ValueError(f"Compact Project instructions must contain 1-7700 characters; found {len(compact)}")
     plays = load_plays()
     capture = capture_contract()
+    sources = json.loads(PROMPT_SOURCES.read_text())
     entries = play_entries(plays)
     locations = {}
     inputs = {ROOT / "skills/README.md", ROOT / "LICENSE", HERE / "project-instructions.md",
-              HERE / "project-instructions-compact.txt", HERE / "build.py"}
+              HERE / "project-instructions-compact.txt", HERE / "build.py", PROMPT_SOURCES}
     prompt_files = sorted((ROOT / "prompts").glob("*/*.md"))
     groups = {prompt: prompt_group(prompt) for prompt in prompt_files}
+    deck_paths = {p.relative_to(ROOT).as_posix() for p in prompt_files if groups[p] == "Deck"}
+    if set(sources["prompts"]) != deck_paths:
+        raise ValueError("PowerPoint verification manifest and Deck prompt pages differ")
     assigned = set()
 
     def register(path, filename, section):
@@ -190,15 +241,7 @@ def build():
                 raise ValueError(f"{play_id} is missing its embedded {heading.strip('# ').strip()}")
         register(folder / "SKILL.md", SKILLS, f"{play_id} / Instructions")
     for prompt in prompt_files:
-        text = prompt.read_text()
-        front = text.split("---", 2)[1]
-        body = re.search(r"```text\n(.*?)```", text, re.S)
-        original_label = "Original Playbook prompt (unchanged):" if groups[prompt] == "Deck" else "Play coaching prompt:"
-        prefix = "Guided context capture (library-added interaction instructions):\n\n" + capture + "\n\n" + original_label + "\n\n"
-        if "\ninteraction: guided-context-capture\n" not in front or not body or not body.group(1).startswith(prefix):
-            raise ValueError(f"Prompt does not match the shared guided capture contract: {prompt.name}")
-        if not body.group(1)[len(prefix):].strip():
-            raise ValueError(f"Prompt is missing its underlying Play task: {prompt.name}")
+        validate_prompt(prompt, groups[prompt], sources)
     for entry in entries:
         matches = []
         for prompt in prompt_files:
@@ -296,7 +339,7 @@ def build():
               "## Contents\n"]
     prompts = ["# Productside Playbook: coaching prompts\n", snapshot + "\n", attribution + "\n",
                f"Start with {GUIDE} to choose a Play. For the full method and working template, use {SKILLS}. Copy the text inside the selected prompt box, add your context, and keep the judgments with you or your team.\n",
-               "Playbook-supplied prompts are labeled Deck. Added prompts are labeled Library-authored. Every copyable prompt now includes a library-added Guided / Expert / Discovery capture layer; the original Play task remains unchanged in its labeled section. Deck identifies the underlying prompt's source, not the added interaction instructions. These additions do not change which Plays the source Playbook calls AI-Enabled. Follow each Play's prompt sequence; later steps may require real research or a team session.\n",
+               "Deck pages reproduce the PowerPoint instructions and prompt verbatim, adapting only layout whitespace. The prompt copy box contains no library-added coaching preamble. Library-authored pages are labeled additions, not PowerPoint text. Working templates and optional mode tips are separate library additions. These additions do not change which Plays the Playbook calls AI-Enabled. Follow each Play's prompt sequence; later steps may require real research or a team session.\n",
                "## Contents\n"]
     for entry in entries:
         prompts.append(f'- {link(PROMPTS, entry["heading"], entry["heading"])}')
@@ -321,7 +364,7 @@ def build():
                 _, heading = locations[prompt.resolve()]
                 raw = prompt.read_text()
                 metadata = raw.split("---", 2)[1].strip()
-                prompts.append(f"\n#### {heading}\n\n**Underlying prompt source: {groups[prompt]}. Interaction layer: library-added guided capture.**\n\nSource metadata:\n\n```yaml\n{metadata}\n```\n\n" + render(prompt))
+                prompts.append(f"\n#### {heading}\n\n**Prompt source: {groups[prompt]}. Templates and optional tips: library additions outside the copy box.**\n\nSource metadata:\n\n```yaml\n{metadata}\n```\n\n" + render(prompt))
             if entry["id"] in emitted:
                 skills.append(f'\n### {entry["heading"]}\n\nRead Section Two within {link(SKILLS, entry["id"] + " / Instructions", "the shared Outcome Tree reference")}. The full content is stored once under Context.\n')
                 continue

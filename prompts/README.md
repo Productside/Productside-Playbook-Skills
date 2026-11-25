@@ -8,7 +8,7 @@ You do the thinking, and AI pressure-tests it. Review its suggestions and record
 
 Start with prompt 1 in a row. Continue in the same chat when the next prompt builds on your answer.
 
-Each prompt page explains what to bring, how to get started, and what to save. Its **Your working template** section gives you a simple canvas to copy into your notes or chat, with `{{placeholders}}` to replace as you work. Its **Choose how to work** section includes phrases you can paste to ask for Guided coaching, use your own materials in Expert mode, or explore possibilities in Discovery mode. You can switch during the conversation.
+Playbook-supplied pages reproduce the PowerPoint's instructions and prompt verbatim. Library-authored prompts have their own clearly labeled instructions. Its **Your working template** section gives you a simple canvas to copy into your notes or chat, with `{{placeholders}}` to replace as you work. Its **Choose how to work** section includes phrases you can paste to ask for Guided coaching, use your own materials in Expert mode, or explore possibilities in Discovery mode. You can switch during the conversation.
 
 ## How a prompt helps you work
 
@@ -33,9 +33,11 @@ flowchart TD
 
 All modes reuse context already supplied and finish with a visible summary and the decision left with you. You can switch modes at any point. The Blueprint navigator helps first without a mandatory intake.
 
-The text box includes instructions for how the assistant should coach you. Copy the whole box so it knows how to guide the conversation.
+Copy only the prompt in the text box. The box contains no added coaching preamble. Mode tips and working templates are optional library additions outside the box; add them separately when you want them.
 
 ## Prompts supplied by the Playbook
+
+The pages below include the instructions and prompt wording from their recorded PowerPoint slides. Source wording, punctuation, and typos are preserved; line breaks and spacing are adapted for Markdown.
 
 | I want to…                                                             | Playbook template                | Open a prompt                                                                                          |
 | ---------------------------------------------------------------------- | -------------------------------- | ------------------------------------------------------------------------------------------------------ |
