@@ -25,6 +25,8 @@ scenarios:
 
 Design a **Productside-style Lo-fi Experimentation artifact** from a proposed solution.
 
+[Open the working template](#template)
+
 This skill helps a Product Manager turn a solution hypothesis into a complete, runnable experiment plan:
 
 - two critical make-or-break assumptions
@@ -255,6 +257,20 @@ After completing the artifact, offer three options:
 3. Proceed to psk-risk-assessment once the critical assumption is validated
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+| Key Assumptions | Visual or detailed text for your experiment |
+|---|---|
+| {{assumptions the solution depends on}} | {{what the customer will see, do, or respond to}} |
+| **Hypothesis Statement** | |
+| If {{test stimulus}}, then {{observable behavior you expect}}. | {{sketch, script, or prototype description}} |
+| **Design Experiment** | |
+| {{method, audience, measure, time window, and decision rule}} | {{details needed to run the test}} |
+
+Choose the assumption and define the pass/fail conditions before running the test. The experiment supplies the evidence; AI does not invent results.
 
 ### When to Use This
 

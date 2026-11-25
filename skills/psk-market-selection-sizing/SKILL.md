@@ -28,6 +28,8 @@ scenarios:
 
 Create a **Productside-style Market Selection & Sizing artifact** for the market a product serves.
 
+[Open the working template](#template)
+
 This skill is for the **Context** phase. Before diving into a product opportunity, either an iteration of an existing product or a new one, the team needs to understand what market the product serves, what is happening in that market, and whether it is an interesting one to pursue. The artifact has three parts:
 
 1. **Market Selection** - name the market and run a PESTEL analysis of the forces acting on it
@@ -240,6 +242,32 @@ Offer, as options:
 The user decides what comes next. Revisit this artifact as discovery produces evidence.
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+| Market Selection | Total Addressable Market (TAM) |
+|---|---|
+| {{market, customer, and need}} | {{total market range, counting unit, and sources}} |
+
+| Segment | Serviceable Addressable Market (SAM) | Serviceable Obtainable Market (SOM) |
+|---|---|---|
+| **1:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
+| **2:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
+
+### External forces to investigate
+
+| PESTEL force | Relevant finding or question | Source |
+|---|---|---|
+| Political | {{finding or open question}} | {{source}} |
+| Economic | {{finding or open question}} | {{source}} |
+| Social | {{finding or open question}} | {{source}} |
+| Technological | {{finding or open question}} | {{source}} |
+| Environmental | {{finding or open question}} | {{source}} |
+| Legal | {{finding or open question}} | {{source}} |
+
+The PESTEL table is a companion worksheet for the Playbook's AI exercise. Source every sizing input, keep units consistent, and defer SOM for a new product until solutions have been considered.
 
 ### When to Use This
 

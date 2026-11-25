@@ -54,6 +54,28 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 The group makes the ranking with real evidence and cost input. A rehearsal cannot establish customer value, cost, or team agreement.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+### Identify outputs
+
+| Output | Customer outcome it supports |
+|---|---|
+| {{candidate output}} | {{customer progress}} |
+| {{candidate output}} | {{customer progress}} |
+
+### Plot your outputs
+
+| | High Cost | Low Cost |
+|---|---|---|
+| **High Value** | **II:** {{outputs placed by the group}} | **I:** {{outputs placed by the group}} |
+| **Low Value** | **IV:** {{outputs placed by the group}} | **III:** {{outputs placed by the group}} |
+
+**Center-point output:** {{medium-value, medium-cost reference chosen by the group}}
+
+The Playbook puts high cost on the left and low cost on the right. Use relative comparisons; the real session supplies value, cost, and placement judgments.
+
 ## Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.

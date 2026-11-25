@@ -56,6 +56,31 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 Build and justify the agenda yourself. The team generates and prioritizes ideas in the actual session.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+### Session parameters
+
+| | |
+|---|---|
+| **Goals and Objectives** | {{what the session should accomplish}} |
+| **Determine Participants** | {{people and roles to involve}} |
+| **Session Resources Needed** | {{time, space, and materials}} |
+| **Notes** | {{facilitation rules and open questions}} |
+
+### Method selection
+
+| Generating Ideas | Prioritizing Ideas | Testing |
+|---|---|---|
+| {{chosen methods, such as How Might We or brainstorming}} | {{chosen methods, such as a 2x2 matrix or dot voting}} | {{chosen method, such as a prototype}} |
+
+**How Might We?** {{question grounded in the problem}}
+
+**Solution prioritized by the team:** {{solution and why the team chose it}}
+
+The table condenses the Playbook's method-selection checklist. Prepare and rehearse here; the team generates and prioritizes ideas in the real session.
+
 ## Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.

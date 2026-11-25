@@ -1,6 +1,6 @@
 # Productside Playbook: full skill references
 
-Source snapshot: `f3e11a72854b3169`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
+Source snapshot: `9e22f77b51df742f`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
 
 Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. Full license: playbook-plays.md, License appendix.
 
@@ -47,6 +47,8 @@ Stable identifier: `psk-blueprint-advisor`.
 ##### Purpose
 
 Navigate the **Productside Blueprint** and point to the plays that live on it. The play library (psk-outcome-tree, psk-jobs-to-be-done, psk-positioning-statement, and the rest) gives a Product Manager one tool at a time. This skill sits above those plays and answers the questions a single play does not: where are we, what does good look like here, which principle governs this, and what do we do next.
+
+[Open the working template](playbook-skills.md#psk-blueprint-advisor--template)
 
 It runs in three modes over one shared knowledge base ([Blueprint reference](playbook-skills.md#psk-blueprint-advisor--instructions)):
 
@@ -178,6 +180,32 @@ Take the decision, roadmap, or artifact provided. For each of the five principle
 Help first, always. Lead with the useful answer and keep the diagnosis woven in and brief. Name a canonical principle only when it sharpens the point, and when you do, use the canonical five, not a phase-level label. Assume the plays may not be installed: every play you point to carries a one-line gist so the advice works even if the user never opens it, and you offer to do that thinking inline. Length follows the ask: short question, short answer.
 
 #### psk-blueprint-advisor / Template
+
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+| Your next decision | |
+|---|---|
+| **Product and customer** | {{product and customer role}} |
+| **Decision in front of us** | {{decision}} |
+| **What we know** | {{evidence and sources}} |
+| **What we are assuming** | {{assumptions}} |
+| **Where we are stuck** | {{open question}} |
+| **Next Play** | {{Play you choose}} |
+| **Question it should answer** | {{learning or decision needed}} |
+
+###### If you are auditing a decision
+
+| Principle | Holds, at risk, or violated? | Evidence and smallest fix |
+|---|---|---|
+| Outcome Obsessed | {{verdict}} | {{evidence and fix}} |
+| Feedback Driven | {{verdict}} | {{evidence and fix}} |
+| Environment Adaptive | {{verdict}} | {{evidence and fix}} |
+| Dynamic Interactivity | {{verdict}} | {{evidence and fix}} |
+| Ruthlessly Distilled | {{verdict}} | {{evidence and fix}} |
+
+Library-authored worksheet based on the Blueprint and its five principles; the Playbook does not provide a blank navigator canvas. Use only the part you need.
 
 Working scaffold for pressure-testing a decision, roadmap, or artifact against the five Optimal Product Process Principles. Fill the brackets. Lead with violations.
 
@@ -391,6 +419,8 @@ Stable identifier: `psk-outcome-strategy-discussion`.
 ##### Purpose
 
 Run the opening play of the Productside Playbook.
+
+[Open the working template](playbook-skills.md#psk-outcome-strategy-discussion--template)
 
 Before discovery begins, a PM needs one thing: a clear, shared understanding of the business outcome they are being asked to achieve. This play produces that understanding through a structured guided discussion with a manager, executive sponsor, or product leadership. The agent helps the PM prepare for that conversation and document what emerges from it. The conversation itself is PM-owned.
 
@@ -608,6 +638,31 @@ The agent can help draft the KDP statement, but the call belongs to the PM.
 
 #### psk-outcome-strategy-discussion / Template
 
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+###### Discussion
+
+| Question | Notes from the sponsor conversation |
+|---|---|
+| What business goals are we aiming for? | {{goals and open questions}} |
+| Who do we serve, and what are they trying to achieve? | {{customers and desired progress}} |
+| What challenges stand in the way? | {{obstacles and possible responses}} |
+| Which metrics show success, and how are we performing? | {{measures, evidence, and gaps}} |
+
+| Confidence Check-in | Action Items & Takeaways |
+|---|---|
+| {{low to high confidence after the discussion}} | {{actions, owners, and open decisions}} |
+
+**Business Outcome:** {{outcome agreed with the sponsor}}
+
+| Product Outcome | Product Outcome |
+|---|---|
+| {{customer outcome}} | {{customer outcome}} |
+
+Before the real discussion, record questions to ask. Fill agreed outcomes and actions only after the sponsor conversation; rehearsal is not alignment.
+
 ###### When to Use This
 
 Use this template before discovery begins to document the alignment conversation between a PM and their manager or executive sponsor. The conversation must happen first. Fill in the outcome section after the discussion, not before.
@@ -762,6 +817,8 @@ Stable identifier: `psk-stakeholder-alignment`.
 ##### Purpose
 
 Build a **complete stakeholder map** before discovery begins.
+
+[Open the working template](playbook-skills.md#psk-stakeholder-alignment--template)
 
 This skill is for the **Context** phase, the second play in the Productside Playbook. It helps a Product Manager identify every person who affects or is affected by their initiative, rate each one by interest and influence, and assign engagement strategies that are specific enough to act on.
 
@@ -960,6 +1017,28 @@ Three things to capture before closing the map:
 
 #### psk-stakeholder-alignment / Template
 
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+###### Roles and responsibilities
+
+| Name/Role | Department | Why are they a stakeholder? |
+|---|---|---|
+| {{name and role}} | {{department}} | {{stake in the decision}} |
+| {{name and role}} | {{department}} | {{stake in the decision}} |
+
+###### Chart your stakeholder
+
+| | Low Interest | High Interest |
+|---|---|---|
+| **High Power** | {{stakeholders}} | {{stakeholders}} |
+| **Low Power** | {{stakeholders}} | {{stakeholders}} |
+
+**Notes:** {{engagement actions, observations, and unknowns}}
+
+Power means influence over this initiative. Add rows for the people involved. You place them using observed interest and influence; AI does not rate real people for you.
+
 Use this template to build a **Productside-style stakeholder map** before discovery begins.
 
 If some stakeholders are not yet identified, note that in the Risks and Gaps section rather than leaving the table sparse. A complete map with unknowns flagged is more useful than a partial map that looks tidy.
@@ -1094,6 +1173,8 @@ Stable identifier: `psk-outcome-tree`.
 ##### Purpose
 
 Create and maintain a **Productside-style Outcome Tree artifact** for your product.
+
+[Open the working template](playbook-skills.md#psk-outcome-tree--template)
 
 This skill has **two modalities** that correspond to two moments in the playbook lifecycle:
 
@@ -1425,6 +1506,28 @@ After the Section Two update is complete, offer the user:
 
 #### psk-outcome-tree / Template
 
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+| Problem Statement | Solution Summary |
+|---|---|
+| {{problem, if already defined}} | {{solution, if already defined}} |
+
+| Business Outcome | Business Success Metrics |
+|---|---|
+| {{business result}} | {{how the business measures progress}} |
+
+| Product Outcome #1 | Product Outcome #2 |
+|---|---|
+| {{customer progress supporting the business outcome}} | {{customer progress supporting the business outcome}} |
+| **Product Success Metrics** | **Product Success Metrics** |
+| {{customer behavior showing progress}} | {{customer behavior showing progress}} |
+
+**Product Health Metrics:** {{operational measures}}
+
+Use the same tree for Sections One and Two. Leave the problem and solution open when not yet defined. On review, change entries only in light of real evidence; add outcome branches as needed.
+
 ###### When to Use This
 
 Use this template during the **Context** phase to connect your product work to a measurable business goal. This is foundational: until you can articulate what the business is trying to achieve and how the product supports that, prioritization and roadmap decisions lack an anchor.
@@ -1715,6 +1818,8 @@ Stable identifier: `psk-market-selection-sizing`.
 
 Create a **Productside-style Market Selection & Sizing artifact** for the market a product serves.
 
+[Open the working template](playbook-skills.md#psk-market-selection-sizing--template)
+
 This skill is for the **Context** phase. Before diving into a product opportunity, either an iteration of an existing product or a new one, the team needs to understand what market the product serves, what is happening in that market, and whether it is an interesting one to pursue. The artifact has three parts:
 
 1. **Market Selection** - name the market and run a PESTEL analysis of the forces acting on it
@@ -1928,6 +2033,32 @@ The user decides what comes next. Revisit this artifact as discovery produces ev
 
 #### psk-market-selection-sizing / Template
 
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+| Market Selection | Total Addressable Market (TAM) |
+|---|---|
+| {{market, customer, and need}} | {{total market range, counting unit, and sources}} |
+
+| Segment | Serviceable Addressable Market (SAM) | Serviceable Obtainable Market (SOM) |
+|---|---|---|
+| **1:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
+| **2:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
+
+###### External forces to investigate
+
+| PESTEL force | Relevant finding or question | Source |
+|---|---|---|
+| Political | {{finding or open question}} | {{source}} |
+| Economic | {{finding or open question}} | {{source}} |
+| Social | {{finding or open question}} | {{source}} |
+| Technological | {{finding or open question}} | {{source}} |
+| Environmental | {{finding or open question}} | {{source}} |
+| Legal | {{finding or open question}} | {{source}} |
+
+The PESTEL table is a companion worksheet for the Playbook's AI exercise. Source every sizing input, keep units consistent, and defer SOM for a new product until solutions have been considered.
+
 ###### When to Use This
 
 Use this template in the **Context** phase, before Jobs-to-Be-Done and Personas, to name the market a product serves, understand the forces acting on it, cut it into segments, and size the opportunity. It is a first pass you will revisit as you learn more.
@@ -2075,6 +2206,8 @@ Stable identifier: `psk-jobs-to-be-done`.
 ##### Purpose
 
 Create a **Productside-style Jobs-to-Be-Done & Outcomes artifact** for your target market segment.
+
+[Open the working template](playbook-skills.md#psk-jobs-to-be-done--template)
 
 This skill has **two steps** that can happen together or at different times:
 
@@ -2451,6 +2584,18 @@ After the current step is complete, offer context-appropriate options:
 Present these as options, not as mandatory steps. The user decides what comes next.
 
 #### psk-jobs-to-be-done / Template
+
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+| Job Statement | Persona | Product Outcome & Context |
+|---|---|---|
+| {{functional job: action verb and object}} | {{customer role}} | {{direction, metric, and context}} |
+| {{emotional job: feel an emotion when something happens}} | {{customer role}} | {{direction, metric, and context}} |
+| {{social job: seen a certain way by someone}} | {{customer role}} | {{direction, metric, and context}} |
+
+Add rows as needed. Keep jobs separate from outcomes and solutions. You can draft jobs now and return to outcomes after customer research.
 
 ###### When to Use This
 
@@ -3132,6 +3277,8 @@ Stable identifier: `psk-empathy-interviews`.
 
 Create a **Productside-style Empathy Interview artifact** for your target customer.
 
+[Open the working template](playbook-skills.md#psk-empathy-interviews--template)
+
 This skill is for the **Discover + Investigate** phase. It closes the evidence loop - moving the team from assumptions about customer needs to validated understanding grounded in real conversation.
 
 This is a **process skill**, not a content-fill skill. It spans three phases:
@@ -3412,6 +3559,30 @@ After the findings are documented, offer the user up to three next-step options:
 Present these as options, not as mandatory steps. The user decides what comes next.
 
 #### psk-empathy-interviews / Template
+
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+###### Prepare your questions
+
+| Interview preparation | Your question |
+|---|---|
+| Goals and how success is recognized | {{open-ended question}} |
+| The last time they did the job | {{open-ended question}} |
+| What holds them back | {{open-ended question}} |
+| What they have tried | {{open-ended question}} |
+| What works and what remains difficult | {{open-ended question}} |
+
+###### Document your findings
+
+| Jobs-to-Be-Done | Desired Outcomes |
+|---|---|
+| {{jobs from real interview notes}} | {{outcomes from real interview notes}} |
+| **Problems** | **Feels/Appears** |
+| {{problems from real interview notes}} | {{observed or reported feelings and behavior}} |
+
+Prepare your own questions. Fill findings from real interviews only; leave that section blank during simulated practice.
 
 ###### When to Use This
 
@@ -3744,6 +3915,8 @@ Stable identifier: `psk-affinity-mapping`.
 
 Create a **Productside-style Affinity Map** from qualitative customer research.
 
+[Open the working template](playbook-skills.md#psk-affinity-mapping--template)
+
 This skill helps a Product Manager synthesize raw observations from empathy interviews, customer feedback, or other research into a working artifact with:
 
 - labeled theme clusters grouping similar observations
@@ -3953,6 +4126,26 @@ After delivering the completed affinity map, offer three paths:
 
 #### psk-affinity-mapping / Template
 
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+###### Group your observations
+
+| Group 1 | Group 2 |
+|---|---|
+| {{theme and supporting observations}} | {{theme and supporting observations}} |
+| **Group 3** | **Group 4** |
+| {{theme and supporting observations}} | {{theme and supporting observations}} |
+
+| Key insights | |
+|---|---|
+| **1** | {{insight supported by the observations}} |
+| **2** | {{insight supported by the observations}} |
+| **3** | {{insight supported by the observations}} |
+
+Make as many groups as the research needs. You group the observations, name the themes, and draw the insights; AI coaches the method.
+
 ###### When to Use This
 
 Use this template during **Discover + Investigate** after you have collected qualitative observations from customer research. You are ready to map when you have raw notes from empathy interviews, customer feedback, survey responses, or other customer-side sources and need to organize them into patterns.
@@ -4156,6 +4349,8 @@ Stable identifier: `psk-problem-identification`.
 ##### Purpose
 
 Create a **Productside-style Problem Identification artifact** from customer research.
+
+[Open the working template](playbook-skills.md#psk-problem-identification--template)
 
 This skill helps a Product Manager turn customer understanding into a compact working surface:
 
@@ -4436,6 +4631,23 @@ Do not add a notes section at all unless:
 
 #### psk-problem-identification / Template
 
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+**Customer:** {{persona or role}}
+
+| Customer Jobs | Gains | Pains |
+|---|---|---|
+| {{what the customer is trying to do}} | {{desired progress}} | {{friction the customer experiences}} |
+
+| Problems: root causes of pains and barriers that block gains | Empathy Interview Quotes |
+|---|---|
+| {{your explanation of the underlying cause}} | {{real quote and its source}} |
+| {{your explanation of the underlying cause}} | {{real quote and its source}} |
+
+The table translates the Playbook's customer circle into labeled fields. You diagnose the causes; mark guesses for validation and leave missing quotes unfilled.
+
 Use this template to build a **Productside-style Problem Identification artifact** from customer research.
 
 Most fields in this play are small. Keep entries compact and paste-ready.
@@ -4559,6 +4771,8 @@ Stable identifier: `psk-framing-the-problem`.
 ##### Purpose
 
 Create a **Productside-style Framing the Problem artifact** that documents a validated problem and produces a clear problem statement.
+
+[Open the working template](playbook-skills.md#psk-framing-the-problem--template)
 
 This skill is for the **Discover + Investigate** phase and marks a **Key Decision Point** in the Productside Blueprint. It sits at the intersection of Investigate and Define - the PM is deciding that the problem is validated enough to move forward into solution definition.
 
@@ -4820,6 +5034,26 @@ Present these as options, not as mandatory steps. The user decides what comes ne
 
 #### psk-framing-the-problem / Template
 
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+###### Problem framing
+
+| | Customer perspective |
+|---|---|
+| **I am** | {{role, situation, and experience}} |
+| **Trying to** | {{desired outcome}} |
+| **But** | {{observable barrier}} |
+| **Because** | {{root cause supported by evidence}} |
+| **Which makes me feel** | {{customer emotion and context}} |
+
+| Context and Constraints | Final Problem Statement |
+|---|---|
+| {{conditions surrounding the problem}} | {{concise statement combining the five stems}} |
+
+Keep causes and emotions tied to research. Mark unsupported explanations as assumptions, and keep solution ideas out of the problem frame.
+
 ###### When to Use This
 
 Use this template during **Discover + Investigate** when you have enough discovery evidence to frame a validated problem and craft a problem statement. This is a **Key Decision Point** - the output goes to leadership and product governance to justify moving into solution definition.
@@ -4991,6 +5225,8 @@ Stable identifier: `psk-exploring-solution-space`.
 ##### Purpose
 
 Create a **Productside-style Exploring the Solution Space artifact** for your validated problem.
+
+[Open the working template](playbook-skills.md#psk-exploring-solution-space--template)
 
 This skill is for the **Discover + Define** phase. It sits between problem framing and solution hypothesis. The PM has a validated problem statement and needs to come up with a few solution hypotheses to test quickly and cheaply before committing to one direction.
 
@@ -5293,6 +5529,31 @@ After the session plan is complete, offer the PM up to three next-step options:
 Present these as options, not mandatory steps. The PM decides what comes next.
 
 #### psk-exploring-solution-space / Template
+
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+###### Session parameters
+
+| | |
+|---|---|
+| **Goals and Objectives** | {{what the session should accomplish}} |
+| **Determine Participants** | {{people and roles to involve}} |
+| **Session Resources Needed** | {{time, space, and materials}} |
+| **Notes** | {{facilitation rules and open questions}} |
+
+###### Method selection
+
+| Generating Ideas | Prioritizing Ideas | Testing |
+|---|---|---|
+| {{chosen methods, such as How Might We or brainstorming}} | {{chosen methods, such as a 2x2 matrix or dot voting}} | {{chosen method, such as a prototype}} |
+
+**How Might We?** {{question grounded in the problem}}
+
+**Solution prioritized by the team:** {{solution and why the team chose it}}
+
+The table condenses the Playbook's method-selection checklist. Prepare and rehearse here; the team generates and prioritizes ideas in the real session.
 
 ###### When to Use This
 
@@ -5597,6 +5858,8 @@ Stable identifier: `psk-solution-hypothesis`.
 
 Create a **Productside-style Solution Hypothesis Statement artifact** that documents a proposed solution, its benefits and risks, and produces two linked If/Then hypothesis statements.
 
+[Open the working template](playbook-skills.md#psk-solution-hypothesis--template)
+
 This skill is for the **Discover + Define** phase. It sits directly downstream of Framing the Problem and Exploring the Solution Space. The PM has validated a problem and explored possible solutions; now they are expressing their chosen solution as a testable hypothesis.
 
 This is a synthesis and articulation skill. It pulls together findings from:
@@ -5843,6 +6106,26 @@ After the artifact is complete, offer the user up to three next-step options:
 Present these as options, not as mandatory steps. The user decides what comes next.
 
 #### psk-solution-hypothesis / Template
+
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+| Problem Statement | Solution Summary |
+|---|---|
+| {{customer problem from your research}} | {{proposed solution}} |
+
+**Solution Benefits:** {{customer and business benefits}}
+
+**Potential Risks:** {{risks and assumptions to investigate}}
+
+###### Solution hypothesis statement
+
+| Customer-focused | Business-focused |
+|---|---|
+| If {{we provide this solution}}, then {{customer benefit}}. | If {{that customer benefit occurs}}, then {{business outcome}}. |
+
+Keep the customer benefit consistent across both hypotheses. A clearly written hypothesis still needs testing with real evidence.
 
 ###### When to Use This
 
@@ -6546,6 +6829,8 @@ Stable identifier: `psk-lofi-experimentation`.
 
 Design a **Productside-style Lo-fi Experimentation artifact** from a proposed solution.
 
+[Open the working template](playbook-skills.md#psk-lofi-experimentation--template)
+
 This skill helps a Product Manager turn a solution hypothesis into a complete, runnable experiment plan:
 
 - two critical make-or-break assumptions
@@ -6777,6 +7062,20 @@ After completing the artifact, offer three options:
 
 #### psk-lofi-experimentation / Template
 
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+| Key Assumptions | Visual or detailed text for your experiment |
+|---|---|
+| {{assumptions the solution depends on}} | {{what the customer will see, do, or respond to}} |
+| **Hypothesis Statement** | |
+| If {{test stimulus}}, then {{observable behavior you expect}}. | {{sketch, script, or prototype description}} |
+| **Design Experiment** | |
+| {{method, audience, measure, time window, and decision rule}} | {{details needed to run the test}} |
+
+Choose the assumption and define the pass/fail conditions before running the test. The experiment supplies the evidence; AI does not invent results.
+
 ###### When to Use This
 
 Use this template during **Discover + Define** when you have a proposed solution direction (ideally from psk-solution-hypothesis) and need to validate the riskiest assumption about it before committing to build.
@@ -6985,6 +7284,8 @@ Stable identifier: `psk-storyboarding`.
 ##### Purpose
 
 Create a **Productside-style Storyboard** that validates a solution hypothesis through narrative.
+
+[Open the working template](playbook-skills.md#psk-storyboarding--template)
 
 This skill helps a Product Manager build a six-panel story centered on their target persona. The story follows a structured arc from the persona's status quo through a high-stakes conflict, into first contact with the solution, and finally to the lasting change that solution enables.
 
@@ -7201,6 +7502,22 @@ After completing the storyboard, offer three options:
 
 #### psk-storyboarding / Template
 
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+**Solution Hypothesis Statement:** If {{solution}}, then {{customer benefit}}.
+
+| 1. Beginning: character and context | 2. Everyday experience | 3. Middle: conflict |
+|---|---|---|
+| {{picture or visual description}} | {{picture or visual description}} | {{picture or visual description}} |
+| {{caption}} | {{caption}} | {{caption}} |
+| **4. Solution arrives** | **5. Solution in use** | **6. End: resolution** |
+| {{picture or visual description}} | {{picture or visual description}} | {{picture or visual description}} |
+| {{caption}} | {{caption}} | {{caption}} |
+
+Blank adaptation of the Playbook's illustrated six-panel example. Keep scenes hypothetical until tested; record real customer reactions separately.
+
 ###### When to Use This
 
 Use this template during the **Create phase** after you have a Solution Hypothesis in hand. The storyboard validates your hypothesis by telling the customer's story - from their everyday world through the problem crisis into the solution and beyond.
@@ -7413,6 +7730,8 @@ Stable identifier: `psk-risk-assessment`.
 
 Create a **Productside-style Risk Assessment artifact** from a collaborative team review of a product in development.
 
+[Open the working template](playbook-skills.md#psk-risk-assessment--template)
+
 This skill helps a Product Manager and their project manager identify potential threats to a product build or launch, classify those threats by severity and likelihood, and build specific mitigation and contingency plans for the highest-priority risks.
 
 The point is not to list everything that could go wrong. The point is to help the team complete the play with a prioritized, actionable risk plan.
@@ -7615,6 +7934,36 @@ At the end of the artifact, offer three options:
 3. Share the assessment with stakeholders identified in the Risk Raised By column to validate completeness and confirm Points of Contact
 
 #### psk-risk-assessment / Template
+
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+###### Identify risks
+
+| # | Risk Name | Risk Raised By |
+|---|---|---|
+| 01 | {{specific risk}} | {{team member}} |
+| 02 | {{specific risk}} | {{team member}} |
+| 03 | {{specific risk}} | {{team member}} |
+| 04 | {{specific risk}} | {{team member}} |
+| 05 | {{specific risk}} | {{team member}} |
+| 06 | {{specific risk}} | {{team member}} |
+
+###### Plot level of risk
+
+| Impact Severity / Occurrence Probability | Low probability | High probability |
+|---|---|---|
+| **High severity** | {{risk numbers}} | {{risk numbers}} |
+| **Low severity** | {{risk numbers}} | {{risk numbers}} |
+
+###### Begin risk management
+
+| Risk Name | Mitigation Tactics | Contingency Plans | Point of Contact | Notes |
+|---|---|---|---|---|
+| {{risk}} | {{proactive action}} | {{response if it occurs}} | {{agreed owner}} | {{triggers and open questions}} |
+
+The grid keeps the Playbook's high/low axis direction. Your team judges severity, likelihood, placement, and responses; placeholders are not probability estimates.
 
 ###### When to Use This
 
@@ -7821,6 +8170,8 @@ Stable identifier: `psk-product-outcome-canvas`.
 ##### Purpose
 
 Create a **Productside-style Product Outcome Canvas** from the artifacts produced during the Discover + Define phase.
+
+[Open the working template](playbook-skills.md#psk-product-outcome-canvas--template)
 
 This skill is used at the **Go/No Go decision point** before the team enters the Create phase. Leaders use it to approve investment. PMs use it to practice presenting the business case to their sponsors and stakeholders.
 
@@ -8066,6 +8417,44 @@ After delivering the artifact, offer three options:
 3. Schedule a structured review session to pressure-test The Ask and the risk picture before presenting
 
 #### psk-product-outcome-canvas / Template
+
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+###### Core information
+
+| Product Name | Date | Product Manager | Version |
+|---|---|---|---|
+| {{product}} | {{date}} | {{name}} | {{version}} |
+
+###### Summary
+
+| | |
+|---|---|
+| **Problem Statement** | {{customer problem}} |
+| **Solution Summary** | {{proposed solution}} |
+| **Positioning Statement** | {{seven-element positioning statement}} |
+
+| Story #1 | Story #2 |
+|---|---|
+| {{user story or experience}} | {{buyer story or experience}} |
+| **Key Features** | **Risks** |
+| {{main capabilities}} | {{top risks from your assessment}} |
+
+###### Project boundaries
+
+| Business Outcomes | Product Outcomes |
+|---|---|
+| {{business results}} | {{customer progress}} |
+| **Business Success Metrics** | **Product Success Metrics** |
+| {{business measures}} | {{customer behavior measures}} |
+
+**What's Next? - The Ask:** {{decision and resources requested}}
+
+**Introduction Date:** {{proposed date or unresolved}}
+
+Summarize evidence you actually have. Label illustrative stories and unsupported claims; the canvas does not establish funding, dates, or leadership approval.
 
 ###### When to Use This
 
@@ -8351,6 +8740,8 @@ Stable identifier: `psk-outcome-roadmap`.
 
 Create a **Productside-style Outcome-Based Roadmap and Release Plan** from a product team's validated outcomes and prioritized outputs.
 
+[Open the working template](playbook-skills.md#psk-outcome-roadmap--template)
+
 This skill helps a Product Manager combine two connected layers into one artifact: a roadmap organized around product outcomes (what customers achieve) and a release plan organized around outputs (features, capabilities, and experiments). Both layers are sorted by confidence level into Now, Next, and Later columns.
 
 The artifact is a **living document**. Discovery is never complete. As the team runs Tiny Acts of Discovery and resolves assumptions, items graduate from Later to Next to Now. The roadmap should be revisited at every major discovery or delivery milestone.
@@ -8591,6 +8982,30 @@ At the end of the artifact, offer three options:
 3. Schedule a review cadence: propose a specific date or milestone trigger for the next roadmap review, so the artifact stays current as assumptions resolve
 
 #### psk-outcome-roadmap / Template
+
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+**Business Outcomes:** {{business results this roadmap supports}}
+
+###### Roadmap
+
+| NOW | NEXT | LATER |
+|---|---|---|
+| **Product Outcomes to Pursue** | **Product Outcomes to Validate** | **Product Outcome Hypotheses** |
+| {{customer outcomes backed by validation}} | {{outcomes needing validation}} | {{outcome hypotheses needing research}} |
+
+###### Release plan
+
+| NOW | NEXT | LATER |
+|---|---|---|
+| **Outputs to Develop** | **Output Concepts to Validate** | **Assumptions to Research** |
+| {{outputs supporting Roadmap NOW}} | {{concepts needing tests}} | {{assumptions to move LATER to NEXT}} |
+| **Tiny Acts of Discovery** | **Assumptions to Validate** | |
+| {{small tests before release}} | {{assumptions to move NEXT to NOW}} | |
+
+Keep customer outcomes on the roadmap and outputs in the release plan. You choose the horizons from evidence; the canvas does not create dates or team commitments.
 
 ###### When to Use This
 
@@ -8849,6 +9264,8 @@ Stable identifier: `psk-tiny-acts-discovery`.
 ##### Purpose
 
 Create a **Productside-style Tiny Acts of Discovery artifact** from a collaborative team session on a product at any stage of development.
+
+[Open the working template](playbook-skills.md#psk-tiny-acts-discovery--template)
 
 This skill helps a Product Manager and their team build an ongoing habit of assumption validation. The playbook states explicitly: "This tool can be used in many phases of a product process or lifecycle." Although it is placed in the Create phase, it applies equally in Discover, Define, and after launch.
 
@@ -9117,6 +9534,31 @@ At the end of the artifact, offer three options:
 
 #### psk-tiny-acts-discovery / Template
 
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+| What do we know? | What do we not know? |
+|---|---|
+| {{facts and sources}} | {{unknowns and assumptions}} |
+
+###### Prioritize your assumptions
+
+| Impact / Uncertainty | Low uncertainty | High uncertainty |
+|---|---|---|
+| **High impact** | {{assumptions you place}} | {{assumptions you place}} |
+| **Low impact** | {{assumptions you place}} | {{assumptions you place}} |
+
+**Form Your Hypotheses:** If {{action or condition}}, then {{observable result}}.
+
+###### List your tiny act of discovery
+
+| Tiny Act of Discovery | Measure / Metric to be Collected | Assigned |
+|---|---|---|
+| {{smallest useful action}} | {{signal you will look for}} | {{agreed owner}} |
+
+Less certainty means more uncertainty on this grid. You judge the evidence, rank assumptions, and choose the act; no results or owners are invented.
+
 **Product:** [name the product]
 **Customer:** [name the role that uses or buys this product day-to-day - not the PM, not the team]
 **Date:** [date of session]
@@ -9281,6 +9723,8 @@ Stable identifier: `psk-output-prioritization`.
 ##### Purpose
 
 Create a **Productside-style Output Prioritization artifact** from a collaborative team review of candidate product outputs.
+
+[Open the working template](playbook-skills.md#psk-output-prioritization--template)
 
 This skill helps a Product Manager and their cross-functional team evaluate which features and capabilities to build first, based on relative customer value and relative business cost. The result is a four-quadrant placement for every candidate output, a clear ordering for development sequencing, and a transparent record of the tradeoffs the team made.
 
@@ -9531,6 +9975,28 @@ After delivering the artifact, offer three options:
 
 #### psk-output-prioritization / Template
 
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+###### Identify outputs
+
+| Output | Customer outcome it supports |
+|---|---|
+| {{candidate output}} | {{customer progress}} |
+| {{candidate output}} | {{customer progress}} |
+
+###### Plot your outputs
+
+| | High Cost | Low Cost |
+|---|---|---|
+| **High Value** | **II:** {{outputs placed by the group}} | **I:** {{outputs placed by the group}} |
+| **Low Value** | **IV:** {{outputs placed by the group}} | **III:** {{outputs placed by the group}} |
+
+**Center-point output:** {{medium-value, medium-cost reference chosen by the group}}
+
+The Playbook puts high cost on the left and low cost on the right. Use relative comparisons; the real session supplies value, cost, and placement judgments.
+
 Use this scaffold to produce a paste-ready four-quadrant output prioritization artifact in Productside format.
 
 Complete all four sections in order. Do not skip the center point step - it is required for valid quadrant placements.
@@ -9685,6 +10151,8 @@ Stable identifier: `psk-go-to-market`.
 ##### Purpose
 
 Create a **Productside-style Go-to-Market Enablement artifact** that prepares internal teams to execute a product launch.
+
+[Open the working template](playbook-skills.md#psk-go-to-market--template)
 
 This skill helps a Product Manager translate months of discovery and definition work into six clear sections that sales, marketing, customer support, and technical teams can act on without additional interpretation. It is the bridge between what the PM knows and what the rest of the organization needs to know before launch day.
 
@@ -9944,6 +10412,31 @@ At the end of the artifact, offer the user three options:
 
 #### psk-go-to-market / Template
 
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+| Problem Statement | Target Audience |
+|---|---|
+| {{problem in the customer's voice}} | {{personas and market segments}} |
+| **Solution Summary** | **Positioning Statement** |
+| {{plain-language solution summary}} | {{your seven-element positioning statement}} |
+
+###### Key messages
+
+| Persona | Key Messages | Proof Points |
+|---|---|---|
+| {{user persona}} | {{benefit-led message}} | {{real proof or evidence still needed}} |
+| {{buyer persona}} | {{benefit-led message}} | {{real proof or evidence still needed}} |
+
+###### Launch goals
+
+| Goal / Objective | Measure / Metric | Target |
+|---|---|---|
+| {{in-market launch result}} | {{how you will measure it}} | {{justified target and timeframe}} |
+
+Draft your own messages and goals. AI can sharpen them, but cannot supply customer proof, baselines, or agreed targets.
+
 ###### When to Use This
 
 Use this template during the **Create phase** after completing positioning, solution hypothesis, and proto-persona work. Run it collaboratively with sales, marketing, and customer support stakeholders before setting the launch timeline.
@@ -10173,6 +10666,8 @@ Stable identifier: `psk-product-readiness`.
 
 Create a **Productside-style Product Readiness artifact** from a structured pre-launch test plan.
 
+[Open the working template](playbook-skills.md#psk-product-readiness--template)
+
 This skill helps a Product Manager plan and document a beta program that validates the product with real customers before market release. The output is a three-section artifact: a Test Plan (who, how many, how long, and which team roles), a Goals table (objectives, metrics, and numeric targets), and an Assumptions and Risks section (honest documentation of what the test does not cover).
 
 This skill belongs to the **Create phase** and marks a Key Decision Point. The results of the readiness test feed the final Go/No Go decision before launch. The playbook is explicit: **do not be afraid to stop a launch if the product is not ready.** A No Go outcome is a valid and sometimes correct result, not a failure.
@@ -10387,6 +10882,29 @@ After delivering the artifact, offer three options:
 3. Review the Assumptions and Risks section with stakeholders to confirm alignment on scope limits before the test begins
 
 #### psk-product-readiness / Template
+
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+###### Product readiness test plan
+
+| | |
+|---|---|
+| **Who are we testing with?** | {{customer profiles and context}} |
+| **How many customers will test?** | {{total and counts by participant type}} |
+| **How long will the test run?** | {{usage cycles or tasks and duration}} |
+| **Test team roles and responsibilities** | {{agreed people and responsibilities}} |
+
+###### Product readiness goals
+
+| Goal / Objective | Measure / Metric | Target |
+|---|---|---|
+| {{readiness goal}} | {{how it will be measured}} | {{justified pass/fail criterion}} |
+
+**Assumptions & Risks:** {{untested assumptions, risks, and scope limits}}
+
+Choose and justify the criteria before testing. Fill results from real customers; the authorized owner makes the launch decision.
 
 ###### When to Use This
 
@@ -10636,6 +11154,8 @@ Stable identifier: `psk-measuring-outcomes`.
 
 Create a **Productside-style Measuring Outcomes dashboard** from the Product Manager's Outcome Tree and product analytics baseline.
 
+[Open the working template](playbook-skills.md#psk-measuring-outcomes--template)
+
 This is a **Deliver phase** skill. It runs after launch, when real data begins to flow. The dashboard ties each outcome from psk-outcome-tree to specific metrics, named measurement tools, and a baseline - then tracks quarterly and annual updates against that baseline.
 
 The point is not to list every possible metric. The point is to build a focused, regularly updated signal system that tells the PM and senior leadership whether the product is delivering on what it promised. The playbook says this belongs in front of the CEO.
@@ -10857,6 +11377,28 @@ After delivering the artifact, offer three options:
 
 #### psk-measuring-outcomes / Template
 
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+**Business Outcomes:** {{business results from the Outcome Tree}}
+
+**Product Outcome:** {{customer progress to measure}}
+
+###### Product success metrics
+
+| Product Success Metric | Measurement Tool | Baseline Data | Q1 Update | Q2 Update | Q3 Update | Annual Update |
+|---|---|---|---|---|---|---|
+| {{customer behavior}} | {{tool or source}} | {{known baseline or unknown}} | {{actual}} | {{actual}} | {{actual}} | {{actual}} |
+
+###### Product health metrics
+
+| Product Health Metric | Measurement Tool | Baseline Data | Q1 Update | Q2 Update | Q3 Update | Annual Update |
+|---|---|---|---|---|---|---|
+| {{operational health measure}} | {{tool or source}} | {{known baseline or unknown}} | {{actual}} | {{actual}} | {{actual}} | {{actual}} |
+
+Q1, Q2, and Q3 are the Playbook's quarterly updates. Add rows for your chosen metrics. Leave updates empty until you have real measurements.
+
 **Template 22 of 24 | Phase: Deliver | Type: Component**
 
 ---
@@ -10986,6 +11528,8 @@ Stable identifier: `psk-process-retrospective`.
 ##### Purpose
 
 Create a **Productside-style Process Retrospective artifact** from a structured team reflection session.
+
+[Open the working template](playbook-skills.md#psk-process-retrospective--template)
 
 This is a process skill. The agent helps the PM prepare the session (roster, context, discussion prompts) and document the results after the team meets. The team itself surfaces what went well, what failed, what they are aiming for, and what they are worried about. The agent cannot substitute for that conversation.
 
@@ -11201,6 +11745,28 @@ After completing the documented artifact, offer:
 3. Note whether any Barriers identified here should feed into a risk assessment (psk-risk-assessment) if they are significant enough to warrant formal mitigation and contingency planning.
 
 #### psk-process-retrospective / Template
+
+###### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+**Retrospective for:** {{work or phase reviewed}}
+
+**Date:** {{session date}}
+
+| Point of Contact | Other participants |
+|---|---|
+| {{name and role}} | {{names and roles}} |
+
+| Wind in Our Sails | Beacons on the Horizon |
+|---|---|
+| {{past events that helped}} | {{future goals}} |
+| **Anchors Holding Us Back** | **Barriers We See Ahead** |
+| {{past obstacles}} | {{future obstacles}} |
+
+**Action Items:** {{actions, agreed owners, and dates from the team}}
+
+Prepare the session first. Fill reflections and agreed actions from the real team discussion, preserving disagreement rather than inventing consensus.
 
 ###### When to Use This
 

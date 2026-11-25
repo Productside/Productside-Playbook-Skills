@@ -44,6 +44,31 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 Rehearsal prepares you for the meeting. It cannot establish your sponsor's priorities or agreement.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+### Discussion
+
+| Question | Notes from the sponsor conversation |
+|---|---|
+| What business goals are we aiming for? | {{goals and open questions}} |
+| Who do we serve, and what are they trying to achieve? | {{customers and desired progress}} |
+| What challenges stand in the way? | {{obstacles and possible responses}} |
+| Which metrics show success, and how are we performing? | {{measures, evidence, and gaps}} |
+
+| Confidence Check-in | Action Items & Takeaways |
+|---|---|
+| {{low to high confidence after the discussion}} | {{actions, owners, and open decisions}} |
+
+**Business Outcome:** {{outcome agreed with the sponsor}}
+
+| Product Outcome | Product Outcome |
+|---|---|
+| {{customer outcome}} | {{customer outcome}} |
+
+Before the real discussion, record questions to ask. Fill agreed outcomes and actions only after the sponsor conversation; rehearsal is not alignment.
+
 ## Copy this prompt
 
 **Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.

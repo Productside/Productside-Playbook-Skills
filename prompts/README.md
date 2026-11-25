@@ -8,7 +8,7 @@ You do the thinking, and AI pressure-tests it. Review its suggestions and record
 
 Start with prompt 1 in a row. Continue in the same chat when the next prompt builds on your answer.
 
-Each prompt page explains what to bring, how to get started, and what to save. Its **Choose how to work** section includes phrases you can paste to ask for Guided coaching, use your own materials in Expert mode, or explore possibilities in Discovery mode. You can switch during the conversation.
+Each prompt page explains what to bring, how to get started, and what to save. Its **Your working template** section gives you a simple canvas to copy into your notes or chat, with `{{placeholders}}` to replace as you work. Its **Choose how to work** section includes phrases you can paste to ask for Guided coaching, use your own materials in Expert mode, or explore possibilities in Discovery mode. You can switch during the conversation.
 
 ## How a prompt helps you work
 

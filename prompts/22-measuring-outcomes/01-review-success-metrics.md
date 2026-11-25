@@ -56,6 +56,28 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 Keep customer behavior separate from the business result that follows. A suggested measure is a candidate to judge, not a number to invent.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+**Business Outcomes:** {{business results from the Outcome Tree}}
+
+**Product Outcome:** {{customer progress to measure}}
+
+### Product success metrics
+
+| Product Success Metric | Measurement Tool | Baseline Data | Q1 Update | Q2 Update | Q3 Update | Annual Update |
+|---|---|---|---|---|---|---|
+| {{customer behavior}} | {{tool or source}} | {{known baseline or unknown}} | {{actual}} | {{actual}} | {{actual}} | {{actual}} |
+
+### Product health metrics
+
+| Product Health Metric | Measurement Tool | Baseline Data | Q1 Update | Q2 Update | Q3 Update | Annual Update |
+|---|---|---|---|---|---|---|
+| {{operational health measure}} | {{tool or source}} | {{known baseline or unknown}} | {{actual}} | {{actual}} | {{actual}} | {{actual}} |
+
+Q1, Q2, and Q3 are the Playbook's quarterly updates. Add rows for your chosen metrics. Leave updates empty until you have real measurements.
+
 ## Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.

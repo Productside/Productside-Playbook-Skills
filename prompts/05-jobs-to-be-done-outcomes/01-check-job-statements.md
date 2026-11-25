@@ -54,6 +54,18 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 Keep jobs separate from solutions and success measures. An AI example can teach the format; it cannot establish your customer's actual job.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Job Statement | Persona | Product Outcome & Context |
+|---|---|---|
+| {{functional job: action verb and object}} | {{customer role}} | {{direction, metric, and context}} |
+| {{emotional job: feel an emotion when something happens}} | {{customer role}} | {{direction, metric, and context}} |
+| {{social job: seen a certain way by someone}} | {{customer role}} | {{direction, metric, and context}} |
+
+Add rows as needed. Keep jobs separate from outcomes and solutions. You can draft jobs now and return to outcomes after customer research.
+
 ## Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.

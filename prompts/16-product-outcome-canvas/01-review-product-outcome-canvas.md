@@ -44,6 +44,44 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 Rehearsal is preparation, not approval. Leave unsupported figures, commitments, and customer claims visible as gaps.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+### Core information
+
+| Product Name | Date | Product Manager | Version |
+|---|---|---|---|
+| {{product}} | {{date}} | {{name}} | {{version}} |
+
+### Summary
+
+| | |
+|---|---|
+| **Problem Statement** | {{customer problem}} |
+| **Solution Summary** | {{proposed solution}} |
+| **Positioning Statement** | {{seven-element positioning statement}} |
+
+| Story #1 | Story #2 |
+|---|---|
+| {{user story or experience}} | {{buyer story or experience}} |
+| **Key Features** | **Risks** |
+| {{main capabilities}} | {{top risks from your assessment}} |
+
+### Project boundaries
+
+| Business Outcomes | Product Outcomes |
+|---|---|
+| {{business results}} | {{customer progress}} |
+| **Business Success Metrics** | **Product Success Metrics** |
+| {{business measures}} | {{customer behavior measures}} |
+
+**What's Next? - The Ask:** {{decision and resources requested}}
+
+**Introduction Date:** {{proposed date or unresolved}}
+
+Summarize evidence you actually have. Label illustrative stories and unsupported claims; the canvas does not establish funding, dates, or leadership approval.
+
 ## Copy this prompt
 
 **Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.

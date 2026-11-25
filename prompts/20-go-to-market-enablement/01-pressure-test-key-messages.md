@@ -55,6 +55,31 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 A rewrite can clarify a claim. It cannot supply the proof behind it.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Problem Statement | Target Audience |
+|---|---|
+| {{problem in the customer's voice}} | {{personas and market segments}} |
+| **Solution Summary** | **Positioning Statement** |
+| {{plain-language solution summary}} | {{your seven-element positioning statement}} |
+
+### Key messages
+
+| Persona | Key Messages | Proof Points |
+|---|---|---|
+| {{user persona}} | {{benefit-led message}} | {{real proof or evidence still needed}} |
+| {{buyer persona}} | {{benefit-led message}} | {{real proof or evidence still needed}} |
+
+### Launch goals
+
+| Goal / Objective | Measure / Metric | Target |
+|---|---|---|
+| {{in-market launch result}} | {{how you will measure it}} | {{justified target and timeframe}} |
+
+Draft your own messages and goals. AI can sharpen them, but cannot supply customer proof, baselines, or agreed targets.
+
 ## Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.

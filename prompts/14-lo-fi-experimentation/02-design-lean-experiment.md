@@ -55,6 +55,20 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 The experiment produces the evidence. You choose the test rules before running it; AI does not invent results.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Key Assumptions | Visual or detailed text for your experiment |
+|---|---|
+| {{assumptions the solution depends on}} | {{what the customer will see, do, or respond to}} |
+| **Hypothesis Statement** | |
+| If {{test stimulus}}, then {{observable behavior you expect}}. | {{sketch, script, or prototype description}} |
+| **Design Experiment** | |
+| {{method, audience, measure, time window, and decision rule}} | {{details needed to run the test}} |
+
+Choose the assumption and define the pass/fail conditions before running the test. The experiment supplies the evidence; AI does not invent results.
+
 ## Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.

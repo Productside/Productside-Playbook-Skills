@@ -26,6 +26,8 @@ scenarios:
 
 Build a **complete stakeholder map** before discovery begins.
 
+[Open the working template](#template)
+
 This skill is for the **Context** phase, the second play in the Productside Playbook. It helps a Product Manager identify every person who affects or is affected by their initiative, rate each one by interest and influence, and assign engagement strategies that are specific enough to act on.
 
 A stakeholder map is not a one-time artifact. It is a working tool that should be updated as relationships shift, as skeptics become allies, and as new influencers surface during discovery and delivery.
@@ -222,6 +224,28 @@ Three things to capture before closing the map:
 **Political dynamics:** Relationships between stakeholders that create complexity. For example: two stakeholders who have a history of conflict, or a senior stakeholder whose opinion a key influencer defers to entirely.
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+### Roles and responsibilities
+
+| Name/Role | Department | Why are they a stakeholder? |
+|---|---|---|
+| {{name and role}} | {{department}} | {{stake in the decision}} |
+| {{name and role}} | {{department}} | {{stake in the decision}} |
+
+### Chart your stakeholder
+
+| | Low Interest | High Interest |
+|---|---|---|
+| **High Power** | {{stakeholders}} | {{stakeholders}} |
+| **Low Power** | {{stakeholders}} | {{stakeholders}} |
+
+**Notes:** {{engagement actions, observations, and unknowns}}
+
+Power means influence over this initiative. Add rows for the people involved. You place them using observed interest and influence; AI does not rate real people for you.
 
 Use this template to build a **Productside-style stakeholder map** before discovery begins.
 

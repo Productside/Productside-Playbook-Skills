@@ -56,6 +56,30 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 Simulated replies are practice, never research findings. If your chat supports voice, speaking the drill aloud can help you practice pauses and follow-up questions.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+### Prepare your questions
+
+| Interview preparation | Your question |
+|---|---|
+| Goals and how success is recognized | {{open-ended question}} |
+| The last time they did the job | {{open-ended question}} |
+| What holds them back | {{open-ended question}} |
+| What they have tried | {{open-ended question}} |
+| What works and what remains difficult | {{open-ended question}} |
+
+### Document your findings
+
+| Jobs-to-Be-Done | Desired Outcomes |
+|---|---|
+| {{jobs from real interview notes}} | {{outcomes from real interview notes}} |
+| **Problems** | **Feels/Appears** |
+| {{problems from real interview notes}} | {{observed or reported feelings and behavior}} |
+
+Prepare your own questions. Fill findings from real interviews only; leave that section blank during simulated practice.
+
 ## Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.

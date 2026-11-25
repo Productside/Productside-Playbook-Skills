@@ -44,6 +44,36 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 A mitigation reduces the chance or impact of a risk. A contingency is the response if it occurs. Ratings and accountable owners stay with your team.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+### Identify risks
+
+| # | Risk Name | Risk Raised By |
+|---|---|---|
+| 01 | {{specific risk}} | {{team member}} |
+| 02 | {{specific risk}} | {{team member}} |
+| 03 | {{specific risk}} | {{team member}} |
+| 04 | {{specific risk}} | {{team member}} |
+| 05 | {{specific risk}} | {{team member}} |
+| 06 | {{specific risk}} | {{team member}} |
+
+### Plot level of risk
+
+| Impact Severity / Occurrence Probability | Low probability | High probability |
+|---|---|---|
+| **High severity** | {{risk numbers}} | {{risk numbers}} |
+| **Low severity** | {{risk numbers}} | {{risk numbers}} |
+
+### Begin risk management
+
+| Risk Name | Mitigation Tactics | Contingency Plans | Point of Contact | Notes |
+|---|---|---|---|---|
+| {{risk}} | {{proactive action}} | {{response if it occurs}} | {{agreed owner}} | {{triggers and open questions}} |
+
+The grid keeps the Playbook's high/low axis direction. Your team judges severity, likelihood, placement, and responses; placeholders are not probability estimates.
+
 ## Copy this prompt
 
 **Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.

@@ -27,6 +27,8 @@ scenarios:
 
 Create a **Productside-style Storyboard** that validates a solution hypothesis through narrative.
 
+[Open the working template](#template)
+
 This skill helps a Product Manager build a six-panel story centered on their target persona. The story follows a structured arc from the persona's status quo through a high-stakes conflict, into first contact with the solution, and finally to the lasting change that solution enables.
 
 The storyboard belongs in the **Discover + Define phase** of the Productside Playbook. The B2B work-in-progress deck gives it no template number and places its instruction page right after Lo-fi Experimentation; the baseline deck had it as Template 16 of 24 in Create. It is explicitly low-fidelity. The playbook says it plainly: "Don't spend a lot of time building your storyboard; it doesn't need to look pretty!" Speed and clarity of thinking matter here. Aesthetics do not.
@@ -241,6 +243,22 @@ After completing the storyboard, offer three options:
 3. Use in Go-to-Market messaging: the six-panel arc - problem, escalation, discovery, breakthrough, new normal - maps directly to launch narrative and sales enablement content.
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+**Solution Hypothesis Statement:** If {{solution}}, then {{customer benefit}}.
+
+| 1. Beginning: character and context | 2. Everyday experience | 3. Middle: conflict |
+|---|---|---|
+| {{picture or visual description}} | {{picture or visual description}} | {{picture or visual description}} |
+| {{caption}} | {{caption}} | {{caption}} |
+| **4. Solution arrives** | **5. Solution in use** | **6. End: resolution** |
+| {{picture or visual description}} | {{picture or visual description}} | {{picture or visual description}} |
+| {{caption}} | {{caption}} | {{caption}} |
+
+Blank adaptation of the Playbook's illustrated six-panel example. Keep scenes hypothetical until tested; record real customer reactions separately.
 
 ### When to Use This
 

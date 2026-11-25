@@ -29,6 +29,8 @@ scenarios:
 
 Create and maintain a **Productside-style Outcome Tree artifact** for your product.
 
+[Open the working template](#template)
+
 This skill has **two modalities** that correspond to two moments in the playbook lifecycle:
 
 **Section One (Modality 1 - Context phase, pre-discovery):** Establish the strategic context. Define the business outcome, business success metrics, 2-5 product outcomes, product success metrics, and product health metrics. This is the foundational frame that connects product work to business goals.
@@ -358,6 +360,28 @@ After the Section Two update is complete, offer the user:
 3. **Schedule the next review cycle** to keep the tree current as the product evolves
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+| Problem Statement | Solution Summary |
+|---|---|
+| {{problem, if already defined}} | {{solution, if already defined}} |
+
+| Business Outcome | Business Success Metrics |
+|---|---|
+| {{business result}} | {{how the business measures progress}} |
+
+| Product Outcome #1 | Product Outcome #2 |
+|---|---|
+| {{customer progress supporting the business outcome}} | {{customer progress supporting the business outcome}} |
+| **Product Success Metrics** | **Product Success Metrics** |
+| {{customer behavior showing progress}} | {{customer behavior showing progress}} |
+
+**Product Health Metrics:** {{operational measures}}
+
+Use the same tree for Sections One and Two. Leave the problem and solution open when not yet defined. On review, change entries only in light of real evidence; add outcome branches as needed.
 
 ### When to Use This
 

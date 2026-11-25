@@ -44,6 +44,26 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 A clear hypothesis is a bet to test. AI cannot supply customer evidence, business figures, or test results.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Problem Statement | Solution Summary |
+|---|---|
+| {{customer problem from your research}} | {{proposed solution}} |
+
+**Solution Benefits:** {{customer and business benefits}}
+
+**Potential Risks:** {{risks and assumptions to investigate}}
+
+### Solution hypothesis statement
+
+| Customer-focused | Business-focused |
+|---|---|
+| If {{we provide this solution}}, then {{customer benefit}}. | If {{that customer benefit occurs}}, then {{business outcome}}. |
+
+Keep the customer benefit consistent across both hypotheses. A clearly written hypothesis still needs testing with real evidence.
+
 ## Copy this prompt
 
 **Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.

@@ -1,6 +1,6 @@
 # Productside Playbook: coaching prompts
 
-Source snapshot: `f3e11a72854b3169`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
+Source snapshot: `9e22f77b51df742f`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
 
 Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. Full license: playbook-plays.md, License appendix.
 
@@ -96,6 +96,32 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
 
 You can bring equivalent work from anywhere. Naming a Play does not install it or mean the assistant has its full instructions.
+
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Your next decision | |
+|---|---|
+| **Product and customer** | {{product and customer role}} |
+| **Decision in front of us** | {{decision}} |
+| **What we know** | {{evidence and sources}} |
+| **What we are assuming** | {{assumptions}} |
+| **Where we are stuck** | {{open question}} |
+| **Next Play** | {{Play you choose}} |
+| **Question it should answer** | {{learning or decision needed}} |
+
+###### If you are auditing a decision
+
+| Principle | Holds, at risk, or violated? | Evidence and smallest fix |
+|---|---|---|
+| Outcome Obsessed | {{verdict}} | {{evidence and fix}} |
+| Feedback Driven | {{verdict}} | {{evidence and fix}} |
+| Environment Adaptive | {{verdict}} | {{evidence and fix}} |
+| Dynamic Interactivity | {{verdict}} | {{evidence and fix}} |
+| Ruthlessly Distilled | {{verdict}} | {{evidence and fix}} |
+
+Library-authored worksheet based on the Blueprint and its five principles; the Playbook does not provide a blank navigator canvas. Use only the part you need.
 
 ##### Copy this prompt
 
@@ -218,6 +244,31 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 Rehearsal prepares you for the meeting. It cannot establish your sponsor's priorities or agreement.
 
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+###### Discussion
+
+| Question | Notes from the sponsor conversation |
+|---|---|
+| What business goals are we aiming for? | {{goals and open questions}} |
+| Who do we serve, and what are they trying to achieve? | {{customers and desired progress}} |
+| What challenges stand in the way? | {{obstacles and possible responses}} |
+| Which metrics show success, and how are we performing? | {{measures, evidence, and gaps}} |
+
+| Confidence Check-in | Action Items & Takeaways |
+|---|---|
+| {{low to high confidence after the discussion}} | {{actions, owners, and open decisions}} |
+
+**Business Outcome:** {{outcome agreed with the sponsor}}
+
+| Product Outcome | Product Outcome |
+|---|---|
+| {{customer outcome}} | {{customer outcome}} |
+
+Before the real discussion, record questions to ask. Fill agreed outcomes and actions only after the sponsor conversation; rehearsal is not alignment.
+
 ##### Copy this prompt
 
 **Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
@@ -328,6 +379,28 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
 
 You know these people. AI can question your reasoning and suggest roles to consider; it cannot establish their influence or feelings.
+
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+###### Roles and responsibilities
+
+| Name/Role | Department | Why are they a stakeholder? |
+|---|---|---|
+| {{name and role}} | {{department}} | {{stake in the decision}} |
+| {{name and role}} | {{department}} | {{stake in the decision}} |
+
+###### Chart your stakeholder
+
+| | Low Interest | High Interest |
+|---|---|---|
+| **High Power** | {{stakeholders}} | {{stakeholders}} |
+| **Low Power** | {{stakeholders}} | {{stakeholders}} |
+
+**Notes:** {{engagement actions, observations, and unknowns}}
+
+Power means influence over this initiative. Add rows for the people involved. You place them using observed interest and influence; AI does not rate real people for you.
 
 ##### Copy this prompt
 
@@ -441,6 +514,28 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
 
 A clear tree expresses your reasoning. It does not establish customer needs, baselines, or agreed targets.
+
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Problem Statement | Solution Summary |
+|---|---|
+| {{problem, if already defined}} | {{solution, if already defined}} |
+
+| Business Outcome | Business Success Metrics |
+|---|---|
+| {{business result}} | {{how the business measures progress}} |
+
+| Product Outcome #1 | Product Outcome #2 |
+|---|---|
+| {{customer progress supporting the business outcome}} | {{customer progress supporting the business outcome}} |
+| **Product Success Metrics** | **Product Success Metrics** |
+| {{customer behavior showing progress}} | {{customer behavior showing progress}} |
+
+**Product Health Metrics:** {{operational measures}}
+
+Use the same tree for Sections One and Two. Leave the problem and solution open when not yet defined. On review, change entries only in light of real evidence; add outcome branches as needed.
 
 ##### Copy this prompt
 
@@ -573,6 +668,32 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 Review the sources behind market claims. Leave missing information open rather than filling it with plausible facts.
 
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Market Selection | Total Addressable Market (TAM) |
+|---|---|
+| {{market, customer, and need}} | {{total market range, counting unit, and sources}} |
+
+| Segment | Serviceable Addressable Market (SAM) | Serviceable Obtainable Market (SOM) |
+|---|---|---|
+| **1:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
+| **2:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
+
+###### External forces to investigate
+
+| PESTEL force | Relevant finding or question | Source |
+|---|---|---|
+| Political | {{finding or open question}} | {{source}} |
+| Economic | {{finding or open question}} | {{source}} |
+| Social | {{finding or open question}} | {{source}} |
+| Technological | {{finding or open question}} | {{source}} |
+| Environmental | {{finding or open question}} | {{source}} |
+| Legal | {{finding or open question}} | {{source}} |
+
+The PESTEL table is a companion worksheet for the Playbook's AI exercise. Source every sizing input, keep units consistent, and defer SOM for a new product until solutions have been considered.
+
 ##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
@@ -693,6 +814,32 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 A complete grid is less useful than relevant evidence. Check sources and keep uncertainty visible.
 
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Market Selection | Total Addressable Market (TAM) |
+|---|---|
+| {{market, customer, and need}} | {{total market range, counting unit, and sources}} |
+
+| Segment | Serviceable Addressable Market (SAM) | Serviceable Obtainable Market (SOM) |
+|---|---|---|
+| **1:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
+| **2:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
+
+###### External forces to investigate
+
+| PESTEL force | Relevant finding or question | Source |
+|---|---|---|
+| Political | {{finding or open question}} | {{source}} |
+| Economic | {{finding or open question}} | {{source}} |
+| Social | {{finding or open question}} | {{source}} |
+| Technological | {{finding or open question}} | {{source}} |
+| Environmental | {{finding or open question}} | {{source}} |
+| Legal | {{finding or open question}} | {{source}} |
+
+The PESTEL table is a companion worksheet for the Playbook's AI exercise. Source every sizing input, keep units consistent, and defer SOM for a new product until solutions have been considered.
+
 ##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
@@ -810,6 +957,32 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
 
 Treat suggested segments and attractive opportunities as candidates. Verify role descriptions and evidence before making a market choice.
+
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Market Selection | Total Addressable Market (TAM) |
+|---|---|
+| {{market, customer, and need}} | {{total market range, counting unit, and sources}} |
+
+| Segment | Serviceable Addressable Market (SAM) | Serviceable Obtainable Market (SOM) |
+|---|---|---|
+| **1:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
+| **2:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
+
+###### External forces to investigate
+
+| PESTEL force | Relevant finding or question | Source |
+|---|---|---|
+| Political | {{finding or open question}} | {{source}} |
+| Economic | {{finding or open question}} | {{source}} |
+| Social | {{finding or open question}} | {{source}} |
+| Technological | {{finding or open question}} | {{source}} |
+| Environmental | {{finding or open question}} | {{source}} |
+| Legal | {{finding or open question}} | {{source}} |
+
+The PESTEL table is a companion worksheet for the Playbook's AI exercise. Source every sizing input, keep units consistent, and defer SOM for a new product until solutions have been considered.
 
 ##### Copy this prompt
 
@@ -930,6 +1103,32 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 TAM is the total market; SAM is the portion you can serve; SOM is the portion you might realistically capture. Explore SOM for an existing product; otherwise return to it after considering solutions. The investment judgment remains yours.
 
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Market Selection | Total Addressable Market (TAM) |
+|---|---|
+| {{market, customer, and need}} | {{total market range, counting unit, and sources}} |
+
+| Segment | Serviceable Addressable Market (SAM) | Serviceable Obtainable Market (SOM) |
+|---|---|---|
+| **1:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
+| **2:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
+
+###### External forces to investigate
+
+| PESTEL force | Relevant finding or question | Source |
+|---|---|---|
+| Political | {{finding or open question}} | {{source}} |
+| Economic | {{finding or open question}} | {{source}} |
+| Social | {{finding or open question}} | {{source}} |
+| Technological | {{finding or open question}} | {{source}} |
+| Environmental | {{finding or open question}} | {{source}} |
+| Legal | {{finding or open question}} | {{source}} |
+
+The PESTEL table is a companion worksheet for the Playbook's AI exercise. Source every sizing input, keep units consistent, and defer SOM for a new product until solutions have been considered.
+
 ##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
@@ -1046,6 +1245,18 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
 
 Keep jobs separate from solutions and success measures. An AI example can teach the format; it cannot establish your customer's actual job.
+
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Job Statement | Persona | Product Outcome & Context |
+|---|---|---|
+| {{functional job: action verb and object}} | {{customer role}} | {{direction, metric, and context}} |
+| {{emotional job: feel an emotion when something happens}} | {{customer role}} | {{direction, metric, and context}} |
+| {{social job: seen a certain way by someone}} | {{customer role}} | {{direction, metric, and context}} |
+
+Add rows as needed. Keep jobs separate from outcomes and solutions. You can draft jobs now and return to outcomes after customer research.
 
 ##### Copy this prompt
 
@@ -1176,6 +1387,18 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
 
 Customer outcomes describe progress, not features. Do not treat a suggested outcome or measure as customer evidence.
+
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Job Statement | Persona | Product Outcome & Context |
+|---|---|---|
+| {{functional job: action verb and object}} | {{customer role}} | {{direction, metric, and context}} |
+| {{emotional job: feel an emotion when something happens}} | {{customer role}} | {{direction, metric, and context}} |
+| {{social job: seen a certain way by someone}} | {{customer role}} | {{direction, metric, and context}} |
+
+Add rows as needed. Keep jobs separate from outcomes and solutions. You can draft jobs now and return to outcomes after customer research.
 
 ##### Copy this prompt
 
@@ -1592,6 +1815,30 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 AI can help you prepare. What customers actually say and do must come from real conversations.
 
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+###### Prepare your questions
+
+| Interview preparation | Your question |
+|---|---|
+| Goals and how success is recognized | {{open-ended question}} |
+| The last time they did the job | {{open-ended question}} |
+| What holds them back | {{open-ended question}} |
+| What they have tried | {{open-ended question}} |
+| What works and what remains difficult | {{open-ended question}} |
+
+###### Document your findings
+
+| Jobs-to-Be-Done | Desired Outcomes |
+|---|---|
+| {{jobs from real interview notes}} | {{outcomes from real interview notes}} |
+| **Problems** | **Feels/Appears** |
+| {{problems from real interview notes}} | {{observed or reported feelings and behavior}} |
+
+Prepare your own questions. Fill findings from real interviews only; leave that section blank during simulated practice.
+
 ##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
@@ -1704,6 +1951,30 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
 
 Simulated replies are practice, never research findings. If your chat supports voice, speaking the drill aloud can help you practice pauses and follow-up questions.
+
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+###### Prepare your questions
+
+| Interview preparation | Your question |
+|---|---|
+| Goals and how success is recognized | {{open-ended question}} |
+| The last time they did the job | {{open-ended question}} |
+| What holds them back | {{open-ended question}} |
+| What they have tried | {{open-ended question}} |
+| What works and what remains difficult | {{open-ended question}} |
+
+###### Document your findings
+
+| Jobs-to-Be-Done | Desired Outcomes |
+|---|---|
+| {{jobs from real interview notes}} | {{outcomes from real interview notes}} |
+| **Problems** | **Feels/Appears** |
+| {{problems from real interview notes}} | {{observed or reported feelings and behavior}} |
+
+Prepare your own questions. Fill findings from real interviews only; leave that section blank during simulated practice.
 
 ##### Copy this prompt
 
@@ -1824,6 +2095,26 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
 
 You group the notes, name the themes, and draw the conclusions. AI teaches and questions; invented notes stay outside your actual research.
+
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+###### Group your observations
+
+| Group 1 | Group 2 |
+|---|---|
+| {{theme and supporting observations}} | {{theme and supporting observations}} |
+| **Group 3** | **Group 4** |
+| {{theme and supporting observations}} | {{theme and supporting observations}} |
+
+| Key insights | |
+|---|---|
+| **1** | {{insight supported by the observations}} |
+| **2** | {{insight supported by the observations}} |
+| **3** | {{insight supported by the observations}} |
+
+Make as many groups as the research needs. You group the observations, name the themes, and draw the insights; AI coaches the method.
 
 ##### Copy this prompt
 
@@ -1956,6 +2247,23 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 You diagnose the cause from your research. Clear wording cannot turn a guessed cause into a validated problem.
 
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+**Customer:** {{persona or role}}
+
+| Customer Jobs | Gains | Pains |
+|---|---|---|
+| {{what the customer is trying to do}} | {{desired progress}} | {{friction the customer experiences}} |
+
+| Problems: root causes of pains and barriers that block gains | Empathy Interview Quotes |
+|---|---|
+| {{your explanation of the underlying cause}} | {{real quote and its source}} |
+| {{your explanation of the underlying cause}} | {{real quote and its source}} |
+
+The table translates the Playbook's customer circle into labeled fields. You diagnose the causes; mark guesses for validation and leave missing quotes unfilled.
+
 ##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
@@ -2068,6 +2376,26 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
 
 Keep customer observations distinct from your interpretation. Unsupported causes and emotions remain assumptions.
+
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+###### Problem framing
+
+| | Customer perspective |
+|---|---|
+| **I am** | {{role, situation, and experience}} |
+| **Trying to** | {{desired outcome}} |
+| **But** | {{observable barrier}} |
+| **Because** | {{root cause supported by evidence}} |
+| **Which makes me feel** | {{customer emotion and context}} |
+
+| Context and Constraints | Final Problem Statement |
+|---|---|
+| {{conditions surrounding the problem}} | {{concise statement combining the five stems}} |
+
+Keep causes and emotions tied to research. Mark unsupported explanations as assumptions, and keep solution ideas out of the problem frame.
 
 ##### Copy this prompt
 
@@ -2206,6 +2534,31 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 A useful question makes room for ideas without hiding a preferred solution inside the wording.
 
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+###### Session parameters
+
+| | |
+|---|---|
+| **Goals and Objectives** | {{what the session should accomplish}} |
+| **Determine Participants** | {{people and roles to involve}} |
+| **Session Resources Needed** | {{time, space, and materials}} |
+| **Notes** | {{facilitation rules and open questions}} |
+
+###### Method selection
+
+| Generating Ideas | Prioritizing Ideas | Testing |
+|---|---|---|
+| {{chosen methods, such as How Might We or brainstorming}} | {{chosen methods, such as a 2x2 matrix or dot voting}} | {{chosen method, such as a prototype}} |
+
+**How Might We?** {{question grounded in the problem}}
+
+**Solution prioritized by the team:** {{solution and why the team chose it}}
+
+The table condenses the Playbook's method-selection checklist. Prepare and rehearse here; the team generates and prioritizes ideas in the real session.
+
 ##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
@@ -2327,6 +2680,31 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 A useful question makes room for ideas without hiding a preferred solution inside the wording.
 
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+###### Session parameters
+
+| | |
+|---|---|
+| **Goals and Objectives** | {{what the session should accomplish}} |
+| **Determine Participants** | {{people and roles to involve}} |
+| **Session Resources Needed** | {{time, space, and materials}} |
+| **Notes** | {{facilitation rules and open questions}} |
+
+###### Method selection
+
+| Generating Ideas | Prioritizing Ideas | Testing |
+|---|---|---|
+| {{chosen methods, such as How Might We or brainstorming}} | {{chosen methods, such as a 2x2 matrix or dot voting}} | {{chosen method, such as a prototype}} |
+
+**How Might We?** {{question grounded in the problem}}
+
+**Solution prioritized by the team:** {{solution and why the team chose it}}
+
+The table condenses the Playbook's method-selection checklist. Prepare and rehearse here; the team generates and prioritizes ideas in the real session.
+
 ##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
@@ -2444,6 +2822,31 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 Build and justify the agenda yourself. The team generates and prioritizes ideas in the actual session.
 
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+###### Session parameters
+
+| | |
+|---|---|
+| **Goals and Objectives** | {{what the session should accomplish}} |
+| **Determine Participants** | {{people and roles to involve}} |
+| **Session Resources Needed** | {{time, space, and materials}} |
+| **Notes** | {{facilitation rules and open questions}} |
+
+###### Method selection
+
+| Generating Ideas | Prioritizing Ideas | Testing |
+|---|---|---|
+| {{chosen methods, such as How Might We or brainstorming}} | {{chosen methods, such as a 2x2 matrix or dot voting}} | {{chosen method, such as a prototype}} |
+
+**How Might We?** {{question grounded in the problem}}
+
+**Solution prioritized by the team:** {{solution and why the team chose it}}
+
+The table condenses the Playbook's method-selection checklist. Prepare and rehearse here; the team generates and prioritizes ideas in the real session.
+
 ##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
@@ -2559,6 +2962,33 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
 
 Your team's choice is a starting point for a testable hypothesis. It is not evidence that the solution will work.
+
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+For your solution summary, also capture **Benefits:** {{customer and business benefits}}, **Risks:** {{risks you identify}}, and **Value:** {{how customer value supports the business}}.
+
+###### Session parameters
+
+| | |
+|---|---|
+| **Goals and Objectives** | {{what the session should accomplish}} |
+| **Determine Participants** | {{people and roles to involve}} |
+| **Session Resources Needed** | {{time, space, and materials}} |
+| **Notes** | {{facilitation rules and open questions}} |
+
+###### Method selection
+
+| Generating Ideas | Prioritizing Ideas | Testing |
+|---|---|---|
+| {{chosen methods, such as How Might We or brainstorming}} | {{chosen methods, such as a 2x2 matrix or dot voting}} | {{chosen method, such as a prototype}} |
+
+**How Might We?** {{question grounded in the problem}}
+
+**Solution prioritized by the team:** {{solution and why the team chose it}}
+
+The table condenses the Playbook's method-selection checklist. Prepare and rehearse here; the team generates and prioritizes ideas in the real session.
 
 ##### Copy this prompt
 
@@ -2676,6 +3106,26 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
 
 A clear hypothesis is a bet to test. AI cannot supply customer evidence, business figures, or test results.
+
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Problem Statement | Solution Summary |
+|---|---|
+| {{customer problem from your research}} | {{proposed solution}} |
+
+**Solution Benefits:** {{customer and business benefits}}
+
+**Potential Risks:** {{risks and assumptions to investigate}}
+
+###### Solution hypothesis statement
+
+| Customer-focused | Business-focused |
+|---|---|
+| If {{we provide this solution}}, then {{customer benefit}}. | If {{that customer benefit occurs}}, then {{business outcome}}. |
+
+Keep the customer benefit consistent across both hypotheses. A clearly written hypothesis still needs testing with real evidence.
 
 ##### Copy this prompt
 
@@ -2959,6 +3409,20 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 You choose the riskiest assumption and the finish line. Suggested possibilities are prompts for your judgment, not evidence.
 
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Key Assumptions | Visual or detailed text for your experiment |
+|---|---|
+| {{assumptions the solution depends on}} | {{what the customer will see, do, or respond to}} |
+| **Hypothesis Statement** | |
+| If {{test stimulus}}, then {{observable behavior you expect}}. | {{sketch, script, or prototype description}} |
+| **Design Experiment** | |
+| {{method, audience, measure, time window, and decision rule}} | {{details needed to run the test}} |
+
+Choose the assumption and define the pass/fail conditions before running the test. The experiment supplies the evidence; AI does not invent results.
+
 ##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
@@ -3077,6 +3541,20 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 The experiment produces the evidence. You choose the test rules before running it; AI does not invent results.
 
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Key Assumptions | Visual or detailed text for your experiment |
+|---|---|
+| {{assumptions the solution depends on}} | {{what the customer will see, do, or respond to}} |
+| **Hypothesis Statement** | |
+| If {{test stimulus}}, then {{observable behavior you expect}}. | {{sketch, script, or prototype description}} |
+| **Design Experiment** | |
+| {{method, audience, measure, time window, and decision rule}} | {{details needed to run the test}} |
+
+Choose the assumption and define the pass/fail conditions before running the test. The experiment supplies the evidence; AI does not invent results.
+
 ##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
@@ -3187,6 +3665,22 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
 
 A storyboard communicates a hypothesis. Hypothetical scenes and reactions are not evidence that a solution works.
+
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+**Solution Hypothesis Statement:** If {{solution}}, then {{customer benefit}}.
+
+| 1. Beginning: character and context | 2. Everyday experience | 3. Middle: conflict |
+|---|---|---|
+| {{picture or visual description}} | {{picture or visual description}} | {{picture or visual description}} |
+| {{caption}} | {{caption}} | {{caption}} |
+| **4. Solution arrives** | **5. Solution in use** | **6. End: resolution** |
+| {{picture or visual description}} | {{picture or visual description}} | {{picture or visual description}} |
+| {{caption}} | {{caption}} | {{caption}} |
+
+Blank adaptation of the Playbook's illustrated six-panel example. Keep scenes hypothetical until tested; record real customer reactions separately.
 
 ##### Copy this prompt
 
@@ -3304,6 +3798,36 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 A mitigation reduces the chance or impact of a risk. A contingency is the response if it occurs. Ratings and accountable owners stay with your team.
 
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+###### Identify risks
+
+| # | Risk Name | Risk Raised By |
+|---|---|---|
+| 01 | {{specific risk}} | {{team member}} |
+| 02 | {{specific risk}} | {{team member}} |
+| 03 | {{specific risk}} | {{team member}} |
+| 04 | {{specific risk}} | {{team member}} |
+| 05 | {{specific risk}} | {{team member}} |
+| 06 | {{specific risk}} | {{team member}} |
+
+###### Plot level of risk
+
+| Impact Severity / Occurrence Probability | Low probability | High probability |
+|---|---|---|
+| **High severity** | {{risk numbers}} | {{risk numbers}} |
+| **Low severity** | {{risk numbers}} | {{risk numbers}} |
+
+###### Begin risk management
+
+| Risk Name | Mitigation Tactics | Contingency Plans | Point of Contact | Notes |
+|---|---|---|---|---|
+| {{risk}} | {{proactive action}} | {{response if it occurs}} | {{agreed owner}} | {{triggers and open questions}} |
+
+The grid keeps the Playbook's high/low axis direction. Your team judges severity, likelihood, placement, and responses; placeholders are not probability estimates.
+
 ##### Copy this prompt
 
 **Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
@@ -3417,6 +3941,44 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
 
 Rehearsal is preparation, not approval. Leave unsupported figures, commitments, and customer claims visible as gaps.
+
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+###### Core information
+
+| Product Name | Date | Product Manager | Version |
+|---|---|---|---|
+| {{product}} | {{date}} | {{name}} | {{version}} |
+
+###### Summary
+
+| | |
+|---|---|
+| **Problem Statement** | {{customer problem}} |
+| **Solution Summary** | {{proposed solution}} |
+| **Positioning Statement** | {{seven-element positioning statement}} |
+
+| Story #1 | Story #2 |
+|---|---|
+| {{user story or experience}} | {{buyer story or experience}} |
+| **Key Features** | **Risks** |
+| {{main capabilities}} | {{top risks from your assessment}} |
+
+###### Project boundaries
+
+| Business Outcomes | Product Outcomes |
+|---|---|
+| {{business results}} | {{customer progress}} |
+| **Business Success Metrics** | **Product Success Metrics** |
+| {{business measures}} | {{customer behavior measures}} |
+
+**What's Next? - The Ask:** {{decision and resources requested}}
+
+**Introduction Date:** {{proposed date or unresolved}}
+
+Summarize evidence you actually have. Label illustrative stories and unsupported claims; the canvas does not establish funding, dates, or leadership approval.
 
 ##### Copy this prompt
 
@@ -3535,6 +4097,30 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
 
 The roadmap shows customer outcomes and confidence. The release plan describes outputs; dates and team commitments need real agreement.
+
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+**Business Outcomes:** {{business results this roadmap supports}}
+
+###### Roadmap
+
+| NOW | NEXT | LATER |
+|---|---|---|
+| **Product Outcomes to Pursue** | **Product Outcomes to Validate** | **Product Outcome Hypotheses** |
+| {{customer outcomes backed by validation}} | {{outcomes needing validation}} | {{outcome hypotheses needing research}} |
+
+###### Release plan
+
+| NOW | NEXT | LATER |
+|---|---|---|
+| **Outputs to Develop** | **Output Concepts to Validate** | **Assumptions to Research** |
+| {{outputs supporting Roadmap NOW}} | {{concepts needing tests}} | {{assumptions to move LATER to NEXT}} |
+| **Tiny Acts of Discovery** | **Assumptions to Validate** | |
+| {{small tests before release}} | {{assumptions to move NEXT to NOW}} | |
+
+Keep customer outcomes on the roadmap and outputs in the release plan. You choose the horizons from evidence; the canvas does not create dates or team commitments.
 
 ##### Copy this prompt
 
@@ -3660,6 +4246,31 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 Certainty depends on the evidence you actually have. You rate and order the assumptions; AI challenges the reasoning.
 
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| What do we know? | What do we not know? |
+|---|---|
+| {{facts and sources}} | {{unknowns and assumptions}} |
+
+###### Prioritize your assumptions
+
+| Impact / Uncertainty | Low uncertainty | High uncertainty |
+|---|---|---|
+| **High impact** | {{assumptions you place}} | {{assumptions you place}} |
+| **Low impact** | {{assumptions you place}} | {{assumptions you place}} |
+
+**Form Your Hypotheses:** If {{action or condition}}, then {{observable result}}.
+
+###### List your tiny act of discovery
+
+| Tiny Act of Discovery | Measure / Metric to be Collected | Assigned |
+|---|---|---|
+| {{smallest useful action}} | {{signal you will look for}} | {{agreed owner}} |
+
+Less certainty means more uncertainty on this grid. You judge the evidence, rank assumptions, and choose the act; no results or owners are invented.
+
 ##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
@@ -3772,6 +4383,31 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
 
 Choose the smallest useful signal rather than a comprehensive study. An owner and any results must come from real people and action.
+
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| What do we know? | What do we not know? |
+|---|---|
+| {{facts and sources}} | {{unknowns and assumptions}} |
+
+###### Prioritize your assumptions
+
+| Impact / Uncertainty | Low uncertainty | High uncertainty |
+|---|---|---|
+| **High impact** | {{assumptions you place}} | {{assumptions you place}} |
+| **Low impact** | {{assumptions you place}} | {{assumptions you place}} |
+
+**Form Your Hypotheses:** If {{action or condition}}, then {{observable result}}.
+
+###### List your tiny act of discovery
+
+| Tiny Act of Discovery | Measure / Metric to be Collected | Assigned |
+|---|---|---|
+| {{smallest useful action}} | {{signal you will look for}} | {{agreed owner}} |
+
+Less certainty means more uncertainty on this grid. You judge the evidence, rank assumptions, and choose the act; no results or owners are invented.
 
 ##### Copy this prompt
 
@@ -3896,6 +4532,28 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 The group makes the ranking with real evidence and cost input. A rehearsal cannot establish customer value, cost, or team agreement.
 
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+###### Identify outputs
+
+| Output | Customer outcome it supports |
+|---|---|
+| {{candidate output}} | {{customer progress}} |
+| {{candidate output}} | {{customer progress}} |
+
+###### Plot your outputs
+
+| | High Cost | Low Cost |
+|---|---|---|
+| **High Value** | **II:** {{outputs placed by the group}} | **I:** {{outputs placed by the group}} |
+| **Low Value** | **IV:** {{outputs placed by the group}} | **III:** {{outputs placed by the group}} |
+
+**Center-point output:** {{medium-value, medium-cost reference chosen by the group}}
+
+The Playbook puts high cost on the left and low cost on the right. Use relative comparisons; the real session supplies value, cost, and placement judgments.
+
 ##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
@@ -4018,6 +4676,31 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 A rewrite can clarify a claim. It cannot supply the proof behind it.
 
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Problem Statement | Target Audience |
+|---|---|
+| {{problem in the customer's voice}} | {{personas and market segments}} |
+| **Solution Summary** | **Positioning Statement** |
+| {{plain-language solution summary}} | {{your seven-element positioning statement}} |
+
+###### Key messages
+
+| Persona | Key Messages | Proof Points |
+|---|---|---|
+| {{user persona}} | {{benefit-led message}} | {{real proof or evidence still needed}} |
+| {{buyer persona}} | {{benefit-led message}} | {{real proof or evidence still needed}} |
+
+###### Launch goals
+
+| Goal / Objective | Measure / Metric | Target |
+|---|---|---|
+| {{in-market launch result}} | {{how you will measure it}} | {{justified target and timeframe}} |
+
+Draft your own messages and goals. AI can sharpen them, but cannot supply customer proof, baselines, or agreed targets.
+
 ##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
@@ -4137,6 +4820,31 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 Readiness concerns whether the product is ready to ship. Launch goals concern results in market. You choose and justify the targets.
 
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Problem Statement | Target Audience |
+|---|---|
+| {{problem in the customer's voice}} | {{personas and market segments}} |
+| **Solution Summary** | **Positioning Statement** |
+| {{plain-language solution summary}} | {{your seven-element positioning statement}} |
+
+###### Key messages
+
+| Persona | Key Messages | Proof Points |
+|---|---|---|
+| {{user persona}} | {{benefit-led message}} | {{real proof or evidence still needed}} |
+| {{buyer persona}} | {{benefit-led message}} | {{real proof or evidence still needed}} |
+
+###### Launch goals
+
+| Goal / Objective | Measure / Metric | Target |
+|---|---|---|
+| {{in-market launch result}} | {{how you will measure it}} | {{justified target and timeframe}} |
+
+Draft your own messages and goals. AI can sharpen them, but cannot supply customer proof, baselines, or agreed targets.
+
 ##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
@@ -4250,6 +4958,29 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
 
 Set and justify criteria before results arrive. AI cannot supply participants, test findings, approval, or a decision to launch.
+
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+###### Product readiness test plan
+
+| | |
+|---|---|
+| **Who are we testing with?** | {{customer profiles and context}} |
+| **How many customers will test?** | {{total and counts by participant type}} |
+| **How long will the test run?** | {{usage cycles or tasks and duration}} |
+| **Test team roles and responsibilities** | {{agreed people and responsibilities}} |
+
+###### Product readiness goals
+
+| Goal / Objective | Measure / Metric | Target |
+|---|---|---|
+| {{readiness goal}} | {{how it will be measured}} | {{justified pass/fail criterion}} |
+
+**Assumptions & Risks:** {{untested assumptions, risks, and scope limits}}
+
+Choose and justify the criteria before testing. Fill results from real customers; the authorized owner makes the launch decision.
 
 ##### Copy this prompt
 
@@ -4380,6 +5111,28 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 Keep customer behavior separate from the business result that follows. A suggested measure is a candidate to judge, not a number to invent.
 
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+**Business Outcomes:** {{business results from the Outcome Tree}}
+
+**Product Outcome:** {{customer progress to measure}}
+
+###### Product success metrics
+
+| Product Success Metric | Measurement Tool | Baseline Data | Q1 Update | Q2 Update | Q3 Update | Annual Update |
+|---|---|---|---|---|---|---|
+| {{customer behavior}} | {{tool or source}} | {{known baseline or unknown}} | {{actual}} | {{actual}} | {{actual}} | {{actual}} |
+
+###### Product health metrics
+
+| Product Health Metric | Measurement Tool | Baseline Data | Q1 Update | Q2 Update | Q3 Update | Annual Update |
+|---|---|---|---|---|---|---|
+| {{operational health measure}} | {{tool or source}} | {{known baseline or unknown}} | {{actual}} | {{actual}} | {{actual}} | {{actual}} |
+
+Q1, Q2, and Q3 are the Playbook's quarterly updates. Add rows for your chosen metrics. Leave updates empty until you have real measurements.
+
 ##### Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.
@@ -4490,6 +5243,30 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
 
 No new evidence is a reason to leave uncertainty visible. The team decides which outcomes to keep, change, or retire.
+
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+For Section Two, bring your original tree and new evidence. Record **Keep / Revise / Retire:** {{your decision and supporting evidence}} alongside the changed entries.
+
+| Problem Statement | Solution Summary |
+|---|---|
+| {{problem, if already defined}} | {{solution, if already defined}} |
+
+| Business Outcome | Business Success Metrics |
+|---|---|
+| {{business result}} | {{how the business measures progress}} |
+
+| Product Outcome #1 | Product Outcome #2 |
+|---|---|
+| {{customer progress supporting the business outcome}} | {{customer progress supporting the business outcome}} |
+| **Product Success Metrics** | **Product Success Metrics** |
+| {{customer behavior showing progress}} | {{customer behavior showing progress}} |
+
+**Product Health Metrics:** {{operational measures}}
+
+Use the same tree for Sections One and Two. Leave the problem and solution open when not yet defined. On review, change entries only in light of real evidence; add outcome branches as needed.
 
 ##### Copy this prompt
 
@@ -4603,6 +5380,28 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 **Getting critique when you need help?** Say: "Help me reason through this point before critiquing it further. Ask me one question and use an example to explain what good looks like."
 
 The retrospective surfaces the team's reflections. AI can coach preparation and clarify real notes, but cannot create the team's findings.
+
+##### Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+**Retrospective for:** {{work or phase reviewed}}
+
+**Date:** {{session date}}
+
+| Point of Contact | Other participants |
+|---|---|
+| {{name and role}} | {{names and roles}} |
+
+| Wind in Our Sails | Beacons on the Horizon |
+|---|---|
+| {{past events that helped}} | {{future goals}} |
+| **Anchors Holding Us Back** | **Barriers We See Ahead** |
+| {{past obstacles}} | {{future obstacles}} |
+
+**Action Items:** {{actions, agreed owners, and dates from the team}}
+
+Prepare the session first. Fill reflections and agreed actions from the real team discussion, preserving disagreement rather than inventing consensus.
 
 ##### Copy this prompt
 

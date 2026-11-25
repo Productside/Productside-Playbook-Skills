@@ -27,6 +27,8 @@ scenarios:
 
 Create a **Productside-style Process Retrospective artifact** from a structured team reflection session.
 
+[Open the working template](#template)
+
 This is a process skill. The agent helps the PM prepare the session (roster, context, discussion prompts) and document the results after the team meets. The team itself surfaces what went well, what failed, what they are aiming for, and what they are worried about. The agent cannot substitute for that conversation.
 
 This play reviews the **PM process itself** - how the team conducted discovery, framing, validation, and launch - not just what shipped or what engineering delivered. Wind and Anchors items should surface PM-process observations: "Discovery closed before enough customer interviews ran." "Problem statement was not validated with the team before framing began." "The outcome roadmap was never updated after the storyboard changed." These are the items that make a PM-process retrospective distinct from a generic team debrief.
@@ -241,6 +243,28 @@ After completing the documented artifact, offer:
 3. Note whether any Barriers identified here should feed into a risk assessment (psk-risk-assessment) if they are significant enough to warrant formal mitigation and contingency planning.
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+**Retrospective for:** {{work or phase reviewed}}
+
+**Date:** {{session date}}
+
+| Point of Contact | Other participants |
+|---|---|
+| {{name and role}} | {{names and roles}} |
+
+| Wind in Our Sails | Beacons on the Horizon |
+|---|---|
+| {{past events that helped}} | {{future goals}} |
+| **Anchors Holding Us Back** | **Barriers We See Ahead** |
+| {{past obstacles}} | {{future obstacles}} |
+
+**Action Items:** {{actions, agreed owners, and dates from the team}}
+
+Prepare the session first. Fill reflections and agreed actions from the real team discussion, preserving disagreement rather than inventing consensus.
 
 ### When to Use This
 

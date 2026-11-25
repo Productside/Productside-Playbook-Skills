@@ -54,6 +54,23 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 You diagnose the cause from your research. Clear wording cannot turn a guessed cause into a validated problem.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+**Customer:** {{persona or role}}
+
+| Customer Jobs | Gains | Pains |
+|---|---|---|
+| {{what the customer is trying to do}} | {{desired progress}} | {{friction the customer experiences}} |
+
+| Problems: root causes of pains and barriers that block gains | Empathy Interview Quotes |
+|---|---|
+| {{your explanation of the underlying cause}} | {{real quote and its source}} |
+| {{your explanation of the underlying cause}} | {{real quote and its source}} |
+
+The table translates the Playbook's customer circle into labeled fields. You diagnose the causes; mark guesses for validation and leave missing quotes unfilled.
+
 ## Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.

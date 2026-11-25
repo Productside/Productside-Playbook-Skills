@@ -26,6 +26,8 @@ scenarios:
 
 Create a **Productside-style Exploring the Solution Space artifact** for your validated problem.
 
+[Open the working template](#template)
+
 This skill is for the **Discover + Define** phase. It sits between problem framing and solution hypothesis. The PM has a validated problem statement and needs to come up with a few solution hypotheses to test quickly and cheaply before committing to one direction.
 
 This is a **process skill**, not a content-fill skill. It covers session preparation:
@@ -327,6 +329,31 @@ After the session plan is complete, offer the PM up to three next-step options:
 Present these as options, not mandatory steps. The PM decides what comes next.
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+### Session parameters
+
+| | |
+|---|---|
+| **Goals and Objectives** | {{what the session should accomplish}} |
+| **Determine Participants** | {{people and roles to involve}} |
+| **Session Resources Needed** | {{time, space, and materials}} |
+| **Notes** | {{facilitation rules and open questions}} |
+
+### Method selection
+
+| Generating Ideas | Prioritizing Ideas | Testing |
+|---|---|---|
+| {{chosen methods, such as How Might We or brainstorming}} | {{chosen methods, such as a 2x2 matrix or dot voting}} | {{chosen method, such as a prototype}} |
+
+**How Might We?** {{question grounded in the problem}}
+
+**Solution prioritized by the team:** {{solution and why the team chose it}}
+
+The table condenses the Playbook's method-selection checklist. Prepare and rehearse here; the team generates and prioritizes ideas in the real session.
 
 ### When to Use This
 

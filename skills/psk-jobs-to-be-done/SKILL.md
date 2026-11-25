@@ -30,6 +30,8 @@ scenarios:
 
 Create a **Productside-style Jobs-to-Be-Done & Outcomes artifact** for your target market segment.
 
+[Open the working template](#template)
+
 This skill has **two steps** that can happen together or at different times:
 
 **Step One (Discover + Investigate, pre-discovery):** Enumerate job statements and personas. Capture what the customer is trying to get done across functional, emotional, and social dimensions. Name the personas who have each job. This step produces the Job Statements & Personas table.
@@ -405,6 +407,18 @@ After the current step is complete, offer context-appropriate options:
 Present these as options, not as mandatory steps. The user decides what comes next.
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+| Job Statement | Persona | Product Outcome & Context |
+|---|---|---|
+| {{functional job: action verb and object}} | {{customer role}} | {{direction, metric, and context}} |
+| {{emotional job: feel an emotion when something happens}} | {{customer role}} | {{direction, metric, and context}} |
+| {{social job: seen a certain way by someone}} | {{customer role}} | {{direction, metric, and context}} |
+
+Add rows as needed. Keep jobs separate from outcomes and solutions. You can draft jobs now and return to outcomes after customer research.
 
 ### When to Use This
 

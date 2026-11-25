@@ -44,6 +44,30 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 The roadmap shows customer outcomes and confidence. The release plan describes outputs; dates and team commitments need real agreement.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+**Business Outcomes:** {{business results this roadmap supports}}
+
+### Roadmap
+
+| NOW | NEXT | LATER |
+|---|---|---|
+| **Product Outcomes to Pursue** | **Product Outcomes to Validate** | **Product Outcome Hypotheses** |
+| {{customer outcomes backed by validation}} | {{outcomes needing validation}} | {{outcome hypotheses needing research}} |
+
+### Release plan
+
+| NOW | NEXT | LATER |
+|---|---|---|
+| **Outputs to Develop** | **Output Concepts to Validate** | **Assumptions to Research** |
+| {{outputs supporting Roadmap NOW}} | {{concepts needing tests}} | {{assumptions to move LATER to NEXT}} |
+| **Tiny Acts of Discovery** | **Assumptions to Validate** | |
+| {{small tests before release}} | {{assumptions to move NEXT to NOW}} | |
+
+Keep customer outcomes on the roadmap and outputs in the release plan. You choose the horizons from evidence; the canvas does not create dates or team commitments.
+
 ## Copy this prompt
 
 **Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.

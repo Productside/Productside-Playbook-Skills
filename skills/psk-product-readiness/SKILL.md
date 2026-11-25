@@ -25,6 +25,8 @@ scenarios:
 
 Create a **Productside-style Product Readiness artifact** from a structured pre-launch test plan.
 
+[Open the working template](#template)
+
 This skill helps a Product Manager plan and document a beta program that validates the product with real customers before market release. The output is a three-section artifact: a Test Plan (who, how many, how long, and which team roles), a Goals table (objectives, metrics, and numeric targets), and an Assumptions and Risks section (honest documentation of what the test does not cover).
 
 This skill belongs to the **Create phase** and marks a Key Decision Point. The results of the readiness test feed the final Go/No Go decision before launch. The playbook is explicit: **do not be afraid to stop a launch if the product is not ready.** A No Go outcome is a valid and sometimes correct result, not a failure.
@@ -239,6 +241,29 @@ After delivering the artifact, offer three options:
 3. Review the Assumptions and Risks section with stakeholders to confirm alignment on scope limits before the test begins
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+### Product readiness test plan
+
+| | |
+|---|---|
+| **Who are we testing with?** | {{customer profiles and context}} |
+| **How many customers will test?** | {{total and counts by participant type}} |
+| **How long will the test run?** | {{usage cycles or tasks and duration}} |
+| **Test team roles and responsibilities** | {{agreed people and responsibilities}} |
+
+### Product readiness goals
+
+| Goal / Objective | Measure / Metric | Target |
+|---|---|---|
+| {{readiness goal}} | {{how it will be measured}} | {{justified pass/fail criterion}} |
+
+**Assumptions & Risks:** {{untested assumptions, risks, and scope limits}}
+
+Choose and justify the criteria before testing. Fill results from real customers; the authorized owner makes the launch decision.
 
 ### When to Use This
 

@@ -26,6 +26,8 @@ scenarios:
 
 Create a **Productside-style Empathy Interview artifact** for your target customer.
 
+[Open the working template](#template)
+
 This skill is for the **Discover + Investigate** phase. It closes the evidence loop - moving the team from assumptions about customer needs to validated understanding grounded in real conversation.
 
 This is a **process skill**, not a content-fill skill. It spans three phases:
@@ -306,6 +308,30 @@ After the findings are documented, offer the user up to three next-step options:
 Present these as options, not as mandatory steps. The user decides what comes next.
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+### Prepare your questions
+
+| Interview preparation | Your question |
+|---|---|
+| Goals and how success is recognized | {{open-ended question}} |
+| The last time they did the job | {{open-ended question}} |
+| What holds them back | {{open-ended question}} |
+| What they have tried | {{open-ended question}} |
+| What works and what remains difficult | {{open-ended question}} |
+
+### Document your findings
+
+| Jobs-to-Be-Done | Desired Outcomes |
+|---|---|
+| {{jobs from real interview notes}} | {{outcomes from real interview notes}} |
+| **Problems** | **Feels/Appears** |
+| {{problems from real interview notes}} | {{observed or reported feelings and behavior}} |
+
+Prepare your own questions. Fill findings from real interviews only; leave that section blank during simulated practice.
 
 ### When to Use This
 

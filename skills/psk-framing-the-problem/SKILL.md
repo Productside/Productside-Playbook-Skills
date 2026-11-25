@@ -26,6 +26,8 @@ scenarios:
 
 Create a **Productside-style Framing the Problem artifact** that documents a validated problem and produces a clear problem statement.
 
+[Open the working template](#template)
+
 This skill is for the **Discover + Investigate** phase and marks a **Key Decision Point** in the Productside Blueprint. It sits at the intersection of Investigate and Define - the PM is deciding that the problem is validated enough to move forward into solution definition.
 
 This is a synthesis skill. It pulls together findings from earlier discovery work:
@@ -285,6 +287,26 @@ After the artifact is complete, offer the user up to three next-step options:
 Present these as options, not as mandatory steps. The user decides what comes next.
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+### Problem framing
+
+| | Customer perspective |
+|---|---|
+| **I am** | {{role, situation, and experience}} |
+| **Trying to** | {{desired outcome}} |
+| **But** | {{observable barrier}} |
+| **Because** | {{root cause supported by evidence}} |
+| **Which makes me feel** | {{customer emotion and context}} |
+
+| Context and Constraints | Final Problem Statement |
+|---|---|
+| {{conditions surrounding the problem}} | {{concise statement combining the five stems}} |
+
+Keep causes and emotions tied to research. Mark unsupported explanations as assumptions, and keep solution ideas out of the problem frame.
 
 ### When to Use This
 

@@ -25,6 +25,8 @@ scenarios:
 
 Create a **Productside-style Product Outcome Canvas** from the artifacts produced during the Discover + Define phase.
 
+[Open the working template](#template)
+
 This skill is used at the **Go/No Go decision point** before the team enters the Create phase. Leaders use it to approve investment. PMs use it to practice presenting the business case to their sponsors and stakeholders.
 
 The canvas brings together problem framing, solution positioning, customer stories, outcome targets, metrics, risks, and resource asks into a single, cohesive document. It is the artifact that answers the question leadership always asks: "Why should we build this, what will it do for us, and what do you need from us to make it happen?" It is not a summary slide.
@@ -269,6 +271,44 @@ After delivering the artifact, offer three options:
 3. Schedule a structured review session to pressure-test The Ask and the risk picture before presenting
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+### Core information
+
+| Product Name | Date | Product Manager | Version |
+|---|---|---|---|
+| {{product}} | {{date}} | {{name}} | {{version}} |
+
+### Summary
+
+| | |
+|---|---|
+| **Problem Statement** | {{customer problem}} |
+| **Solution Summary** | {{proposed solution}} |
+| **Positioning Statement** | {{seven-element positioning statement}} |
+
+| Story #1 | Story #2 |
+|---|---|
+| {{user story or experience}} | {{buyer story or experience}} |
+| **Key Features** | **Risks** |
+| {{main capabilities}} | {{top risks from your assessment}} |
+
+### Project boundaries
+
+| Business Outcomes | Product Outcomes |
+|---|---|
+| {{business results}} | {{customer progress}} |
+| **Business Success Metrics** | **Product Success Metrics** |
+| {{business measures}} | {{customer behavior measures}} |
+
+**What's Next? - The Ask:** {{decision and resources requested}}
+
+**Introduction Date:** {{proposed date or unresolved}}
+
+Summarize evidence you actually have. Label illustrative stories and unsupported claims; the canvas does not establish funding, dates, or leadership approval.
 
 ### When to Use This
 

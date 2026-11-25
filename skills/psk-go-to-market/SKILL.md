@@ -27,6 +27,8 @@ scenarios:
 
 Create a **Productside-style Go-to-Market Enablement artifact** that prepares internal teams to execute a product launch.
 
+[Open the working template](#template)
+
 This skill helps a Product Manager translate months of discovery and definition work into six clear sections that sales, marketing, customer support, and technical teams can act on without additional interpretation. It is the bridge between what the PM knows and what the rest of the organization needs to know before launch day.
 
 This is a **Create phase** skill (Template 20 of 24). It is downstream of almost everything - it synthesizes the work of the full discovery and definition process into a single, jargon-free communication package. It does not produce anything new; it repackages what is already known into the format that non-PM audiences can use.
@@ -284,6 +286,31 @@ At the end of the artifact, offer the user three options:
 3. Schedule a launch readiness review with all GTM stakeholders to walk through the artifact together and confirm each function knows what they need to execute
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+| Problem Statement | Target Audience |
+|---|---|
+| {{problem in the customer's voice}} | {{personas and market segments}} |
+| **Solution Summary** | **Positioning Statement** |
+| {{plain-language solution summary}} | {{your seven-element positioning statement}} |
+
+### Key messages
+
+| Persona | Key Messages | Proof Points |
+|---|---|---|
+| {{user persona}} | {{benefit-led message}} | {{real proof or evidence still needed}} |
+| {{buyer persona}} | {{benefit-led message}} | {{real proof or evidence still needed}} |
+
+### Launch goals
+
+| Goal / Objective | Measure / Metric | Target |
+|---|---|---|
+| {{in-market launch result}} | {{how you will measure it}} | {{justified target and timeframe}} |
+
+Draft your own messages and goals. AI can sharpen them, but cannot supply customer proof, baselines, or agreed targets.
 
 ### When to Use This
 

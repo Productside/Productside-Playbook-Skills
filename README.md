@@ -16,6 +16,8 @@ A **Play** is an exercise that helps you work through a product question. A **pr
 
 On a prompt page, copy only the text inside the large text box, using its copy button if shown. Leave the title and notes outside the box.
 
+Each page also has a **Your working template** section. Copy its table into your notes or AI chat and replace the `{{placeholders}}` as you work. The full skill includes the same compact canvas with more detailed guidance.
+
 Nothing to install. You do the thinking, and AI pressure-tests it.
 
 Choose **Guided** to complete the work while learning the method step by step, with context-relevant recommendations. Choose **Expert** to bring your context and get the result, asking for guidance on any step when needed. Choose **Discovery** to synthesize missing context and quickly sketch or simulate a walkthrough with assumptions clearly labeled. You can switch modes as you work.

@@ -44,6 +44,28 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 A clear tree expresses your reasoning. It does not establish customer needs, baselines, or agreed targets.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Problem Statement | Solution Summary |
+|---|---|
+| {{problem, if already defined}} | {{solution, if already defined}} |
+
+| Business Outcome | Business Success Metrics |
+|---|---|
+| {{business result}} | {{how the business measures progress}} |
+
+| Product Outcome #1 | Product Outcome #2 |
+|---|---|
+| {{customer progress supporting the business outcome}} | {{customer progress supporting the business outcome}} |
+| **Product Success Metrics** | **Product Success Metrics** |
+| {{customer behavior showing progress}} | {{customer behavior showing progress}} |
+
+**Product Health Metrics:** {{operational measures}}
+
+Use the same tree for Sections One and Two. Leave the problem and solution open when not yet defined. On review, change entries only in light of real evidence; add outcome branches as needed.
+
 ## Copy this prompt
 
 **Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.

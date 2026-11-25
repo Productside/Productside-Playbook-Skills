@@ -63,6 +63,32 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 A complete grid is less useful than relevant evidence. Check sources and keep uncertainty visible.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Market Selection | Total Addressable Market (TAM) |
+|---|---|
+| {{market, customer, and need}} | {{total market range, counting unit, and sources}} |
+
+| Segment | Serviceable Addressable Market (SAM) | Serviceable Obtainable Market (SOM) |
+|---|---|---|
+| **1:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
+| **2:** {{needs, behavior, users, and buyers}} | {{range, counting logic, and sources}} | {{attainable range, timeframe, and basis}} |
+
+### External forces to investigate
+
+| PESTEL force | Relevant finding or question | Source |
+|---|---|---|
+| Political | {{finding or open question}} | {{source}} |
+| Economic | {{finding or open question}} | {{source}} |
+| Social | {{finding or open question}} | {{source}} |
+| Technological | {{finding or open question}} | {{source}} |
+| Environmental | {{finding or open question}} | {{source}} |
+| Legal | {{finding or open question}} | {{source}} |
+
+The PESTEL table is a companion worksheet for the Playbook's AI exercise. Source every sizing input, keep units consistent, and defer SOM for a new product until solutions have been considered.
+
 ## Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.

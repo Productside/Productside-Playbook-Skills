@@ -44,6 +44,29 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 Set and justify criteria before results arrive. AI cannot supply participants, test findings, approval, or a decision to launch.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+### Product readiness test plan
+
+| | |
+|---|---|
+| **Who are we testing with?** | {{customer profiles and context}} |
+| **How many customers will test?** | {{total and counts by participant type}} |
+| **How long will the test run?** | {{usage cycles or tasks and duration}} |
+| **Test team roles and responsibilities** | {{agreed people and responsibilities}} |
+
+### Product readiness goals
+
+| Goal / Objective | Measure / Metric | Target |
+|---|---|---|
+| {{readiness goal}} | {{how it will be measured}} | {{justified pass/fail criterion}} |
+
+**Assumptions & Risks:** {{untested assumptions, risks, and scope limits}}
+
+Choose and justify the criteria before testing. Fill results from real customers; the authorized owner makes the launch decision.
+
 ## Copy this prompt
 
 **Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.

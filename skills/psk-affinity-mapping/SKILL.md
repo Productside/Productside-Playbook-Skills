@@ -25,6 +25,8 @@ scenarios:
 
 Create a **Productside-style Affinity Map** from qualitative customer research.
 
+[Open the working template](#template)
+
 This skill helps a Product Manager synthesize raw observations from empathy interviews, customer feedback, or other research into a working artifact with:
 
 - labeled theme clusters grouping similar observations
@@ -233,6 +235,26 @@ After delivering the completed affinity map, offer three paths:
 3. **Re-run affinity mapping with a different grouping lens** to check whether a different clustering reveals patterns the first pass missed.
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+### Group your observations
+
+| Group 1 | Group 2 |
+|---|---|
+| {{theme and supporting observations}} | {{theme and supporting observations}} |
+| **Group 3** | **Group 4** |
+| {{theme and supporting observations}} | {{theme and supporting observations}} |
+
+| Key insights | |
+|---|---|
+| **1** | {{insight supported by the observations}} |
+| **2** | {{insight supported by the observations}} |
+| **3** | {{insight supported by the observations}} |
+
+Make as many groups as the research needs. You group the observations, name the themes, and draw the insights; AI coaches the method.
 
 ### When to Use This
 

@@ -44,6 +44,28 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 The retrospective surfaces the team's reflections. AI can coach preparation and clarify real notes, but cannot create the team's findings.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+**Retrospective for:** {{work or phase reviewed}}
+
+**Date:** {{session date}}
+
+| Point of Contact | Other participants |
+|---|---|
+| {{name and role}} | {{names and roles}} |
+
+| Wind in Our Sails | Beacons on the Horizon |
+|---|---|
+| {{past events that helped}} | {{future goals}} |
+| **Anchors Holding Us Back** | **Barriers We See Ahead** |
+| {{past obstacles}} | {{future obstacles}} |
+
+**Action Items:** {{actions, agreed owners, and dates from the team}}
+
+Prepare the session first. Fill reflections and agreed actions from the real team discussion, preserving disagreement rather than inventing consensus.
+
 ## Copy this prompt
 
 **Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.

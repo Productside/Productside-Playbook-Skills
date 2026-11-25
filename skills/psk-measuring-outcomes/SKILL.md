@@ -25,6 +25,8 @@ scenarios:
 
 Create a **Productside-style Measuring Outcomes dashboard** from the Product Manager's Outcome Tree and product analytics baseline.
 
+[Open the working template](#template)
+
 This is a **Deliver phase** skill. It runs after launch, when real data begins to flow. The dashboard ties each outcome from psk-outcome-tree to specific metrics, named measurement tools, and a baseline - then tracks quarterly and annual updates against that baseline.
 
 The point is not to list every possible metric. The point is to build a focused, regularly updated signal system that tells the PM and senior leadership whether the product is delivering on what it promised. The playbook says this belongs in front of the CEO.
@@ -245,6 +247,28 @@ After delivering the artifact, offer three options:
 3. Connect this dashboard back to the Outcome Tree - if metrics are consistently off-target by Q2, consider whether the product outcome itself needs to be revised
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+**Business Outcomes:** {{business results from the Outcome Tree}}
+
+**Product Outcome:** {{customer progress to measure}}
+
+### Product success metrics
+
+| Product Success Metric | Measurement Tool | Baseline Data | Q1 Update | Q2 Update | Q3 Update | Annual Update |
+|---|---|---|---|---|---|---|
+| {{customer behavior}} | {{tool or source}} | {{known baseline or unknown}} | {{actual}} | {{actual}} | {{actual}} | {{actual}} |
+
+### Product health metrics
+
+| Product Health Metric | Measurement Tool | Baseline Data | Q1 Update | Q2 Update | Q3 Update | Annual Update |
+|---|---|---|---|---|---|---|
+| {{operational health measure}} | {{tool or source}} | {{known baseline or unknown}} | {{actual}} | {{actual}} | {{actual}} | {{actual}} |
+
+Q1, Q2, and Q3 are the Playbook's quarterly updates. Add rows for your chosen metrics. Leave updates empty until you have real measurements.
 
 **Template 22 of 24 | Phase: Deliver | Type: Component**
 

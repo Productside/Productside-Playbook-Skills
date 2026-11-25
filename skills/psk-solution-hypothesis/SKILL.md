@@ -25,6 +25,8 @@ scenarios:
 
 Create a **Productside-style Solution Hypothesis Statement artifact** that documents a proposed solution, its benefits and risks, and produces two linked If/Then hypothesis statements.
 
+[Open the working template](#template)
+
 This skill is for the **Discover + Define** phase. It sits directly downstream of Framing the Problem and Exploring the Solution Space. The PM has validated a problem and explored possible solutions; now they are expressing their chosen solution as a testable hypothesis.
 
 This is a synthesis and articulation skill. It pulls together findings from:
@@ -271,6 +273,26 @@ After the artifact is complete, offer the user up to three next-step options:
 Present these as options, not as mandatory steps. The user decides what comes next.
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+| Problem Statement | Solution Summary |
+|---|---|
+| {{customer problem from your research}} | {{proposed solution}} |
+
+**Solution Benefits:** {{customer and business benefits}}
+
+**Potential Risks:** {{risks and assumptions to investigate}}
+
+### Solution hypothesis statement
+
+| Customer-focused | Business-focused |
+|---|---|
+| If {{we provide this solution}}, then {{customer benefit}}. | If {{that customer benefit occurs}}, then {{business outcome}}. |
+
+Keep the customer benefit consistent across both hypotheses. A clearly written hypothesis still needs testing with real evidence.
 
 ### When to Use This
 

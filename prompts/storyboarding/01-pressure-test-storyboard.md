@@ -44,6 +44,22 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 A storyboard communicates a hypothesis. Hypothetical scenes and reactions are not evidence that a solution works.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+**Solution Hypothesis Statement:** If {{solution}}, then {{customer benefit}}.
+
+| 1. Beginning: character and context | 2. Everyday experience | 3. Middle: conflict |
+|---|---|---|
+| {{picture or visual description}} | {{picture or visual description}} | {{picture or visual description}} |
+| {{caption}} | {{caption}} | {{caption}} |
+| **4. Solution arrives** | **5. Solution in use** | **6. End: resolution** |
+| {{picture or visual description}} | {{picture or visual description}} | {{picture or visual description}} |
+| {{caption}} | {{caption}} | {{caption}} |
+
+Blank adaptation of the Playbook's illustrated six-panel example. Keep scenes hypothetical until tested; record real customer reactions separately.
+
 ## Copy this prompt
 
 **Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.

@@ -44,6 +44,32 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 You can bring equivalent work from anywhere. Naming a Play does not install it or mean the assistant has its full instructions.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| Your next decision | |
+|---|---|
+| **Product and customer** | {{product and customer role}} |
+| **Decision in front of us** | {{decision}} |
+| **What we know** | {{evidence and sources}} |
+| **What we are assuming** | {{assumptions}} |
+| **Where we are stuck** | {{open question}} |
+| **Next Play** | {{Play you choose}} |
+| **Question it should answer** | {{learning or decision needed}} |
+
+### If you are auditing a decision
+
+| Principle | Holds, at risk, or violated? | Evidence and smallest fix |
+|---|---|---|
+| Outcome Obsessed | {{verdict}} | {{evidence and fix}} |
+| Feedback Driven | {{verdict}} | {{evidence and fix}} |
+| Environment Adaptive | {{verdict}} | {{evidence and fix}} |
+| Dynamic Interactivity | {{verdict}} | {{evidence and fix}} |
+| Ruthlessly Distilled | {{verdict}} | {{evidence and fix}} |
+
+Library-authored worksheet based on the Blueprint and its five principles; the Playbook does not provide a blank navigator canvas. Use only the part you need.
+
 ## Copy this prompt
 
 **Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.

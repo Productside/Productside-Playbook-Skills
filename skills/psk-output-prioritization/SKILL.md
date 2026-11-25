@@ -28,6 +28,8 @@ scenarios:
 
 Create a **Productside-style Output Prioritization artifact** from a collaborative team review of candidate product outputs.
 
+[Open the working template](#template)
+
 This skill helps a Product Manager and their cross-functional team evaluate which features and capabilities to build first, based on relative customer value and relative business cost. The result is a four-quadrant placement for every candidate output, a clear ordering for development sequencing, and a transparent record of the tradeoffs the team made.
 
 The point is not to build everything eventually. The point is to help the team make a defensible, customer-grounded decision about what to address first, what to plan carefully, what to deprioritize, and what to cut.
@@ -276,6 +278,28 @@ After delivering the artifact, offer three options:
 3. Share the classification with stakeholders to surface any Quadrant IV items that carry political weight and document the tradeoff decision explicitly
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+### Identify outputs
+
+| Output | Customer outcome it supports |
+|---|---|
+| {{candidate output}} | {{customer progress}} |
+| {{candidate output}} | {{customer progress}} |
+
+### Plot your outputs
+
+| | High Cost | Low Cost |
+|---|---|---|
+| **High Value** | **II:** {{outputs placed by the group}} | **I:** {{outputs placed by the group}} |
+| **Low Value** | **IV:** {{outputs placed by the group}} | **III:** {{outputs placed by the group}} |
+
+**Center-point output:** {{medium-value, medium-cost reference chosen by the group}}
+
+The Playbook puts high cost on the left and low cost on the right. Use relative comparisons; the real session supplies value, cost, and placement judgments.
 
 Use this scaffold to produce a paste-ready four-quadrant output prioritization artifact in Productside format.
 

@@ -54,6 +54,26 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 You group the notes, name the themes, and draw the conclusions. AI teaches and questions; invented notes stay outside your actual research.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+### Group your observations
+
+| Group 1 | Group 2 |
+|---|---|
+| {{theme and supporting observations}} | {{theme and supporting observations}} |
+| **Group 3** | **Group 4** |
+| {{theme and supporting observations}} | {{theme and supporting observations}} |
+
+| Key insights | |
+|---|---|
+| **1** | {{insight supported by the observations}} |
+| **2** | {{insight supported by the observations}} |
+| **3** | {{insight supported by the observations}} |
+
+Make as many groups as the research needs. You group the observations, name the themes, and draw the insights; AI coaches the method.
+
 ## Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.

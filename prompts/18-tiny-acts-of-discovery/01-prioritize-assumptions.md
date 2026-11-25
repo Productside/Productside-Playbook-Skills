@@ -55,6 +55,31 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 Certainty depends on the evidence you actually have. You rate and order the assumptions; AI challenges the reasoning.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+| What do we know? | What do we not know? |
+|---|---|
+| {{facts and sources}} | {{unknowns and assumptions}} |
+
+### Prioritize your assumptions
+
+| Impact / Uncertainty | Low uncertainty | High uncertainty |
+|---|---|---|
+| **High impact** | {{assumptions you place}} | {{assumptions you place}} |
+| **Low impact** | {{assumptions you place}} | {{assumptions you place}} |
+
+**Form Your Hypotheses:** If {{action or condition}}, then {{observable result}}.
+
+### List your tiny act of discovery
+
+| Tiny Act of Discovery | Measure / Metric to be Collected | Assigned |
+|---|---|---|
+| {{smallest useful action}} | {{signal you will look for}} | {{agreed owner}} |
+
+Less certainty means more uncertainty on this grid. You judge the evidence, rank assumptions, and choose the act; no results or owners are invented.
+
 ## Copy this prompt
 
 **Interaction approach:** The copyable prompt includes library-added Guided, Expert (context dump), and Discovery (spitball) instructions. The underlying Playbook prompt is preserved in the labeled section below.

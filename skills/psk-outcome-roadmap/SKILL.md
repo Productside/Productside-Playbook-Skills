@@ -27,6 +27,8 @@ scenarios:
 
 Create a **Productside-style Outcome-Based Roadmap and Release Plan** from a product team's validated outcomes and prioritized outputs.
 
+[Open the working template](#template)
+
 This skill helps a Product Manager combine two connected layers into one artifact: a roadmap organized around product outcomes (what customers achieve) and a release plan organized around outputs (features, capabilities, and experiments). Both layers are sorted by confidence level into Now, Next, and Later columns.
 
 The artifact is a **living document**. Discovery is never complete. As the team runs Tiny Acts of Discovery and resolves assumptions, items graduate from Later to Next to Now. The roadmap should be revisited at every major discovery or delivery milestone.
@@ -267,6 +269,30 @@ At the end of the artifact, offer three options:
 3. Schedule a review cadence: propose a specific date or milestone trigger for the next roadmap review, so the artifact stays current as assumptions resolve
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+**Business Outcomes:** {{business results this roadmap supports}}
+
+### Roadmap
+
+| NOW | NEXT | LATER |
+|---|---|---|
+| **Product Outcomes to Pursue** | **Product Outcomes to Validate** | **Product Outcome Hypotheses** |
+| {{customer outcomes backed by validation}} | {{outcomes needing validation}} | {{outcome hypotheses needing research}} |
+
+### Release plan
+
+| NOW | NEXT | LATER |
+|---|---|---|
+| **Outputs to Develop** | **Output Concepts to Validate** | **Assumptions to Research** |
+| {{outputs supporting Roadmap NOW}} | {{concepts needing tests}} | {{assumptions to move LATER to NEXT}} |
+| **Tiny Acts of Discovery** | **Assumptions to Validate** | |
+| {{small tests before release}} | {{assumptions to move NEXT to NOW}} | |
+
+Keep customer outcomes on the roadmap and outputs in the release plan. You choose the horizons from evidence; the canvas does not create dates or team commitments.
 
 ### When to Use This
 

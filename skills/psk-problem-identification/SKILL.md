@@ -26,6 +26,8 @@ scenarios:
 
 Create a **Productside-style Problem Identification artifact** from customer research.
 
+[Open the working template](#template)
+
 This skill helps a Product Manager turn customer understanding into a compact working surface:
 
 - customer jobs
@@ -304,6 +306,23 @@ Do not add a notes section at all unless:
 - the artifact is already fully complete
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+**Customer:** {{persona or role}}
+
+| Customer Jobs | Gains | Pains |
+|---|---|---|
+| {{what the customer is trying to do}} | {{desired progress}} | {{friction the customer experiences}} |
+
+| Problems: root causes of pains and barriers that block gains | Empathy Interview Quotes |
+|---|---|
+| {{your explanation of the underlying cause}} | {{real quote and its source}} |
+| {{your explanation of the underlying cause}} | {{real quote and its source}} |
+
+The table translates the Playbook's customer circle into labeled fields. You diagnose the causes; mark guesses for validation and leave missing quotes unfilled.
 
 Use this template to build a **Productside-style Problem Identification artifact** from customer research.
 

@@ -26,6 +26,8 @@ scenarios:
 
 Create a **Productside-style Tiny Acts of Discovery artifact** from a collaborative team session on a product at any stage of development.
 
+[Open the working template](#template)
+
 This skill helps a Product Manager and their team build an ongoing habit of assumption validation. The playbook states explicitly: "This tool can be used in many phases of a product process or lifecycle." Although it is placed in the Create phase, it applies equally in Discover, Define, and after launch.
 
 This is a **process skill**. The agent helps the PM plan and document the exercise. Steps 1 through 4 (what we know, what we don't, prioritizing assumptions, writing hypotheses) happen in the conversation. Step 5 (running the tiny acts with real users, customers, or data) happens in the field. The agent cannot conduct interviews, run surveys, or generate user research findings on the team's behalf.
@@ -292,6 +294,31 @@ At the end of the artifact, offer three options:
 3. Feed confirmed results into the Outcome-Based Roadmap (Template 17): the "Outputs to Develop," "Output Concepts to Validate," and "Assumptions to Validate / Research" sections draw directly from Tiny Acts findings
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+| What do we know? | What do we not know? |
+|---|---|
+| {{facts and sources}} | {{unknowns and assumptions}} |
+
+### Prioritize your assumptions
+
+| Impact / Uncertainty | Low uncertainty | High uncertainty |
+|---|---|---|
+| **High impact** | {{assumptions you place}} | {{assumptions you place}} |
+| **Low impact** | {{assumptions you place}} | {{assumptions you place}} |
+
+**Form Your Hypotheses:** If {{action or condition}}, then {{observable result}}.
+
+### List your tiny act of discovery
+
+| Tiny Act of Discovery | Measure / Metric to be Collected | Assigned |
+|---|---|---|
+| {{smallest useful action}} | {{signal you will look for}} | {{agreed owner}} |
+
+Less certainty means more uncertainty on this grid. You judge the evidence, rank assumptions, and choose the act; no results or owners are invented.
 
 **Product:** [name the product]
 **Customer:** [name the role that uses or buys this product day-to-day - not the PM, not the team]

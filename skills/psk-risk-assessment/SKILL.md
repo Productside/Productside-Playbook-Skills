@@ -25,6 +25,8 @@ scenarios:
 
 Create a **Productside-style Risk Assessment artifact** from a collaborative team review of a product in development.
 
+[Open the working template](#template)
+
 This skill helps a Product Manager and their project manager identify potential threats to a product build or launch, classify those threats by severity and likelihood, and build specific mitigation and contingency plans for the highest-priority risks.
 
 The point is not to list everything that could go wrong. The point is to help the team complete the play with a prioritized, actionable risk plan.
@@ -227,6 +229,36 @@ At the end of the artifact, offer three options:
 3. Share the assessment with stakeholders identified in the Risk Raised By column to validate completeness and confirm Points of Contact
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+### Identify risks
+
+| # | Risk Name | Risk Raised By |
+|---|---|---|
+| 01 | {{specific risk}} | {{team member}} |
+| 02 | {{specific risk}} | {{team member}} |
+| 03 | {{specific risk}} | {{team member}} |
+| 04 | {{specific risk}} | {{team member}} |
+| 05 | {{specific risk}} | {{team member}} |
+| 06 | {{specific risk}} | {{team member}} |
+
+### Plot level of risk
+
+| Impact Severity / Occurrence Probability | Low probability | High probability |
+|---|---|---|
+| **High severity** | {{risk numbers}} | {{risk numbers}} |
+| **Low severity** | {{risk numbers}} | {{risk numbers}} |
+
+### Begin risk management
+
+| Risk Name | Mitigation Tactics | Contingency Plans | Point of Contact | Notes |
+|---|---|---|---|---|
+| {{risk}} | {{proactive action}} | {{response if it occurs}} | {{agreed owner}} | {{triggers and open questions}} |
+
+The grid keeps the Playbook's high/low axis direction. Your team judges severity, likelihood, placement, and responses; placeholders are not probability estimates.
 
 ### When to Use This
 

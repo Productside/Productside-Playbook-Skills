@@ -22,6 +22,8 @@ scenarios:
 
 Run the opening play of the Productside Playbook.
 
+[Open the working template](#template)
+
 Before discovery begins, a PM needs one thing: a clear, shared understanding of the business outcome they are being asked to achieve. This play produces that understanding through a structured guided discussion with a manager, executive sponsor, or product leadership. The agent helps the PM prepare for that conversation and document what emerges from it. The conversation itself is PM-owned.
 
 Use this skill when you need to:
@@ -237,6 +239,31 @@ After the summary is complete, the PM makes an explicit Key Decision Point decis
 The agent can help draft the KDP statement, but the call belongs to the PM.
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+### Discussion
+
+| Question | Notes from the sponsor conversation |
+|---|---|
+| What business goals are we aiming for? | {{goals and open questions}} |
+| Who do we serve, and what are they trying to achieve? | {{customers and desired progress}} |
+| What challenges stand in the way? | {{obstacles and possible responses}} |
+| Which metrics show success, and how are we performing? | {{measures, evidence, and gaps}} |
+
+| Confidence Check-in | Action Items & Takeaways |
+|---|---|
+| {{low to high confidence after the discussion}} | {{actions, owners, and open decisions}} |
+
+**Business Outcome:** {{outcome agreed with the sponsor}}
+
+| Product Outcome | Product Outcome |
+|---|---|
+| {{customer outcome}} | {{customer outcome}} |
+
+Before the real discussion, record questions to ask. Fill agreed outcomes and actions only after the sponsor conversation; rehearsal is not alignment.
 
 ### When to Use This
 

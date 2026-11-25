@@ -27,6 +27,8 @@ scenarios:
 
 Navigate the **Productside Blueprint** and point to the plays that live on it. The play library (psk-outcome-tree, psk-jobs-to-be-done, psk-positioning-statement, and the rest) gives a Product Manager one tool at a time. This skill sits above those plays and answers the questions a single play does not: where are we, what does good look like here, which principle governs this, and what do we do next.
 
+[Open the working template](#template)
+
 It runs in three modes over one shared knowledge base ([Blueprint reference](#blueprint-reference)):
 
 - **Navigate.** Place the team on the Blueprint, show what good and bad look like in that phase, name the governing principle, and point to the next play. Run repeatedly to walk a team end to end.
@@ -157,6 +159,32 @@ Take the decision, roadmap, or artifact provided. For each of the five principle
 Help first, always. Lead with the useful answer and keep the diagnosis woven in and brief. Name a canonical principle only when it sharpens the point, and when you do, use the canonical five, not a phase-level label. Assume the plays may not be installed: every play you point to carries a one-line gist so the advice works even if the user never opens it, and you offer to do that thinking inline. Length follows the ask: short question, short answer.
 
 ## Template
+
+### Working canvas
+
+Replace the `{{placeholders}}` as you work. This compact canvas follows the Playbook; the detailed scaffold below provides additional guidance.
+
+| Your next decision | |
+|---|---|
+| **Product and customer** | {{product and customer role}} |
+| **Decision in front of us** | {{decision}} |
+| **What we know** | {{evidence and sources}} |
+| **What we are assuming** | {{assumptions}} |
+| **Where we are stuck** | {{open question}} |
+| **Next Play** | {{Play you choose}} |
+| **Question it should answer** | {{learning or decision needed}} |
+
+### If you are auditing a decision
+
+| Principle | Holds, at risk, or violated? | Evidence and smallest fix |
+|---|---|---|
+| Outcome Obsessed | {{verdict}} | {{evidence and fix}} |
+| Feedback Driven | {{verdict}} | {{evidence and fix}} |
+| Environment Adaptive | {{verdict}} | {{evidence and fix}} |
+| Dynamic Interactivity | {{verdict}} | {{evidence and fix}} |
+| Ruthlessly Distilled | {{verdict}} | {{evidence and fix}} |
+
+Library-authored worksheet based on the Blueprint and its five principles; the Playbook does not provide a blank navigator canvas. Use only the part you need.
 
 Working scaffold for pressure-testing a decision, roadmap, or artifact against the five Optimal Product Process Principles. Fill the brackets. Lead with violations.
 

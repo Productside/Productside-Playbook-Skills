@@ -43,6 +43,28 @@ Start with **Guided** if you are unsure. Add one of these instructions after the
 
 You know these people. AI can question your reasoning and suggest roles to consider; it cannot establish their influence or feelings.
 
+## Your working template
+
+Copy these fields into your notes, or paste them into your AI chat with the prompt. Replace the `{{placeholders}}` as you work. Fill only the parts relevant to this step.
+
+### Roles and responsibilities
+
+| Name/Role | Department | Why are they a stakeholder? |
+|---|---|---|
+| {{name and role}} | {{department}} | {{stake in the decision}} |
+| {{name and role}} | {{department}} | {{stake in the decision}} |
+
+### Chart your stakeholder
+
+| | Low Interest | High Interest |
+|---|---|---|
+| **High Power** | {{stakeholders}} | {{stakeholders}} |
+| **Low Power** | {{stakeholders}} | {{stakeholders}} |
+
+**Notes:** {{engagement actions, observations, and unknowns}}
+
+Power means influence over this initiative. Add rows for the people involved. You place them using observed interest and influence; AI does not rate real people for you.
+
 ## Copy this prompt
 
 **Source:** Authored for this library, based on the Productside Playbook Play. This is an added coaching prompt, not a prompt supplied by the Playbook.
