@@ -6,7 +6,7 @@ Read [README.md](README.md), [LICENSE](LICENSE), and [AGENTS.md](AGENTS.md) befo
 
 ## Confirm the repository
 
-This is the private primary reader library, `Productside/Productside-Playbook-Skills`, normally checked out at `~/Code/Productside/Productside-Playbook-Skills/`. It uses `psk-` identifiers and one `SKILL.md` per skill folder.
+This is the primary reader library, `Productside/Productside-Playbook-Skills`, public during Productside's test-and-learn sessions and normally checked out at `~/Code/Productside/Productside-Playbook-Skills/`. It uses `psk-` identifiers and one `SKILL.md` per skill folder.
 
 The separate [internal advanced workspace](https://github.com/Productside/productside-playbook-skills-advanced) uses `ps-` identifiers, separate templates/examples, source excerpts, and eval tooling. Adapt selected improvements deliberately; do not import its folder structure, configuration, or authoring machinery into this library. The personal private legacy copy is not the maintained source.
 
@@ -31,4 +31,4 @@ The separate [internal advanced workspace](https://github.com/Productside/produc
 
 Use the [build and verification commands](AGENTS.md#build-and-verify) appropriate to the changes and the [maintenance guide](downloads/MAINTAINING.md). Rebuild generated files from source when content changes. For guidance-only edits, check links, whitespace, and package freshness.
 
-Commit and push only within the user's authorization for the current task. Confirm the branch and remote, preserve private visibility, and report the result. Never launch separate Claude CLI model processes or use shell-profile API keys for evals; follow the linked advanced safeguards in AGENTS.md.
+Commit and push only within the user's authorization for the current task. Confirm the branch, remote, and repository visibility (public during test-and-learn sessions; ask before pushing if that has changed), and report the result. Never launch separate Claude CLI model processes or use shell-profile API keys for evals; follow the linked advanced safeguards in AGENTS.md.

@@ -162,8 +162,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Jobs-to-Be-Done & Outcomes skill](../../skills/psk-jobs-to-be-done/SKILL.md) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.

@@ -1,12 +1,12 @@
 # Working on the primary Playbook library
 
-Read README.md and LICENSE first. This is Productside's primary Playbook library, private for now. Keep this project focused on approachable skills and prompts. Preserve its separate history and `psk-` identifiers. Advanced source work and experiments belong in the internal advanced workspace; promote changes selectively and validate this library independently. Do not change repository visibility without explicit authorization.
+Read README.md and LICENSE first. This is Productside's primary Playbook library, public during Productside's test-and-learn sessions. Keep this project focused on approachable skills and prompts. Preserve its separate history and `psk-` identifiers. Advanced source work and experiments belong in the internal advanced workspace; promote changes selectively and validate this library independently. Do not change repository visibility without explicit authorization.
 
 ## Repository identity and scope
 
 Guidance checked November 25, 2026.
 
-- GitHub: `Productside/Productside-Playbook-Skills`, private, primary reader library.
+- GitHub: `Productside/Productside-Playbook-Skills`, public during test-and-learn sessions, primary reader library.
 - Preferred local folder: `~/Code/Productside/Productside-Playbook-Skills/`.
 - Internal counterpart: [productside-playbook-skills-advanced](https://github.com/Productside/productside-playbook-skills-advanced), with expanded `ps-` skills, source excerpts, and eval tooling.
 - The personal `deanpeters/ps-playbook-skills-legacy` repository is a private legacy copy, not the maintained source or a publishing target.
@@ -80,4 +80,4 @@ For guidance-only edits, check links and whitespace and confirm the generated re
 
 Actual model evals require authorization for that run. Follow the advanced repository's [eval safeguards](https://github.com/Productside/productside-playbook-skills-advanced/blob/main/CLAUDE.md#running-evals); never start a separate Claude CLI session from an agent session or use API keys from a shell profile.
 
-Keep changes focused. Before an authorized push, verify `origin` is the primary Productside repository, confirm its privacy, and push the requested branch without force. Summarize what changed, how it was checked, and any material limits.
+Keep changes focused. Before an authorized push, verify `origin` is the primary Productside repository, confirm its visibility is as expected (public during test-and-learn sessions), and push the requested branch without force. Summarize what changed, how it was checked, and any material limits.

@@ -1,6 +1,6 @@
 # Productside Playbook: coaching prompts
 
-Source snapshot: `aeec8825cfd3fa30`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
+Source snapshot: `35b97dd07e6a6264`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
 
 Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. Full license: playbook-plays.md, License appendix.
 
@@ -183,8 +183,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Blueprint navigator skill](playbook-skills.md#psk-blueprint-advisor--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -329,8 +327,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Outcome & Strategy Discussion skill](playbook-skills.md#psk-outcome-strategy-discussion--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -469,8 +465,6 @@ Keep the work you can defend and record the questions you still need to resolve 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
 [Open the Stakeholder Alignment skill](playbook-skills.md#psk-stakeholder-alignment--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
-
-If GitHub asks you to sign in, use an account with access to this project.
 
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
@@ -611,8 +605,6 @@ Keep the work you can defend and record the questions you still need to resolve 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
 [Open the Outcome Tree, Section One skill](playbook-skills.md#psk-outcome-tree--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
-
-If GitHub asks you to sign in, use an account with access to this project.
 
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
@@ -803,8 +795,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Market Selection & Sizing skill](playbook-skills.md#psk-market-selection-sizing--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -987,8 +977,6 @@ A complete grid is less useful than relevant evidence. Check sources and keep un
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
 [Open the Market Selection & Sizing skill](playbook-skills.md#psk-market-selection-sizing--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
-
-If GitHub asks you to sign in, use an account with access to this project.
 
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
@@ -1175,8 +1163,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Market Selection & Sizing skill](playbook-skills.md#psk-market-selection-sizing--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -1359,8 +1345,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Market Selection & Sizing skill](playbook-skills.md#psk-market-selection-sizing--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -1542,8 +1526,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Jobs-to-Be-Done & Outcomes skill](playbook-skills.md#psk-jobs-to-be-done--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -1719,8 +1701,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Jobs-to-Be-Done & Outcomes skill](playbook-skills.md#psk-jobs-to-be-done--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -1883,8 +1863,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Persona skill](playbook-skills.md#psk-proto-persona--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -2040,8 +2018,6 @@ Save the changes that make this person clearer to your stakeholders. Record any 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
 [Open the Persona skill](playbook-skills.md#psk-proto-persona--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
-
-If GitHub asks you to sign in, use an account with access to this project.
 
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
@@ -2214,8 +2190,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Empathy Interviews skill](playbook-skills.md#psk-empathy-interviews--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -2385,8 +2359,6 @@ When you finish, ask for feedback on your technique. Then conduct the real inter
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
 [Open the Empathy Interviews skill](playbook-skills.md#psk-empathy-interviews--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
-
-If GitHub asks you to sign in, use an account with access to this project.
 
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
@@ -2567,8 +2539,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Affinity Mapping skill](playbook-skills.md#psk-affinity-mapping--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -2739,8 +2709,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Problem Identification skill](playbook-skills.md#psk-problem-identification--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -2884,8 +2852,6 @@ Keep the work you can defend and record the questions you still need to resolve 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
 [Open the Framing the Problem skill](playbook-skills.md#psk-framing-the-problem--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
-
-If GitHub asks you to sign in, use an account with access to this project.
 
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
@@ -3071,8 +3037,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Exploring the Solution Space skill](playbook-skills.md#psk-exploring-solution-space--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -3247,8 +3211,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Exploring the Solution Space skill](playbook-skills.md#psk-exploring-solution-space--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -3420,8 +3382,6 @@ Build and justify the agenda yourself. The team generates and prioritizes ideas 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
 [Open the Exploring the Solution Space skill](playbook-skills.md#psk-exploring-solution-space--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
-
-If GitHub asks you to sign in, use an account with access to this project.
 
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
@@ -3605,8 +3565,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Exploring the Solution Space skill](playbook-skills.md#psk-exploring-solution-space--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -3746,8 +3704,6 @@ Keep the work you can defend and record the questions you still need to resolve 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
 [Open the Solution Hypothesis skill](playbook-skills.md#psk-solution-hypothesis--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
-
-If GitHub asks you to sign in, use an account with access to this project.
 
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
@@ -3931,8 +3887,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Positioning skill](playbook-skills.md#psk-positioning-statement--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -4091,8 +4045,6 @@ You choose the riskiest assumption and the finish line. Suggested possibilities 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
 [Open the Lo-fi Experimentation skill](playbook-skills.md#psk-lofi-experimentation--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
-
-If GitHub asks you to sign in, use an account with access to this project.
 
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
@@ -4256,8 +4208,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Lo-fi Experimentation skill](playbook-skills.md#psk-lofi-experimentation--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -4394,8 +4344,6 @@ Keep the work you can defend and record the questions you still need to resolve 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
 [Open the Storyboarding skill](playbook-skills.md#psk-storyboarding--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
-
-If GitHub asks you to sign in, use an account with access to this project.
 
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
@@ -4545,8 +4493,6 @@ Keep the work you can defend and record the questions you still need to resolve 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
 [Open the Risk Assessment skill](playbook-skills.md#psk-risk-assessment--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
-
-If GitHub asks you to sign in, use an account with access to this project.
 
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
@@ -4706,8 +4652,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Product Outcome Canvas skill](playbook-skills.md#psk-product-outcome-canvas--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -4852,8 +4796,6 @@ Keep the work you can defend and record the questions you still need to resolve 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
 [Open the Outcome-Based Roadmap & Release Plan skill](playbook-skills.md#psk-outcome-roadmap--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
-
-If GitHub asks you to sign in, use an account with access to this project.
 
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
@@ -5027,8 +4969,6 @@ Certainty depends on the evidence you actually have. You rate and order the assu
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
 [Open the Tiny Acts of Discovery skill](playbook-skills.md#psk-tiny-acts-discovery--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
-
-If GitHub asks you to sign in, use an account with access to this project.
 
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
@@ -5204,8 +5144,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Tiny Acts of Discovery skill](playbook-skills.md#psk-tiny-acts-discovery--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -5378,8 +5316,6 @@ Keep the work you can defend and record the questions you still need to resolve 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
 [Open the Output Prioritization skill](playbook-skills.md#psk-output-prioritization--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
-
-If GitHub asks you to sign in, use an account with access to this project.
 
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
@@ -5562,8 +5498,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Go-to-Market Enablement skill](playbook-skills.md#psk-go-to-market--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -5741,8 +5675,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Go-to-Market Enablement skill](playbook-skills.md#psk-go-to-market--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -5884,8 +5816,6 @@ Keep the work you can defend and record the questions you still need to resolve 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
 [Open the Product Readiness Testing skill](playbook-skills.md#psk-product-readiness--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
-
-If GitHub asks you to sign in, use an account with access to this project.
 
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
@@ -6064,8 +5994,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Measuring Outcomes skill](playbook-skills.md#psk-measuring-outcomes--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -6207,8 +6135,6 @@ This page is a prompt: it lasts for one conversation. The Play's **skill** runs 
 
 [Open the Outcome Tree, Section Two skill](playbook-skills.md#psk-outcome-tree--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
-If GitHub asks you to sign in, use an account with access to this project.
-
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
 Instructions checked November 25, 2026.
@@ -6347,8 +6273,6 @@ Keep the work you can defend and record the questions you still need to resolve 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
 [Open the Process Retrospective skill](playbook-skills.md#psk-process-retrospective--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
-
-If GitHub asks you to sign in, use an account with access to this project.
 
 [Choose another prompt](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts/README.md)
 
