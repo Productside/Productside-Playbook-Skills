@@ -129,7 +129,7 @@ The commits are on `main`, beginning with "Lead every entry point with the promp
 - **Mock threads.** We walked the Persona, Positioning, and Solution Hypothesis prompts as three readers: someone arriving from the PDF who has never used GitHub, someone who uses AI chat daily but has never installed a skill, and an expert. We also replayed the original failure path generically: upload a skill, say "let's go," then turn to a review of past work. Five fixes came from this, notably the **Have ready** line.
 - **Structural audit of all 38 prompt pages.** Each has a result line matching the skills index, a Have ready line, a no-draft note exactly where needed, step labels on multi-page Plays, a library-authored note exactly where needed, working explainer links, no "attach" or "Download raw file", and the new mode introduction. All passed.
 - **Bracket comparison for the remaining pages.** Each prompt's [bracket] requests were compared with its Have ready line, which led to two more fixes.
-- **Builds and checks.** Both builds and their checks, all tests, whitespace, every local link, section link, and image path, and a local render of every Mermaid diagram and sketch.
+- **Builds and checks.** Both builds and their checks, all tests, whitespace, every local link, section link, and image path (now `python3 downloads/check_links.py`), and a local render of every Mermaid diagram and sketch.
 
 **Limits.** The mock threads were simulated by reading the live pages, not run in each vendor's tool. Live behavior in ChatGPT, Claude, Copilot, and Gemini still needs a person to try a few Plays. Install steps were checked against vendor guides on December 11, 2026, and will drift.
 
@@ -140,7 +140,8 @@ The commits are on `main`, beginning with "Lead every entry point with the promp
 3. **Recheck the dated install steps** in `downloads/README.md` and `prompts-and-skills.md` as vendor menus change.
 4. **More sketches** where a step depends on where to look, for example a generic "install a skill" sketch per tool, kept generic so it does not go stale.
 5. **Mode descriptions** in other guides can be trimmed further to match the plainer style.
-6. **Later ideas that survived the symptom test:** a skill that fits the Playbook to an organization's own process (for example, mapping a Play onto a stage-gate process), and practice for difficult stakeholder conversations. These belong in a later version or the advanced workspace, not this release.
+6. **Feedback from colleagues' trial runs.** The update was shared with the team, with an ask to run a Play in an incognito window and report friction. Log each report here as a general lesson, with no names, and fix the page it points to before adding anything new.
+7. **Later ideas that survived the symptom test:** a skill that fits the Playbook to an organization's own process (for example, mapping a Play onto a stage-gate process), and practice for difficult stakeholder conversations. These belong in a later version or the advanced workspace, not this release.
 
 ## Working agreements
 

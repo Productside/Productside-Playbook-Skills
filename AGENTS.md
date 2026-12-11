@@ -93,10 +93,11 @@ python3 downloads/build.py
 python3 downloads/build.py --check
 python3 -m unittest discover -s projects -p 'test_*.py'
 python3 -m unittest discover -s downloads -p 'test_*.py'
+python3 downloads/check_links.py
 git diff --check
 ```
 
-For guidance-only edits, check links and whitespace and confirm the generated references and packages are still current; do not rebuild unchanged downloads unnecessarily. Do not add a new test framework for documentation edits. All applicable checks must pass before an authorized commit. Report any skipped or unavailable checks clearly.
+`downloads/check_links.py` confirms that every link, section link, and image path in the guides, prompt pages, and skills resolves; it does not fetch outside web pages. For guidance-only edits, check links and whitespace and confirm the generated references and packages are still current; do not rebuild unchanged downloads unnecessarily. Do not add a new test framework for documentation edits. All applicable checks must pass before an authorized commit. Report any skipped or unavailable checks clearly.
 
 Actual model evals require authorization for that run. Follow the advanced repository's [eval safeguards](https://github.com/Productside/productside-playbook-skills-advanced/blob/main/CLAUDE.md#running-evals); never start a separate Claude CLI session from an agent session or use API keys from a shell profile.
 

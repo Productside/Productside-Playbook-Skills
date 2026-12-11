@@ -63,6 +63,16 @@ Playbook-supplied prompt pages show the slide's instructions verbatim and keep o
 
 When the source deck changes, compare its actual text boxes before deliberately updating the pages and verification manifest together. Preserve source typos unless the source is revised. Never refresh expected hashes merely to make a wording failure pass. Source checks establish fidelity to the recorded deck, not model behavior.
 
+## Check links
+
+After changing any guide, prompt page, or skill, confirm that every link, section link, and image path still resolves:
+
+```bash
+python3 downloads/check_links.py
+```
+
+It covers relative links and full links to this repository's `main` branch, which prompt pages use for files outside the reference kit. It does not fetch outside web pages, so vendor guide links still need an occasional manual check.
+
 ## Keep reader guidance consistent
 
 Readers often arrive on a single prompt page from the Playbook PDF, in any AI tool, without knowing what a prompt or skill is. The writing principles are in [AGENTS.md](../AGENTS.md#write-for-readers-new-to-github-prompts-and-skills). Keep these consistent when you change any of them:
