@@ -135,13 +135,16 @@ The commits are on `main`, beginning with "Lead every entry point with the promp
 
 ## Open items
 
-1. **One-Play downloads as ZIPs.** Most tools install a skill from either `SKILL.md` or a ZIP of its folder, and the install table now says so. Today a single Play is available only as `SKILL.md`; ZIPs exist only for a phase or the full library. A small ZIP per Play would help readers whose tool's upload screen asks for a ZIP. That means extending the download build and its checks.
-2. **Live trials in each tool.** Run a prompt and an uploaded skill in ChatGPT, Claude, Microsoft 365 Copilot, and Gemini with someone new to them, and note where they stall.
-3. **Recheck the dated install steps** in `downloads/README.md` and `prompts-and-skills.md` as vendor menus change.
-4. **More sketches** where a step depends on where to look, for example a generic "install a skill" sketch per tool, kept generic so it does not go stale.
-5. **Mode descriptions** in other guides can be trimmed further to match the plainer style.
-6. **Feedback from colleagues' trial runs.** The update was shared with the team, with an ask to run a Play in an incognito window and report friction. Log each report here as a general lesson, with no names, and fix the page it points to before adding anything new.
-7. **Later ideas that survived the symptom test:** a skill that fits the Playbook to an organization's own process (for example, mapping a Play onto a stage-gate process), and practice for difficult stakeholder conversations. These belong in a later version or the advanced workspace, not this release.
+1. **Make the next test-and-learn session a usability test.** Every change so far was checked by walking the pages, not by watching a newcomer use them. Recruit someone who has never installed a skill, give them three tasks (start from a Playbook PDF link and run one Play; name what they want to leave with; keep the Play as a skill), ask them to think aloud, and do not help. Agree success criteria first, for example: reaches the prompt box within two minutes, copies the right box the first time, and states a goal in the first message.
+2. **Check the Playbook PDF's links once.** Readers arrive through links printed in the PDF. Compare each one with the Project: it should land on the Play's prompt page, not a skill or the front door, and the path must exist. Then keep those paths stable, per [AGENTS.md](AGENTS.md#preserve-the-reader-experience).
+3. **Feedback from colleagues' trial runs.** The update was shared with the team, with an ask to run a Play in an incognito window and report friction. Ask three questions so the answers can be acted on: Where did you first hesitate? What did you think a word or button meant? Did you end up with what the page promised? Log each answer here as a general lesson, with no names, and fix the page it points to before adding anything new.
+4. **Live trials in each tool.** Run a prompt and an uploaded skill in ChatGPT, Claude, Microsoft 365 Copilot, and Gemini with someone new to them, and note where they stall.
+5. **Recheck the dated install steps every quarter** in `downloads/README.md` and `prompts-and-skills.md`, and update the "checked" dates. Vendor menus change often.
+6. **One-Play downloads as ZIPs.** Most tools install a skill from either `SKILL.md` or a ZIP of its folder, and the install table now says so. Today a single Play is available only as `SKILL.md`; ZIPs exist only for a phase or the full library. A small ZIP per Play would help readers whose tool's upload screen asks for a ZIP. That means extending the download build and its checks.
+7. **More sketches** where a step depends on where to look, for example a generic "install a skill" sketch per tool, kept generic so it does not go stale.
+8. **Mode descriptions** in other guides can be trimmed further to match the plainer style.
+9. **Fix the shared Content Guard template.** Its credential pattern reports every `psk-` skill name as a key. This Project's copy anchors the pattern; the template in productside-launchkit and the copies in other Projects still have the unanchored version, which would fail on any file containing `psk-` or a similar word.
+10. **Later ideas that survived the symptom test:** a skill that fits the Playbook to an organization's own process (for example, mapping a Play onto a stage-gate process), and practice for difficult stakeholder conversations. These belong in a later version or the advanced workspace, not this release.
 
 ## Working agreements
 
