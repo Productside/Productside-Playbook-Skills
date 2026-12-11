@@ -34,11 +34,11 @@ flowchart TD
     class P,S route
 ```
 
-On a Mac, double-click a ZIP to unpack it. On Windows, right-click it and choose **Extract All**. An ordinary bundle is a file collection; follow your assistant's separate instructions if you want to install its skills.
+On a Mac, double-click a ZIP to unpack it. On Windows, right-click it and choose **Extract All**. An ordinary bundle is a file collection. Each Play is a `psk-...` folder containing its `SKILL.md`. To upload a skill to one chat or install it in your AI tool, follow the [steps for your tool](../README.md#choose-the-route-that-fits-your-tool).
 
 ## Use the files available today
 
-### Claude or another AI chat
+### Any AI chat
 
 For the fastest route, [choose a prompt](../../prompts/README.md) and paste its copyable text into your chat. For a fuller walkthrough, [choose a skill](../../skills/README.md) and upload its `SKILL.md` to your chat or paste its text. Ask the assistant to use its embedded template.
 

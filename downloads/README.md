@@ -14,7 +14,7 @@ For a Claude plugin, keep the ZIP closed: Claude's upload option takes the ZIP i
 
 ## Try a Play in about five minutes
 
-1. [Choose a task](../prompts/README.md), such as preparing interviews or checking your positioning.
+1. Decide what you want to leave with, then [choose a prompt](../prompts/README.md) for that Play, such as preparing interviews or checking your positioning.
 2. Open its first prompt and copy everything in the text box into a new AI chat.
 3. Replace bracketed placeholders with your context. Choose **Guided** if you want to learn the process step by step.
 4. Answer the first question. If you do not have enough context yet, ask for **Discovery** to get a provisional sketch with assumptions labeled.
@@ -23,17 +23,30 @@ Review what the assistant suggests and record what you decide to keep. You do th
 
 ## Choose the route that fits your tool
 
-| I use... | Start here | What to expect |
-|---|---|---|
-| Claude in a browser or the Claude desktop app | [Prompts](../prompts/README.md) or [Claude Project](../projects/README.md#claude-project) | Paste a prompt or add the reference kit to a Project. See [Claude plugins](plugins/README.md) for installable package ZIPs. |
-| ChatGPT | [ChatGPT Project setup](../projects/README.md#chatgpt-project) | Add three source files and paste the compact Project instructions. For a single task, use a prompt instead. |
-| Microsoft 365 Copilot | [Notebook or Agent setup](../projects/README.md#microsoft-365-copilot-notebook) | Add reference documents and instructions; the guide covers plain-text copies for Agent uploads. |
-| Gemini Skills, formerly Gems | [Gemini setup](../projects/README.md#gemini-skills-formerly-gems) | Create a library skill manually with the reference documents, or upload a single Play's SKILL.md. |
-| Cursor | [Skill files and Cursor steps](bundles/README.md#cursor) | Start with a prompt in Agent chat, or add a chosen skill folder to your project. |
-| Claude Code or another assistant that supports skill folders | [Skills library](../skills/README.md) | Use the complete `psk-...` folder and follow your tool's installation instructions. |
-| Another AI chat | [Prompts](../prompts/README.md) | Copy a prompt. If your tool accepts file uploads, you can also upload a Play's `SKILL.md`. |
+Every tool can run a prompt: copy it into a new chat. To use a skill, you can **upload it to one chat**, which lasts for that conversation, or **install it in your AI tool**, which makes it available in every conversation. New to this? Read [Prompts and skills, explained](../prompts-and-skills.md) first.
 
-ChatGPT Projects share uploaded sources and instructions across their chats. See [OpenAI's Projects guide](https://learn.chatgpt.com/docs/projects). Cursor's skill-folder route is documented in [Cursor's Agent Skills guide](https://cursor.com/docs/skills). Plugin support and upload options depend on the target app; see [Claude's plugin guide](https://support.claude.com/en/articles/13837440-use-plugins-in-claude).
+```mermaid
+flowchart LR
+    F["Get the skill:<br/>SKILL.md or a bundle"] --> U["Upload to one chat"]
+    F --> I["Install in your AI tool"]
+    U --> One["This conversation"]
+    I --> Every["Every conversation"]
+```
+
+**Getting the files.** For one Play, open it from the [skills list](../skills/README.md#choose-a-play) and use the download button to save `SKILL.md`. For several Plays, download the [full bundle ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/bundles/psk-bundle-full-library.zip) and unpack it: each Play is a `psk-...` folder containing its `SKILL.md`. Keep the file and folder names as they are; some tools look for the exact name `SKILL.md`.
+
+| Your AI tool | Upload to one chat | Install for every chat |
+|---|---|---|
+| **ChatGPT** | Use the **+** next to the message box and add `SKILL.md`. | ChatGPT accepts a skill as a folder containing `SKILL.md`. Unpack a bundle and upload the Play's `psk-...` folder using the upload option in ChatGPT's skills area. Work and school workspaces may limit this. [OpenAI's skills guide](https://learn.chatgpt.com/docs/build-skills) |
+| **Claude** | Use the **+** next to the message box and add `SKILL.md`. | Claude installs skills from a ZIP. Use a [Claude plugin ZIP](plugins/README.md), all Plays or one phase, and follow its steps. Code execution and file creation must be turned on in Claude's settings. [Claude's skills guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude) |
+| **Microsoft 365 Copilot** | Use the add-a-file option in Copilot Chat and add `SKILL.md`. | In Copilot Chat, open **Agents**, choose **Upload skill** from the **Add** menu, select `SKILL.md`, review its name and description, and save. Requires a Microsoft 365 Copilot license; your organization may restrict skills. [Microsoft's skills guide](https://support.microsoft.com/en-us/microsoft-365-copilot/create-edit-skills-copilot) |
+| **Gemini** | Use the **+** next to the message box and add `SKILL.md`. | On Gemini's **Skills** page, create a skill by uploading `SKILL.md` or the Play's `psk-...` folder. Uploading is available in the Gemini web app and Mac app. [Google's skills guide](https://support.google.com/gemini?p=pn_skills) |
+| **Cursor** | Start with a prompt in Agent chat. | Add the Play's `psk-...` folder to your project's skills folder. [Bundle steps for Cursor](bundles/README.md#cursor) and [Cursor's skills guide](https://cursor.com/docs/skills) |
+| **Another AI tool** | If it accepts file uploads, add `SKILL.md`. Otherwise, copy a prompt. | Follow your tool's own instructions for skill folders, or use a prompt. |
+
+For a shared setup that several people use, such as a Claude or ChatGPT Project, a Microsoft 365 Copilot Notebook or Agent, or a Gemini skill with reference files, use the [shared reference kit](../projects/README.md).
+
+Steps checked December 11, 2026. These tools change their menus often. If a step does not match your screen, look for the same action under a similar name, or follow the linked guide.
 
 ## How the downloads are organized
 

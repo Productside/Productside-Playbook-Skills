@@ -59,7 +59,8 @@ Package version: {VERSION}.
 
 """
     if kind == "bundle":
-        text += "Open the prompts folder, choose a task, and open a prompt document. Copy the whole text box into your AI chat. For a full Play, open the skills folder, choose a Play, and attach its SKILL.md document to your chat. That document includes its template and examples.\n\n"
+        text += "Start with a prompt: open the prompts folder, choose a task, and open a prompt document. Copy the whole text box into a new chat in your AI tool. A prompt lasts for one conversation.\n\n"
+        text += f"When you want a Play available again, use its skill. In the skills folder, each Play is a psk- folder containing one SKILL.md document with its method, template, and examples. Upload SKILL.md to one chat, or install the folder in your AI tool so it is available in every chat. [Steps for your tool]({REPOSITORY}/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool).\n\n"
     else:
         text += "After installation, find the included skills in your assistant. Ask for a skill by its psk- identifier, or select it from the available skills list.\n\n"
     text += f"> Use {first} for [my product and customer]. Start in Guided mode and ask one question at a time.\n\n"
