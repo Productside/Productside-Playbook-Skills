@@ -1,6 +1,10 @@
 # Copy and paste prompts
 
-Choose a task below, open its first prompt, and copy the text inside the box into your AI chat. Replace bracketed placeholders, such as [your product], with your own context. Nothing to install, and no GitHub experience needed.
+Choose a task below, open its first prompt, and copy the text inside the box into a new chat in your AI tool. Replace bracketed placeholders, such as [your product], with your own context. Nothing to install, and no GitHub experience needed.
+
+**A prompt is the place to start with any Play.** It lasts for one conversation. A skill runs the same Play and can be installed so it is available in every chat. [Prompts and skills, explained](../prompts-and-skills.md) covers when to use each.
+
+Before you paste, decide what you want to leave with, such as a stakeholder map or a first persona, and say so in your first message.
 
 On the prompt page, look for the large text box. Use its copy button if shown, or select and copy the text inside it. Leave the title, notes, and file information outside the box. You can then return to this page with your browser's Back button.
 
@@ -27,13 +31,19 @@ flowchart TD
 
 ## Choose your mode
 
-- **Guided:** missed a step in training, got distracted, or need a refresher? Complete the work and learn the method one step at a time. The assistant coaches you with context-relevant best-guess recommendations for you to consider, adjust, or reject.
-- **Expert:** know the approach already? Bring a context dump, draft, or artifacts and ask for the result. The assistant uses what you supplied and asks only about consequential gaps. Ask for guidance on any step without restarting the whole walkthrough.
-- **Discovery:** do not have all the context, or need only an early sketch? The assistant synthesizes missing context provisionally and quickly sketches the outcomes you seek. It may guide you just enough to simulate a useful walkthrough, with assumptions labeled and listed for validation.
+```mermaid
+flowchart LR
+    G["Guided<br/>One question at a time"] --> E["Expert<br/>Bring your notes or draft"]
+    G --> D["Discovery<br/>Quick sketch, assumptions labeled"]
+```
 
-All modes reuse context already supplied and finish with a visible summary and the decision left with you. You can switch modes at any point. The Blueprint navigator helps first without a mandatory intake.
+- **Guided:** work through the Play step by step. The assistant explains each step and suggests answers you can accept, change, or reject. A good place to start, and a quick refresher if it has been a while since training.
+- **Expert:** bring your notes, draft, or materials and ask for the result. The assistant uses what you supplied and asks only about important gaps. Ask for help on any step without restarting.
+- **Discovery:** get an early sketch when you do not have all the context. The assistant fills gaps with labeled assumptions for you to check.
 
-Copy only the prompt in the text box. The box contains no added coaching preamble. Mode tips and working templates are optional library additions outside the box; add them separately when you want them.
+Each prompt page has a **Choose how to work** section with a line to paste for each mode. Switch at any time; switching changes how you get to the result, not the result itself. Every mode ends with a summary, and the decisions stay with you.
+
+Copy only the prompt in the text box. Mode lines and working templates are optional library additions outside the box; add them after the prompt when you want them.
 
 ## Prompts supplied by the Playbook
 

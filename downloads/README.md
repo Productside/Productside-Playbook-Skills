@@ -31,7 +31,7 @@ Review what the assistant suggests and record what you decide to keep. You do th
 | Gemini Skills, formerly Gems | [Gemini setup](../projects/README.md#gemini-skills-formerly-gems) | Create a library skill manually with the reference documents, or upload a single Play's SKILL.md. |
 | Cursor | [Skill files and Cursor steps](bundles/README.md#cursor) | Start with a prompt in Agent chat, or add a chosen skill folder to your project. |
 | Claude Code or another assistant that supports skill folders | [Skills library](../skills/README.md) | Use the complete `psk-...` folder and follow your tool's installation instructions. |
-| Another AI chat | [Prompts](../prompts/README.md) | Copy a prompt. If your tool accepts Markdown attachments, you can also give it a Play's `SKILL.md`. |
+| Another AI chat | [Prompts](../prompts/README.md) | Copy a prompt. If your tool accepts file uploads, you can also upload a Play's `SKILL.md`. |
 
 ChatGPT Projects share uploaded sources and instructions across their chats. See [OpenAI's Projects guide](https://learn.chatgpt.com/docs/projects). Cursor's skill-folder route is documented in [Cursor's Agent Skills guide](https://cursor.com/docs/skills). Plugin support and upload options depend on the target app; see [Claude's plugin guide](https://support.claude.com/en/articles/13837440-use-plugins-in-claude).
 
@@ -64,9 +64,11 @@ You can switch modes during the conversation. A simulation is not customer resea
 
 ## Need a hand?
 
-If the assistant cannot find a skill by name, [open its SKILL.md](../skills/README.md), attach it or paste its contents, and ask:
+If the assistant cannot find a skill by name, [get its SKILL.md](../skills/README.md#get-a-skill-and-use-it) and upload it to the chat, or paste its contents, and ask:
 
-> Use the attached Play to help with [my product and customer]. Start in Guided mode. Ask one question at a time and help me record the result in the embedded template.
+> Use this Play with me. My goal is [what I want to leave with]. Start in Guided mode. Ask one question at a time and help me record the result in the embedded template.
+
+New to prompts and skills? [Prompts and skills, explained](../prompts-and-skills.md) covers the difference and how to get the right file.
 
 For a ChatGPT Project, follow the three-file setup rather than trying to install a Claude plugin there. Before sharing a Project, check what its participants can access.
 

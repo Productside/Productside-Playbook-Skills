@@ -106,7 +106,7 @@ For the complete library, create a skill manually rather than uploading the thre
 1. In Gemini, open **Customize → Skills → Create → Create manually**.
 2. Name it **Productside Playbook** and describe when to use this coaching library.
 3. Paste the compact instructions into **Instructions**.
-4. Use **Add** to attach the three reference documents while creating the skill, then select **Create**.
+4. Use **Add** to upload the three reference documents while creating the skill, then select **Create**.
 5. Ask Gemini to use that skill and try the request below.
 
 Alternatively, upload one Play's actual `SKILL.md` from the [skills library](../skills/README.md) using **Create → Upload**. A file/folder upload needs a root `SKILL.md`; the three compiled references alone are not that package. Google documents both routes in [Create and manage skills](https://support.google.com/gemini/answer/17094296?hl=en).

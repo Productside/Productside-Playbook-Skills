@@ -1,34 +1,46 @@
 # Productside Playbook skills and prompts
 
-Practical help for product discovery, strategy, planning, and learning, based on the Productside Playbook.
+Practical help for product discovery, strategy, planning, and learning, based on the Productside Playbook. Works with ChatGPT, Claude, Microsoft 365 Copilot, Gemini, and other AI chat tools.
 
-**This is Productside's primary Playbook library.** Access is private for now. If GitHub asks you to sign in, use an account with access through Productside. Nothing to install to try a prompt.
+**This is Productside's primary Playbook library.** Access is private for now. If GitHub asks you to sign in, use an account with access through Productside. You can use everything here from your browser; you do not need GitHub experience.
 
-You can use this library from your browser. You do not need to write code, use Terminal, or learn GitHub first. Start with one task and one AI conversation.
+## Came from the Playbook? Start with the prompt
 
-A **Play** is an exercise that helps you work through a product question. A **prompt** is text you copy into your AI chat. A **skill** gives the assistant a Play's full method and template.
+The prompt page you were linked to is all you need. You can stop when your Playbook template is filled in.
 
-## Start with a prompt
+```mermaid
+flowchart LR
+    O["Open your Play's<br/>prompt page"] --> C["Copy the text<br/>in the box"]
+    C --> P["Paste it into a<br/>new AI chat"]
+    P --> F["Fill in the [brackets]<br/>and answer the questions"]
+    F --> T["Record the result in<br/>your Playbook template"]
+```
 
-1. [Choose a task](prompts/README.md), such as preparing customer interviews or checking a positioning statement.
-2. Open a prompt and copy the text inside the box into your AI chat.
-3. Bring your context, answer the questions, and keep the work you agree with.
-
-Playbook-supplied prompt pages reproduce the PowerPoint instructions and prompt verbatim. Copy only the text inside the large prompt box, using its copy button if shown. Optional tips and working templates are clearly labeled library additions outside the box. Added coaching prompts are labeled library-authored.
-
-Each page also has a **Your working template** section. Copy its Markdown block into your AI chat after the prompt when you want the result in that layout. It uses `{{placeholders}}` and matches the skill’s single **Output Template** section.
+1. Decide what you want to leave with, such as a stakeholder map or a first persona.
+2. [Choose a prompt](prompts/README.md) for your Play and copy the text inside its box.
+3. Paste it into a new chat in your AI tool, replace anything in [brackets] with your context, and send it.
+4. Answer one question at a time. The assistant starts in **Guided** mode and suggests answers you can accept or change.
+5. Record what you decide to keep in your Playbook template.
 
 Nothing to install. You do the thinking, and AI pressure-tests it.
 
-Choose **Guided** to complete the work while learning the method step by step, with context-relevant recommendations. Choose **Expert** to bring your context and get the result, asking for guidance on any step when needed. Choose **Discovery** to synthesize missing context and quickly sketch or simulate a walkthrough with assumptions clearly labeled. You can switch modes as you work.
+## Prompts and skills
+
+A **Play** is an exercise from the Playbook that produces a specific result. A **prompt** is text you copy into a chat; it lasts for that conversation. A **skill** is a file of instructions your assistant reads; you can upload it to one chat, or install it so the Play is available in every chat.
+
+| | Prompt | Skill |
+|---|---|---|
+| **Lasts** | One conversation | One conversation if uploaded; every conversation if installed |
+| **Setup** | None | A minute to upload; a few minutes to install |
+| **Use it when** | You are running a Play, especially for the first time | You want a Play available again without copying |
+
+Try the prompt first. Move to the skill once you know the Play and want it on hand. [Prompts and skills, explained](prompts-and-skills.md) covers the difference, how to get the right file, and how to upload or install a skill.
 
 ## Use a skill
 
-[Browse the 25 skills](skills/README.md) for guided help across all 24 Playbook Plays. Each Play is one `SKILL.md` file containing its instructions, working template, examples, and quality checks.
+[Browse the 25 skills](skills/README.md) for all 24 Playbook Plays. Each one names what the Play produces and links to its prompt so you can try that first. Each skill is a single `SKILL.md` file containing the Play's method, working template, examples, and quality checks.
 
-To try one, open its link, then use **Download raw file** (the down-arrow button near the file). `SKILL.md` is a text document; you do not need to edit it. Attach the downloaded file to your AI chat, then ask:
-
-> Help me apply this Play to [my product and customer]. Walk me through it one question at a time.
+To install a skill in your AI tool, follow the [steps for your tool](downloads/README.md#choose-the-route-that-fits-your-tool). To try one in a single chat first, see [uploading a skill to a chat](prompts-and-skills.md#upload-it-to-a-chat-short-term).
 
 ## Use the library in a project, notebook, or assistant
 
@@ -44,19 +56,19 @@ To try one, open its link, then use **Download raw file** (the down-arrow button
 flowchart TD
     Q["How would you like to work?"]
     Q --> P["Copy a prompt<br/>Nothing to install"]
-    Q --> S["Use a skill folder<br/>Follow your agent's setup"]
-    Q --> L["Install a Claude plugin<br/>Add a collection of skills"]
+    Q --> U["Upload a skill<br/>to one chat"]
+    Q --> I["Install skills<br/>in your AI tool"]
     Q --> R["Use the shared reference kit<br/>Project, Notebook, Agent, or Gemini Skill"]
-    P --> U["Bring context and choose<br/>Guided, Expert, or Discovery"]
-    S --> U
-    L --> U
-    R --> U
+    P --> G["Start in Guided mode<br/>and name your goal"]
+    U --> G
+    I --> G
+    R --> G
 
     classDef route fill:#eef2ff,stroke:#4f46e5,color:#111827
-    class P,S,L,R route
+    class P,U,I,R route
 ```
 
-[Prompts](prompts/README.md) · [Skill folders](skills/README.md) · [Claude plugin ZIPs](downloads/plugins/README.md) · [Project reference kit](projects/README.md)
+[Prompts](prompts/README.md) · [Prompts and skills, explained](prompts-and-skills.md) · [Install steps by tool](downloads/README.md#choose-the-route-that-fits-your-tool) · [Project reference kit](projects/README.md)
 
 ## Share a prompt library with your team
 

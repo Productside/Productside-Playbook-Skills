@@ -40,7 +40,7 @@ On a Mac, double-click a ZIP to unpack it. On Windows, right-click it and choose
 
 ### Claude or another AI chat
 
-For the fastest route, [choose a prompt](../../prompts/README.md) and paste its copyable text into your chat. For a fuller walkthrough, [choose a skill](../../skills/README.md) and supply its `SKILL.md` through a supported attachment or pasted text. Ask the assistant to use its embedded template.
+For the fastest route, [choose a prompt](../../prompts/README.md) and paste its copyable text into your chat. For a fuller walkthrough, [choose a skill](../../skills/README.md) and upload its `SKILL.md` to your chat or paste its text. Ask the assistant to use its embedded template.
 
 If you want to install several skills together in Claude, use a [Claude plugin ZIP](../plugins/README.md) and follow its installation steps.
 

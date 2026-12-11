@@ -37,6 +37,14 @@ interaction: verbatim-playbook
 
 # Pressure-Test Positioning
 
+> **Start here** (library-added)
+>
+> **You'll leave with:** a positioning statement backed by a competitive comparison.
+>
+> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+>
+> New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
+
 ## Playbook instructions
 
 **Source:** Productside Playbook, slide 63. The instructions and prompt below retain the PowerPoint wording. Only line breaks and spacing are adapted for this page.
@@ -128,7 +136,7 @@ These tips are optional additions from this library. They are not PowerPoint ins
 
 ### Choose how to work
 
-Start with **Guided** if you are unsure. Add one of these instructions after the prompt, or send it later to change how the conversation works.
+**Guided** is a good place to start: the assistant takes you one question at a time and suggests answers you can accept or change. Already have notes or a draft? Use **Expert**. Want a quick first sketch? Use **Discovery**. Add the line after the prompt, or send it later. Switching changes how you get to the result, not the result itself.
 
 | Approach | What to say |
 |---|---|
@@ -144,11 +152,11 @@ You supply the first draft and decide which revisions hold up. Check any competi
 
 Record the statement you can defend and the claims you still need to check. Use a separate statement for each additional persona.
 
-### Want help with this whole Play?
+### Want this Play available in every chat?
 
-A skill gives your AI assistant reusable instructions for guiding you through the Productside Playbook's exercise. Open the skill, choose **Download raw file**, and attach it to your chat. The download guide explains other setup options.
+This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Positioning skill](../../skills/psk-positioning-statement/SKILL.md) · [How to download and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md)
+[Open the Positioning skill](../../skills/psk-positioning-statement/SKILL.md) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
