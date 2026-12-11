@@ -6,7 +6,9 @@ Choose a task below, open its first prompt, and copy the text inside the box int
 
 Before you paste, decide what you want to leave with, such as a stakeholder map or a first persona, and say so in your first message.
 
-On the prompt page, look for the large text box. Use its copy button if shown, or select and copy the text inside it. Leave the title, notes, and file information outside the box. You can then return to this page with your browser's Back button.
+On the prompt page, find the gray box under **Copy this Playbook prompt** (or **Copy this library-authored prompt**). Use the copy icon in the box's top-right corner; it copies the whole prompt, even lines cut off at the box's edge. Do not download the prompt page or use the **Raw**, copy, or download buttons at the top of the page: they take the whole page, not just the prompt. Then paste into a new chat. You can return to this page with your browser's Back button.
+
+![On a prompt page, use the copy icon inside the gray prompt box, not the buttons at the top of the page. On a skill page, use the download button.](../images/copy-a-prompt-download-a-skill.svg)
 
 You do the thinking, and AI pressure-tests it. Review its suggestions and record what you decide to keep in your notes or Playbook template. Customer evidence comes from real customers.
 

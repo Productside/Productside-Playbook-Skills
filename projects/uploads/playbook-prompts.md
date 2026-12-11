@@ -1,6 +1,6 @@
 # Productside Playbook: coaching prompts
 
-Source snapshot: `346cf9f405fc6c64`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
+Source snapshot: `aeec8825cfd3fa30`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
 
 Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. Full license: playbook-plays.md, License appendix.
 
@@ -79,7 +79,7 @@ interaction: library-authored
 >
 > **Have ready:** the decision in front of you, what you know, and where you are stuck.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -98,6 +98,8 @@ Identify the decision in front of you and choose a useful Play without turning n
 Bring your immediate decision, what you know, and where you are stuck. Record the next Play and the question it should help you answer.
 
 ##### Copy this library-authored prompt
+
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
 
 ```text
 You are a product coach helping me use the Productside Blueprint to choose what work to do next. I am a product manager. Help me reason about my situation, then recommend a Play I can choose to use.
@@ -123,7 +125,7 @@ Constraints: do not invent customer learning or treat my assumptions as validate
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -230,7 +232,7 @@ interaction: library-authored
 >
 > **Have ready:** your business context and a few draft questions for your sponsor.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -250,6 +252,8 @@ Bring your business context and draft questions. Rehearse, hold the real discuss
 
 ##### Copy this library-authored prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a product coach helping me prepare an Outcome & Strategy discussion with my manager or executive sponsor. I am a product manager. Help me ask better questions and surface what needs agreement. The real conversation is mine to conduct.
 
@@ -268,7 +272,7 @@ Constraints: do not answer for my sponsor, invent targets, fill the agreed-outco
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -371,7 +375,7 @@ interaction: library-authored
 > **Have ready:** a draft list of stakeholders, and where you would place each by interest and influence.
 > No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -390,6 +394,8 @@ Check stakeholder coverage and engagement choices against observed interest and 
 Draft your stakeholder table and placements first. After the critique, record the placements and engagement actions you can justify.
 
 ##### Copy this library-authored prompt
+
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
 
 ```text
 You are a product coach helping me pressure-test a stakeholder map I drafted. I am a product manager. You do not know these people; I do. Question my reasoning rather than assigning people to quadrants for me.
@@ -410,7 +416,7 @@ Constraints: do not invent people, relationships, sentiment, or evidence. Do not
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -511,7 +517,7 @@ interaction: library-authored
 > **Have ready:** your strategy context and a draft of Outcome Tree Section One.
 > No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -530,6 +536,8 @@ Check the causal link between business results, customer progress, and the measu
 Draft Section One first. Bring your strategy context and tree, then record revisions and assumptions you will investigate.
 
 ##### Copy this library-authored prompt
+
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
 
 ```text
 You are a product coach helping me check Section One of my Outcome Tree before discovery. I am a product manager. Critique the connections I drafted; do not write my outcomes or choose my targets.
@@ -550,7 +558,7 @@ Constraints: do not invent baselines, targets, or customer evidence. A number wi
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -677,7 +685,7 @@ interaction: verbatim-playbook
 >
 > **Have ready:** what you know about the market so far. "I don't know yet" is a useful answer.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -721,6 +729,8 @@ Commit your segments with named personas in each, and your sizing with a source 
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a market strategy expert who specializes in analyzing markets. I am a product manager choosing a
 market to analyze. Help me get started and guide me through a market definition by finding information I can review. Always cite your sources, never fabricate information or make assumptions.
@@ -735,7 +745,7 @@ After my answers, attempt to define my market and ask me to confirm if your defi
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -862,7 +872,7 @@ interaction: verbatim-playbook
 >
 > **Have ready:** your notes from step 1. "I don't know yet" is a useful answer.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -906,6 +916,8 @@ Commit your segments with named personas in each, and your sizing with a source 
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 Now guide me through a PESTEL analysis for the market we just defined. Help me develop an analysis using each PESTEL dimension: Political, Economic, Social, Technological, Environmental, Legal.
 
@@ -916,7 +928,7 @@ By the end, you should deliver me a summary of a PESTEL analysis of my market, c
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -1045,7 +1057,7 @@ interaction: verbatim-playbook
 >
 > **Have ready:** your market and PESTEL notes from steps 1 and 2.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -1089,6 +1101,8 @@ Commit your segments with named personas in each, and your sizing with a source 
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 Next, guide me through segmenting my market.
 
@@ -1101,7 +1115,7 @@ Suggest two high-potential segments I can explore for opportunities. High-potent
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -1229,7 +1243,7 @@ interaction: verbatim-playbook
 >
 > **Have ready:** your segments from step 3, and any market figures you have with their sources.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -1273,6 +1287,8 @@ Commit your segments with named personas in each, and your sizing with a source 
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 Suggest research I can do to triangulate a market size by picking three different market sizing approaches (EX: top-down, bottom-up, analogous products, or subject matter experts) to build confidence in our market sizing estimates.
 
@@ -1283,7 +1299,7 @@ If I have an existing product, we can explore the SOM; if I don’t, we’ll ski
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -1411,7 +1427,7 @@ interaction: verbatim-playbook
 > **Have ready:** your segment and persona notes, and a few draft job statements.
 > No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -1447,6 +1463,8 @@ Copy and paste the provided prompt into your Chat-based AI tool. Be sure to scre
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a product expert helping me with a Jobs-to-Be-Done exercise. I am a product manager. I have already drafted job statements for my target persona, and I want you review my work to ensure I have written the statements in the correct format and not confused Jobs-to-Be-Done with Outcomes.
 
@@ -1480,7 +1498,7 @@ It is important to NOT include outcomes and solutions in a job-to-be-done statem
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -1584,7 +1602,7 @@ interaction: verbatim-playbook
 > **Have ready:** your job statements and draft product outcomes.
 > No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -1620,6 +1638,8 @@ Copy and paste the provided prompt into your Chat-based AI tool. Be sure to scre
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a product expert guiding me as I try to understand people operating in my segments. I am a product manager. I have already drafted job statements for some people in my segment, and I want you to review my work to ensure I have written the statements in the correct format and not confused Product Outcome statements with Jobs-to-Be-Done.
 
@@ -1653,7 +1673,7 @@ What Are Good Product Outcomes?
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -1757,7 +1777,7 @@ interaction: verbatim-playbook
 >
 > **Have ready:** your target segment, and what you believe about this customer. Haven't done the earlier Plays? Describe the segment in your own words.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -1789,6 +1809,8 @@ Paste in the information you generated with AI into the Personas & Proto-persona
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a product management expert guiding me through building a proto-persona. I am a product manager. A proto-persona is built from what I assume, not what I have proven, so your job is to structure my beliefs and shape them into a first draft persona profile.
 
@@ -1817,7 +1839,7 @@ Constraints: Do not present any of you suggestions as fact. Keep every field tag
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -1917,7 +1939,7 @@ interaction: verbatim-playbook
 > **Have ready:** your proto-persona and what you learned from customer interviews.
 > No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -1949,6 +1971,8 @@ You’re ready to share your persona with stakeholders!
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a product management expert reviewing a finished, research-based persona I built. I am a product manager. A persona is a communication tool: its job is to help my stakeholders quickly understand and empathize with the people we serve. Evaluate mine against that bar and help me improve it.
 
@@ -1971,7 +1995,7 @@ Constraints: your suggestions may sharpen wording, structure, and emphasis, but 
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -2082,7 +2106,7 @@ interaction: verbatim-playbook
 >
 > **Have ready:** what you want to learn from customers, and who you plan to talk to.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -2118,6 +2142,8 @@ Most chat tools now have a voice mode that talks back. Tap the microphone, wavef
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a product coach and research expert helping guide me through customer interview preparation. I am a product manager preparing for empathy interviews with a real customer.
 
@@ -2132,7 +2158,7 @@ Constraints: do not write my questions for me. But offer some examples of open-e
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -2248,7 +2274,7 @@ interaction: verbatim-playbook
 >
 > **Have ready:** your interview guide from step 1.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -2284,6 +2310,8 @@ Most chat tools now have a voice mode that talks back. Tap the microphone, wavef
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a product coach running an interview-technique drill with me before I talk to a real person. You will play tough interview SITUATIONS so I can practice my reflexes. You will simulate my customer and mimic what they might say.
 
@@ -2300,7 +2328,7 @@ Constraints: These are practice situations, not data, and nothing here goes in m
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -2420,7 +2448,7 @@ interaction: verbatim-playbook
 >
 > **Have ready:** your interview or research notes.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -2456,6 +2484,8 @@ Record your grouped, labeled themes in the template, each one you can explain an
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a patient product coach teaching me how to affinity map. I am a product
 manager and I have never affinity mapped qualitative research before. Guide me
@@ -2485,7 +2515,7 @@ question at a time. Keep me encouraged; this is a skill I am building.
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -2600,7 +2630,7 @@ interaction: verbatim-playbook
 >
 > **Have ready:** your research insights or affinity-map themes.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -2636,6 +2666,8 @@ Record each as [Problem] gets in the way of achieving [Outcome] for [Persona], m
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a product coach helping me turn my research into clear problem statements. I
 am a product manager. Help me format and refine my thinking and separate pains from
@@ -2658,7 +2690,7 @@ hypothesis until my evidence backs it. Keep me in the problem space, not solutio
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -2753,7 +2785,7 @@ interaction: library-authored
 > **Have ready:** your research and a draft five-stem problem frame.
 > No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -2772,6 +2804,8 @@ Examine a customer problem frame for evidence, root causes, and solutions hiding
 Bring your research and draft five-stem frame. Record the revised frame, constraints, and final problem statement you can defend.
 
 ##### Copy this library-authored prompt
+
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
 
 ```text
 You are a product coach helping me pressure-test a problem frame I drafted. I am a product manager. Help me sharpen the customer's problem before I commit to a solution. Critique my wording and ask me to revise it.
@@ -2799,7 +2833,7 @@ Constraints: do not invent root causes, quotes, emotions, or validation. Do not 
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -2922,7 +2956,7 @@ interaction: verbatim-playbook
 >
 > **Have ready:** your problem statement.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -2958,6 +2992,8 @@ Lock in the questions that pass, each still tied to the problem statement. These
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a product coach guiding me as I write How Might We questions to kick of a solution ideation brainstorm. You will make suggestions but encourage me to review and edit your work, not just blindly accept it.
 
@@ -2976,7 +3012,7 @@ Constraints: Do not invent a problem statement I did not give you. A good HMW op
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -3098,7 +3134,7 @@ interaction: verbatim-playbook
 >
 > **Have ready:** your problem statement.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -3134,6 +3170,8 @@ Lock in the questions that pass, each still tied to the problem statement. These
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a product coach guiding me as I write How Might We questions to kick off a solution ideation brainstorm. You will make suggestions but encourage me to review and edit your work, not just blindly accept it.
 
@@ -3152,7 +3190,7 @@ Constraints: Do not invent a problem statement I did not give you. A good HMW op
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -3270,7 +3308,7 @@ interaction: verbatim-playbook
 >
 > **Have ready:** your scoped How Might We questions from step 1.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -3306,6 +3344,8 @@ Lock your method selection and session plan into the template and go facilitate.
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a facilitation coach helping me plan a solution ideation session. I am a product manager with no formal facilitation training, running a session with my technical team. Do not generate solution ideas. Help me design how the session runs.
 
@@ -3322,7 +3362,7 @@ Constraints: do not produce the ideas, that is the team's job in the room. Do no
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -3443,7 +3483,7 @@ interaction: verbatim-playbook
 > **Have ready:** the solution idea your team chose in the ideation session.
 > When the prompt names a template or Play by number, such as Template 06, it means that Play in the Playbook. The [Play list](https://github.com/Productside/Productside-Playbook-Skills/blob/main/skills/README.md#choose-a-play) shows each number and name.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -3479,6 +3519,8 @@ Record the benefits, risks, and customer-to-business value in your own words, re
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a product coach helping me sharpen the case for a solution my team prioritized. I am a product manager. Do not write the benefits, surface the risks, or compose the value story for me. Make me articulate them, then reflect
 back what is thin, missing, or disconnected.
@@ -3502,7 +3544,7 @@ question at a time.
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -3610,7 +3652,7 @@ interaction: library-authored
 > **Have ready:** your problem statement, a solution summary, and draft If/Then hypotheses.
 > No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -3629,6 +3671,8 @@ Test the reasoning from proposed solution to customer benefit to business outcom
 Draft your solution summary, benefits, assumptions, and two hypotheses. Record the revised bet and the uncertainty a test must settle.
 
 ##### Copy this library-authored prompt
+
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
 
 ```text
 You are a product coach helping me pressure-test a solution hypothesis I drafted. I am a product manager. Critique the bet and its reasoning; do not choose a solution or write the hypothesis for me.
@@ -3651,7 +3695,7 @@ Constraints: do not invent customer behavior, business figures, or test results.
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -3768,7 +3812,7 @@ interaction: verbatim-playbook
 > No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
 > When the prompt names a template or Play by number, such as Template 06, it means that Play in the Playbook. The [Play list](https://github.com/Productside/Productside-Playbook-Skills/blob/main/skills/README.md#choose-a-play) shows each number and name.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -3804,6 +3848,8 @@ Record the version you can defend in the template. Rerun the prompt for each oth
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a positioning coach helping me pressure-test a positioning statement I drafted. I am a product manager. Critique my draft against the format and criteria below, then propose rewrites for me to accept, adapt, or reject.
 
@@ -3824,7 +3870,7 @@ Constraints: do not invent a persona, segment, or customer evidence I did not gi
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -3942,7 +3988,7 @@ interaction: verbatim-playbook
 > **Have ready:** your solution hypothesis and the assumptions behind it.
 > When the prompt names a template or Play by number, such as Template 06, it means that Play in the Playbook. The [Play list](https://github.com/Productside/Productside-Playbook-Skills/blob/main/skills/README.md#choose-a-play) shows each number and name.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -3978,6 +4024,8 @@ Lock in your riskiest assumption, the decision it informs, and your win-and-fail
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a product coach helping me find the riskiest assumption under my solution and define what "done" means for a test. I am a product manager. Do not name my assumptions for me, do not pick the riskiest, and do not set my win condition.
 Widen my thinking, then make me decide.
@@ -3998,7 +4046,7 @@ Constraints: do not rank the assumptions for me or declare a winner. Do not inve
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -4105,7 +4153,7 @@ interaction: verbatim-playbook
 >
 > **Have ready:** the riskiest assumption you chose in step 1.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -4141,6 +4189,8 @@ Lock in method, audience, metric, time window, and decision rule, then build onl
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a product expert guiding me as I design the smallest, fastest test for one assumption. I am a product manager. Suggest lean methods, but do not set my metric, my time window, or my decision rule. Keep pushing me toward the least I can build.
 
@@ -4158,7 +4208,7 @@ question at a time.
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -4253,7 +4303,7 @@ interaction: library-authored
 > **Have ready:** a rough six-frame story, or just the customer, the conflict, and the resolution.
 > No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -4272,6 +4322,8 @@ Examine whether a six-frame customer story expresses a hypothesis clearly enough
 Draft your six frames first, or sketch the customer, conflict, and resolution to get started. Record your revised story and plan to test it with real customers.
 
 ##### Copy this library-authored prompt
+
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
 
 ```text
 You are a product coach helping me pressure-test a customer storyboard. I am a product manager. Help me see where the story is unclear or where my solution hypothesis is doing too much work. Do not write the customer's story for me.
@@ -4295,7 +4347,7 @@ Constraints: do not invent customer reactions or present the storyboard as proof
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -4390,7 +4442,7 @@ interaction: library-authored
 > **Have ready:** a brainstormed list of risks and your draft responses.
 > No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -4409,6 +4461,8 @@ Challenge the breadth, evidence, and responses in a team risk assessment while l
 Bring brainstormed risks and draft responses. Record the team's revisions, named owners, and unresolved judgments after the critique.
 
 ##### Copy this library-authored prompt
+
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
 
 ```text
 You are a product coach helping me pressure-test a risk assessment my team drafted. I am a product manager. Help us notice gaps and question our judgments. Do not rate, plot, or prioritize our risks for us.
@@ -4430,7 +4484,7 @@ Constraints: do not invent probabilities, business impacts, agreement, or owners
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -4539,7 +4593,7 @@ interaction: library-authored
 > **Have ready:** your work from the earlier Plays, assembled into a draft canvas.
 > No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -4558,6 +4612,8 @@ Check whether a concise investment case faithfully summarizes discovery and make
 Assemble the canvas from your actual work first. After the review, record corrections, open gaps, and the decision you will request from leadership.
 
 ##### Copy this library-authored prompt
+
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
 
 ```text
 You are a product coach helping me review a Product Outcome Canvas before a Go/No Go discussion with leadership. I am a product manager. Pressure-test my case and help me prepare for questions; do not create a persuasive story unsupported by our work.
@@ -4580,7 +4636,7 @@ Constraints: do not invent numbers, customer proof, resource commitments, or lea
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -4700,7 +4756,7 @@ interaction: library-authored
 > **Have ready:** a draft roadmap and release plan, and the evidence behind them.
 > No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -4719,6 +4775,8 @@ Check whether confidence horizons, customer outcomes, outputs, and ongoing disco
 Bring your draft roadmap and release plan with the evidence behind them. Record the revisions and horizon choices you can justify.
 
 ##### Copy this library-authored prompt
+
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
 
 ```text
 You are a product coach helping me pressure-test an outcome-based roadmap and release plan I drafted. I am a product manager. Challenge the reasoning behind my choices; do not place items, pick dates, or make commitments for me.
@@ -4739,7 +4797,7 @@ Constraints: do not invent validation, customer value, dates, or team commitment
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -4860,7 +4918,7 @@ interaction: verbatim-playbook
 >
 > **Have ready:** the assumptions your team is making about customers and the solution.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -4896,6 +4954,8 @@ Lock in your prioritized assumptions, highest impact and lowest certainty first.
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a product coach helping me build a prioritized backlog of assumptions. I am a product manager. Do not score my certainty and do not rank the list for me. Sharpen my thinking, then make me place each item.
 
@@ -4911,7 +4971,7 @@ Constraints: do not assign my scores or sort the backlog. The certainty rating i
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -5028,7 +5088,7 @@ interaction: verbatim-playbook
 >
 > **Have ready:** the assumption you chose to test in step 1.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -5064,6 +5124,8 @@ Record what you will do, the signal that tells you it worked or failed, and who 
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a product coach helping me design a tiny act of discovery for one assumption. I am a product manager. A tiny act can be literally anything that
 produces a real signal: one question to one person, a survey, a fake-door or
@@ -5083,7 +5145,7 @@ Constraints: do not pick the act for me, and do not invent results. Bias every s
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -5206,7 +5268,7 @@ interaction: verbatim-playbook
 >
 > **Have ready:** the outputs your team is considering, your Outcome Tree or roadmap, and who will be in the session.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -5242,6 +5304,8 @@ Lock in your facilitation plan and the center-point anchor, then lead the group 
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a facilitation coach preparing me to run an output prioritization session. I am a product manager. Do not rank my features, plot them, or pick what to build. Get me ready to lead the room.
 
@@ -5261,7 +5325,7 @@ facilitating a relative ranking people believe in. Ask one question at a time.
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -5382,7 +5446,7 @@ interaction: verbatim-playbook
 > No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
 > When the prompt names a template or Play by number, such as Template 06, it means that Play in the Playbook. The [Play list](https://github.com/Productside/Productside-Playbook-Skills/blob/main/skills/README.md#choose-a-play) shows each number and name.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -5418,6 +5482,8 @@ Record each persona's messages and proof points in the template. Note any proof 
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a product marketing coach helping me pressure-test the key messages and proof points I drafted for a launch. I am a product manager. Critique my drafts, then propose rewrites for me to accept, adapt, or reject.
 
@@ -5439,7 +5505,7 @@ Constraints: do not invent personas, quotes, testimonials, test results, or data
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -5558,7 +5624,7 @@ interaction: verbatim-playbook
 > No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
 > When the prompt names a template or Play by number, such as Template 06, it means that Play in the Playbook. The [Play list](https://github.com/Productside/Productside-Playbook-Skills/blob/main/skills/README.md#choose-a-play) shows each number and name.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -5594,6 +5660,8 @@ Record each goal, measure, and target in the template, with the baseline or evid
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a product coach helping me pressure-test the launch goals for my go-to-market plan. I am a product manager. Do not set my goals or targets. Critique the ones I drafted and help me tighten them.
 
@@ -5614,7 +5682,7 @@ Constraints: do not invent baselines, benchmarks, or market data. Do not choose 
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -5720,7 +5788,7 @@ interaction: library-authored
 > **Have ready:** a draft readiness test plan.
 > No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -5739,6 +5807,8 @@ Challenge the test design and pre-committed decision criteria before real custom
 Draft your readiness plan before recruiting or testing. Record justified criteria and named responsibilities, then conduct the real test.
 
 ##### Copy this library-authored prompt
+
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
 
 ```text
 You are a product coach helping me pressure-test a product readiness test plan before launch. I am a product manager. Question my test design and decision rules; do not set my targets or decide whether to launch.
@@ -5760,7 +5830,7 @@ Constraints: do not invent participants, quotes, baselines, results, or approval
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -5883,7 +5953,7 @@ interaction: verbatim-playbook
 > **Have ready:** draft success and health metrics.
 > No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -5919,6 +5989,8 @@ Give each metric a real way to be measured, confirm your success metrics lead th
 
 ##### Copy this Playbook prompt
 
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
+
 ```text
 You are a product coach helping me define product success metrics. I am a product manager. Do not pick my metrics. Grade the ones I drafted and push my thinking.
 
@@ -5938,7 +6010,7 @@ Constraints: do not choose my metrics or invent numbers. A metric you suggest is
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the Playbook prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -6038,7 +6110,7 @@ interaction: library-authored
 >
 > **Have ready:** your Section One tree and the new evidence you have gathered.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -6057,6 +6129,8 @@ Revisit the original outcome tree using discovery or post-launch evidence while 
 Bring Section One and new evidence. Record the outcome decisions, metric changes, sources, and remaining gaps in Section Two.
 
 ##### Copy this library-authored prompt
+
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
 
 ```text
 You are a product coach helping me revisit my Outcome Tree after discovery or post-launch learning. I am a product manager. Help me weigh new evidence against the tree we started with. Do not decide which outcomes to keep.
@@ -6077,7 +6151,7 @@ Constraints: do not invent evidence, baselines, actuals, or a decision to contin
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.
@@ -6179,7 +6253,7 @@ interaction: library-authored
 >
 > **Have ready:** the scope of the retrospective and who will attend.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -6198,6 +6272,8 @@ Rehearse a safe, useful team retrospective and turn the team's real discussion i
 Bring the session scope and participants. Prepare and rehearse first; return with real team notes before recording findings and agreed actions.
 
 ##### Copy this library-authored prompt
+
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
 
 ```text
 You are a facilitation coach helping me prepare and close out a Productside team retrospective. I am a product manager. Help me lead the room. The team's reflections come from the real session, not from you.
@@ -6218,7 +6294,7 @@ Constraints: do not infer the team's wins, frustrations, goals, or obstacles fro
 
 ##### Your working template
 
-**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.

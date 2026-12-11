@@ -27,7 +27,7 @@ interaction: library-authored
 > **Have ready:** your problem statement, a solution summary, and draft If/Then hypotheses.
 > No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
 >
-> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **How:** copy the text in the gray box below, using the copy icon inside the box (not the buttons at the top of the page), into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -46,6 +46,8 @@ Test the reasoning from proposed solution to customer benefit to business outcom
 Draft your solution summary, benefits, assumptions, and two hypotheses. Record the revised bet and the uncertainty a test must settle.
 
 ## Copy this library-authored prompt
+
+> **How to copy** (library-added): copy only the text in the gray box below. Use the copy icon in the box's top-right corner; it copies the whole prompt, including lines that run past the edge of the box. Don't use the **Raw**, copy, or download buttons at the top of this page, and don't download this page: they take the whole page, not just the prompt. [See where to click](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#copy-a-prompt-download-a-skill).
 
 ```text
 You are a product coach helping me pressure-test a solution hypothesis I drafted. I am a product manager. Critique the bet and its reasoning; do not choose a solution or write the hypothesis for me.
@@ -68,7 +70,7 @@ Constraints: do not invent customer behavior, business figures, or test results.
 
 ## Your working template
 
-**Library-added template:** Copy this block into your chat after the prompt when you want the result in this canvas-inspired layout.
+**Library-added template:** optional. This second box is not the prompt. If you want the result in the Playbook's layout, copy this box with its copy icon and paste it into the same chat after the prompt.
 
 ```markdown
 When I ask for the completed artifact, fill this template using the information we have established. Keep the field names and layout, leave unknowns visible, preserve evidence and assumption labels, and put explanations below the canvas. Render the completed canvas normally, not as a code block.

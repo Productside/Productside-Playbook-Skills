@@ -13,6 +13,20 @@ flowchart LR
     Q -->|Not now| D["Done"]
 ```
 
+## Copy a prompt, download a skill
+
+A prompt and a skill are taken off the page differently. For a prompt, you **copy the text** in the gray box on the prompt page. For a skill, you **download the file**.
+
+![Two sketches of a GitHub page. On a prompt page, use the copy icon inside the gray prompt box, not the Raw, copy, or download buttons at the top of the page. On a skill page, use the download button at the top of the page.](images/copy-a-prompt-download-a-skill.svg)
+
+| | Prompt | Skill |
+|---|---|---|
+| **What you take** | The text in the gray box | The whole `SKILL.md` file |
+| **How** | The copy icon inside the box, at its top right | The download button at the top right of the page, next to **Raw** |
+| **Not this** | Downloading the prompt page, or the **Raw**, copy, or download buttons at the top of the page. They take the whole page: notes for people, optional templates, and tips. | Saving the web page from your browser. That gives you an `.html` page, not the skill. |
+
+The gray box may cut off long lines at its right edge. The copy icon still copies all of it.
+
 ## The difference in one table
 
 | | Prompt | Skill |
@@ -46,7 +60,7 @@ If your question is broader than one Play, such as why an initiative stalled or 
 ## Run a prompt
 
 1. [Choose a prompt](prompts/README.md) for your Play.
-2. Copy the text inside its box. The copy button is at the box's top right.
+2. Copy the text inside its gray box, using the copy icon in the box's top-right corner. Do not download the page; see [Copy a prompt, download a skill](#copy-a-prompt-download-a-skill).
 3. Paste it into a new chat in your AI tool.
 4. Replace anything in [brackets] with your own context. If you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with, then send it.
 5. Answer the questions. Record what you decide to keep in your Playbook template.
@@ -58,7 +72,7 @@ Some prompts improve a draft you write first, such as a positioning statement or
 ### Get the skill file
 
 1. [Choose a Play](skills/README.md#choose-a-play) and open its link.
-2. Select the download button (a down arrow near the top of the file view). The file is named `SKILL.md`. It is a text document, not a program.
+2. Select the download button (a down arrow) at the top right of the page, next to **Raw**. The file is named `SKILL.md`. It is a text document, not a program.
 
 **Check:** the downloaded file is named `SKILL.md`. If its name ends in `.html`, or it opens as a web page, you saved the page rather than the file. Go back and use the download button. Keep the name `SKILL.md`; some tools look for that exact name.
 

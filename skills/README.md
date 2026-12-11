@@ -14,7 +14,9 @@ flowchart LR
 ## Get a skill and use it
 
 1. Click a Play name in the tables below.
-2. On the file page, select the download button (a down arrow near the top of the file view). The file is named `SKILL.md`. It is a text document, not a program.
+2. On the file page, select the download button (a down arrow) at the top right of the page, next to **Raw**. The file is named `SKILL.md`. It is a text document, not a program. A skill is the one thing you download; a prompt you copy off its page instead.
+
+   ![On a skill page, use the download button at the top of the page. On a prompt page, use the copy icon inside the gray prompt box instead.](../images/copy-a-prompt-download-a-skill.svg)
 
    **Check:** the downloaded file is named `SKILL.md`. If its name ends in `.html`, or it opens as a web page, you saved the page rather than the file. Go back and use the download button.
 

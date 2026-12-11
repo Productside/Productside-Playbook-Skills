@@ -19,7 +19,7 @@ flowchart LR
 ```
 
 1. Decide what you want to leave with, such as a stakeholder map or a first persona.
-2. [Choose a prompt](prompts/README.md) for your Play and copy the text inside its box.
+2. [Choose a prompt](prompts/README.md) for your Play. Copy the text inside its gray box with the copy icon in the box's corner. You do not download a prompt; you copy it off the page. [See where to click](prompts-and-skills.md#copy-a-prompt-download-a-skill).
 3. Paste it into a new chat in your AI tool, replace anything in [brackets] with your context, and send it.
 4. Answer one question at a time. The assistant starts in **Guided** mode and suggests answers you can accept or change.
 5. Record what you decide to keep in your Playbook template.
