@@ -24,7 +24,10 @@ interaction: library-authored
 >
 > **You'll leave with:** an Outcome Tree linking business outcomes to product outcomes, before and after discovery.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your strategy context and a draft of Outcome Tree Section One.
+> No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -115,7 +118,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Outcome Tree, Section One skill](../../skills/psk-outcome-tree/SKILL.md) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Outcome Tree, Section One skill](../../skills/psk-outcome-tree/SKILL.md) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 

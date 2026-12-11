@@ -4,6 +4,8 @@ Practical help for product discovery, strategy, planning, and learning, based on
 
 **This is Productside's primary Playbook library.** Access is private for now. If GitHub asks you to sign in, use an account with access through Productside. You can use everything here from your browser; you do not need GitHub experience.
 
+**Already use AI skills?** Go straight to the [install steps for your tool](downloads/README.md#choose-the-route-that-fits-your-tool), the [full bundle ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/bundles/psk-bundle-full-library.zip), or the [skills list](skills/README.md#choose-a-play).
+
 ## Came from the Playbook? Start with the prompt
 
 The prompt page you were linked to is all you need. You can stop when your Playbook template is filled in.

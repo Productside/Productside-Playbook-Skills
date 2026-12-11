@@ -1,6 +1,6 @@
 # Productside Playbook: coaching prompts
 
-Source snapshot: `2bf16a6de8e282ae`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
+Source snapshot: `346cf9f405fc6c64`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
 
 Based on materials from Productside, licensed under CC BY-NC-SA 4.0 with Additional Internal Business Use Permissions. Full license: playbook-plays.md, License appendix.
 
@@ -77,7 +77,9 @@ interaction: library-authored
 >
 > **You'll leave with:** where you are on the Blueprint, and the next Play to run.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** the decision in front of you, what you know, and where you are stuck.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -177,7 +179,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Blueprint navigator skill](playbook-skills.md#psk-blueprint-advisor--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Blueprint navigator skill](playbook-skills.md#psk-blueprint-advisor--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -226,7 +228,9 @@ interaction: library-authored
 >
 > **You'll leave with:** an agreed business outcome, context, and success criteria from your sponsor conversation.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your business context and a few draft questions for your sponsor.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -319,7 +323,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Outcome & Strategy Discussion skill](playbook-skills.md#psk-outcome-strategy-discussion--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Outcome & Strategy Discussion skill](playbook-skills.md#psk-outcome-strategy-discussion--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -364,7 +368,10 @@ interaction: library-authored
 >
 > **You'll leave with:** a stakeholder map: who matters, their interest and influence, and how to engage each.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** a draft list of stakeholders, and where you would place each by interest and influence.
+> No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -455,7 +462,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Stakeholder Alignment skill](playbook-skills.md#psk-stakeholder-alignment--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Stakeholder Alignment skill](playbook-skills.md#psk-stakeholder-alignment--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -501,7 +508,10 @@ interaction: library-authored
 >
 > **You'll leave with:** an Outcome Tree linking business outcomes to product outcomes, before and after discovery.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your strategy context and a draft of Outcome Tree Section One.
+> No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -592,7 +602,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Outcome Tree, Section One skill](playbook-skills.md#psk-outcome-tree--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Outcome Tree, Section One skill](playbook-skills.md#psk-outcome-tree--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -665,7 +675,9 @@ interaction: verbatim-playbook
 > **You'll leave with:** a chosen market, its segments, and sourced TAM, SAM, and SOM estimates.
 > This page is step 1 of 4 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** what you know about the market so far. "I don't know yet" is a useful answer.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -779,7 +791,7 @@ Review the sources behind market claims. Leave missing information open rather t
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Market Selection & Sizing skill](playbook-skills.md#psk-market-selection-sizing--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Market Selection & Sizing skill](playbook-skills.md#psk-market-selection-sizing--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -848,7 +860,9 @@ interaction: verbatim-playbook
 > **You'll leave with:** a chosen market, its segments, and sourced TAM, SAM, and SOM estimates.
 > This page is step 2 of 4 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your notes from step 1. "I don't know yet" is a useful answer.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -960,7 +974,7 @@ A complete grid is less useful than relevant evidence. Check sources and keep un
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Market Selection & Sizing skill](playbook-skills.md#psk-market-selection-sizing--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Market Selection & Sizing skill](playbook-skills.md#psk-market-selection-sizing--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -1029,7 +1043,9 @@ interaction: verbatim-playbook
 > **You'll leave with:** a chosen market, its segments, and sourced TAM, SAM, and SOM estimates.
 > This page is step 3 of 4 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your market and PESTEL notes from steps 1 and 2.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -1143,7 +1159,7 @@ Treat suggested segments and attractive opportunities as candidates. Verify role
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Market Selection & Sizing skill](playbook-skills.md#psk-market-selection-sizing--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Market Selection & Sizing skill](playbook-skills.md#psk-market-selection-sizing--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -1211,7 +1227,9 @@ interaction: verbatim-playbook
 > **You'll leave with:** a chosen market, its segments, and sourced TAM, SAM, and SOM estimates.
 > This page is step 4 of 4 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your segments from step 3, and any market figures you have with their sources.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -1323,7 +1341,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Market Selection & Sizing skill](playbook-skills.md#psk-market-selection-sizing--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Market Selection & Sizing skill](playbook-skills.md#psk-market-selection-sizing--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -1390,7 +1408,10 @@ interaction: verbatim-playbook
 > **You'll leave with:** job statements for each persona, and the product outcomes they use to judge success.
 > This page is step 1 of 2 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your segment and persona notes, and a few draft job statements.
+> No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -1501,7 +1522,7 @@ Keep jobs separate from solutions and success measures. An AI example can teach 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Jobs-to-Be-Done & Outcomes skill](playbook-skills.md#psk-jobs-to-be-done--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Jobs-to-Be-Done & Outcomes skill](playbook-skills.md#psk-jobs-to-be-done--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -1560,7 +1581,10 @@ interaction: verbatim-playbook
 > **You'll leave with:** job statements for each persona, and the product outcomes they use to judge success.
 > This page is step 2 of 2 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your job statements and draft product outcomes.
+> No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -1673,7 +1697,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Jobs-to-Be-Done & Outcomes skill](playbook-skills.md#psk-jobs-to-be-done--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Jobs-to-Be-Done & Outcomes skill](playbook-skills.md#psk-jobs-to-be-done--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -1731,7 +1755,9 @@ interaction: verbatim-playbook
 > **You'll leave with:** a proto-persona with evidence and assumptions marked, and an optional buyer persona.
 > This page is step 1 of 2 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your target segment, and what you believe about this customer. Haven't done the earlier Plays? Describe the segment in your own words.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -1833,7 +1859,7 @@ Investigate your assumptions with real customers. After you have research, use [
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Persona skill](playbook-skills.md#psk-proto-persona--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Persona skill](playbook-skills.md#psk-proto-persona--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -1888,7 +1914,10 @@ interaction: verbatim-playbook
 > **You'll leave with:** a proto-persona with evidence and assumptions marked, and an optional buyer persona.
 > This page is step 2 of 2 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your proto-persona and what you learned from customer interviews.
+> No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -1986,7 +2015,7 @@ Save the changes that make this person clearer to your stakeholders. Record any 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Persona skill](playbook-skills.md#psk-proto-persona--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Persona skill](playbook-skills.md#psk-proto-persona--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -2051,7 +2080,9 @@ interaction: verbatim-playbook
 > **You'll leave with:** an interview guide, and structured notes from each interview.
 > This page is step 1 of 2 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** what you want to learn from customers, and who you plan to talk to.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -2155,7 +2186,7 @@ AI can help you prepare. What customers actually say and do must come from real 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Empathy Interviews skill](playbook-skills.md#psk-empathy-interviews--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Empathy Interviews skill](playbook-skills.md#psk-empathy-interviews--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -2215,7 +2246,9 @@ interaction: verbatim-playbook
 > **You'll leave with:** an interview guide, and structured notes from each interview.
 > This page is step 2 of 2 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your interview guide from step 1.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -2323,7 +2356,7 @@ When you finish, ask for feedback on your technique. Then conduct the real inter
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Empathy Interviews skill](playbook-skills.md#psk-empathy-interviews--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Empathy Interviews skill](playbook-skills.md#psk-empathy-interviews--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -2385,7 +2418,9 @@ interaction: verbatim-playbook
 >
 > **You'll leave with:** research observations grouped into themes, with key insights.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your interview or research notes.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -2500,7 +2535,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Affinity Mapping skill](playbook-skills.md#psk-affinity-mapping--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Affinity Mapping skill](playbook-skills.md#psk-affinity-mapping--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -2563,7 +2598,9 @@ interaction: verbatim-playbook
 >
 > **You'll leave with:** customer jobs, pains, and gains, and candidate problem statements.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your research insights or affinity-map themes.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -2668,7 +2705,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Problem Identification skill](playbook-skills.md#psk-problem-identification--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Problem Identification skill](playbook-skills.md#psk-problem-identification--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -2713,7 +2750,10 @@ interaction: library-authored
 >
 > **You'll leave with:** a problem statement in the customer's voice, with its root cause.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your research and a draft five-stem problem frame.
+> No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -2809,7 +2849,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Framing the Problem skill](playbook-skills.md#psk-framing-the-problem--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Framing the Problem skill](playbook-skills.md#psk-framing-the-problem--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -2880,7 +2920,9 @@ interaction: verbatim-playbook
 > **You'll leave with:** a planned ideation session and a sharpened summary of the chosen solution.
 > This page is step 1 of 3 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your problem statement.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -2991,7 +3033,7 @@ Use [the main How Might We prompt](playbook-prompts.md#deck--11-exploring-the-so
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Exploring the Solution Space skill](playbook-skills.md#psk-exploring-solution-space--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Exploring the Solution Space skill](playbook-skills.md#psk-exploring-solution-space--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -3054,7 +3096,9 @@ interaction: verbatim-playbook
 > **You'll leave with:** a planned ideation session and a sharpened summary of the chosen solution.
 > This page is step 1 of 3 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your problem statement.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -3163,7 +3207,7 @@ A useful question makes room for ideas without hiding a preferred solution insid
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Exploring the Solution Space skill](playbook-skills.md#psk-exploring-solution-space--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Exploring the Solution Space skill](playbook-skills.md#psk-exploring-solution-space--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -3224,7 +3268,9 @@ interaction: verbatim-playbook
 > **You'll leave with:** a planned ideation session and a sharpened summary of the chosen solution.
 > This page is step 2 of 3 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your scoped How Might We questions from step 1.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -3333,7 +3379,7 @@ Build and justify the agenda yourself. The team generates and prioritizes ideas 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Exploring the Solution Space skill](playbook-skills.md#psk-exploring-solution-space--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Exploring the Solution Space skill](playbook-skills.md#psk-exploring-solution-space--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -3394,7 +3440,10 @@ interaction: verbatim-playbook
 > **You'll leave with:** a planned ideation session and a sharpened summary of the chosen solution.
 > This page is step 3 of 3 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** the solution idea your team chose in the ideation session.
+> When the prompt names a template or Play by number, such as Template 06, it means that Play in the Playbook. The [Play list](https://github.com/Productside/Productside-Playbook-Skills/blob/main/skills/README.md#choose-a-play) shows each number and name.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -3512,7 +3561,7 @@ Use your revised summary to prepare a testable solution hypothesis.
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Exploring the Solution Space skill](playbook-skills.md#psk-exploring-solution-space--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Exploring the Solution Space skill](playbook-skills.md#psk-exploring-solution-space--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -3558,7 +3607,10 @@ interaction: library-authored
 >
 > **You'll leave with:** linked customer and business If/Then hypotheses you can test.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your problem statement, a solution summary, and draft If/Then hypotheses.
+> No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -3649,7 +3701,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Solution Hypothesis skill](playbook-skills.md#psk-solution-hypothesis--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Solution Hypothesis skill](playbook-skills.md#psk-solution-hypothesis--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -3712,7 +3764,11 @@ interaction: verbatim-playbook
 >
 > **You'll leave with:** a positioning statement backed by a competitive comparison.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your persona, the problem you solve, and a draft positioning statement.
+> No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
+> When the prompt names a template or Play by number, such as Template 06, it means that Play in the Playbook. The [Play list](https://github.com/Productside/Productside-Playbook-Skills/blob/main/skills/README.md#choose-a-play) shows each number and name.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -3827,7 +3883,7 @@ Record the statement you can defend and the claims you still need to check. Use 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Positioning skill](playbook-skills.md#psk-positioning-statement--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Positioning skill](playbook-skills.md#psk-positioning-statement--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -3883,7 +3939,10 @@ interaction: verbatim-playbook
 > **You'll leave with:** your riskiest assumption and a small experiment to test it.
 > This page is step 1 of 2 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your solution hypothesis and the assumptions behind it.
+> When the prompt names a template or Play by number, such as Template 06, it means that Play in the Playbook. The [Play list](https://github.com/Productside/Productside-Playbook-Skills/blob/main/skills/README.md#choose-a-play) shows each number and name.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -3983,7 +4042,7 @@ You choose the riskiest assumption and the finish line. Suggested possibilities 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Lo-fi Experimentation skill](playbook-skills.md#psk-lofi-experimentation--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Lo-fi Experimentation skill](playbook-skills.md#psk-lofi-experimentation--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -4044,7 +4103,9 @@ interaction: verbatim-playbook
 > **You'll leave with:** your riskiest assumption and a small experiment to test it.
 > This page is step 2 of 2 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** the riskiest assumption you chose in step 1.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -4143,7 +4204,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Lo-fi Experimentation skill](playbook-skills.md#psk-lofi-experimentation--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Lo-fi Experimentation skill](playbook-skills.md#psk-lofi-experimentation--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -4189,7 +4250,10 @@ interaction: library-authored
 >
 > **You'll leave with:** a six-panel storyboard of the customer's story, from problem to lasting change.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** a rough six-frame story, or just the customer, the conflict, and the resolution.
+> No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -4277,7 +4341,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Storyboarding skill](playbook-skills.md#psk-storyboarding--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Storyboarding skill](playbook-skills.md#psk-storyboarding--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -4323,7 +4387,10 @@ interaction: library-authored
 >
 > **You'll leave with:** prioritized risks with mitigation and contingency plans.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** a brainstormed list of risks and your draft responses.
+> No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -4423,7 +4490,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Risk Assessment skill](playbook-skills.md#psk-risk-assessment--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Risk Assessment skill](playbook-skills.md#psk-risk-assessment--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -4469,7 +4536,10 @@ interaction: library-authored
 >
 > **You'll leave with:** a Product Outcome Canvas for the Go/No Go decision before Create.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your work from the earlier Plays, assembled into a draft canvas.
+> No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -4578,7 +4648,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Product Outcome Canvas skill](playbook-skills.md#psk-product-outcome-canvas--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Product Outcome Canvas skill](playbook-skills.md#psk-product-outcome-canvas--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -4627,7 +4697,10 @@ interaction: library-authored
 >
 > **You'll leave with:** an outcome-based roadmap and release plan, sorted by confidence.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** a draft roadmap and release plan, and the evidence behind them.
+> No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -4720,7 +4793,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Outcome-Based Roadmap & Release Plan skill](playbook-skills.md#psk-outcome-roadmap--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Outcome-Based Roadmap & Release Plan skill](playbook-skills.md#psk-outcome-roadmap--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -4785,7 +4858,9 @@ interaction: verbatim-playbook
 > **You'll leave with:** what you know, what you don't, and the next small test to run.
 > This page is step 1 of 2 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** the assumptions your team is making about customers and the solution.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -4891,7 +4966,7 @@ Certainty depends on the evidence you actually have. You rate and order the assu
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Tiny Acts of Discovery skill](playbook-skills.md#psk-tiny-acts-discovery--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Tiny Acts of Discovery skill](playbook-skills.md#psk-tiny-acts-discovery--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -4951,7 +5026,9 @@ interaction: verbatim-playbook
 > **You'll leave with:** what you know, what you don't, and the next small test to run.
 > This page is step 2 of 2 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** the assumption you chose to test in step 1.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -5063,7 +5140,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Tiny Acts of Discovery skill](playbook-skills.md#psk-tiny-acts-discovery--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Tiny Acts of Discovery skill](playbook-skills.md#psk-tiny-acts-discovery--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -5127,7 +5204,9 @@ interaction: verbatim-playbook
 >
 > **You'll leave with:** outputs ranked by customer value and cost, ready to sequence.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** the outputs your team is considering, your Outcome Tree or roadmap, and who will be in the session.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -5234,7 +5313,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Output Prioritization skill](playbook-skills.md#psk-output-prioritization--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Output Prioritization skill](playbook-skills.md#psk-output-prioritization--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -5299,7 +5378,11 @@ interaction: verbatim-playbook
 > **You'll leave with:** launch messages, audiences, and goals for each team that supports the launch.
 > This page is step 1 of 2 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** draft launch messages for each team.
+> No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
+> When the prompt names a template or Play by number, such as Template 06, it means that Play in the Playbook. The [Play list](https://github.com/Productside/Productside-Playbook-Skills/blob/main/skills/README.md#choose-a-play) shows each number and name.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -5411,7 +5494,7 @@ A rewrite can clarify a claim. It cannot supply the proof behind it.
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Go-to-Market Enablement skill](playbook-skills.md#psk-go-to-market--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Go-to-Market Enablement skill](playbook-skills.md#psk-go-to-market--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -5471,7 +5554,11 @@ interaction: verbatim-playbook
 > **You'll leave with:** launch messages, audiences, and goals for each team that supports the launch.
 > This page is step 2 of 2 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** draft launch goals.
+> No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
+> When the prompt names a template or Play by number, such as Template 06, it means that Play in the Playbook. The [Play list](https://github.com/Productside/Productside-Playbook-Skills/blob/main/skills/README.md#choose-a-play) shows each number and name.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -5584,7 +5671,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Go-to-Market Enablement skill](playbook-skills.md#psk-go-to-market--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Go-to-Market Enablement skill](playbook-skills.md#psk-go-to-market--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -5630,7 +5717,10 @@ interaction: library-authored
 >
 > **You'll leave with:** a readiness test plan with Go/No Go criteria.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** a draft readiness test plan.
+> No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -5723,7 +5813,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Product Readiness Testing skill](playbook-skills.md#psk-product-readiness--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Product Readiness Testing skill](playbook-skills.md#psk-product-readiness--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -5790,7 +5880,10 @@ interaction: verbatim-playbook
 >
 > **You'll leave with:** an outcomes dashboard linking outcomes to metrics, tools, and baselines.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** draft success and health metrics.
+> No draft yet? Write a rough one first, using the working template on this page; it does not need to be good. This prompt improves your draft rather than writing it for you.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -5897,7 +5990,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Measuring Outcomes skill](playbook-skills.md#psk-measuring-outcomes--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Measuring Outcomes skill](playbook-skills.md#psk-measuring-outcomes--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -5943,7 +6036,9 @@ interaction: library-authored
 >
 > **You'll leave with:** an Outcome Tree linking business outcomes to product outcomes, before and after discovery.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your Section One tree and the new evidence you have gathered.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -6036,7 +6131,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Outcome Tree, Section Two skill](playbook-skills.md#psk-outcome-tree--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Outcome Tree, Section Two skill](playbook-skills.md#psk-outcome-tree--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 
@@ -6082,7 +6177,9 @@ interaction: library-authored
 >
 > **You'll leave with:** retrospective findings and concrete action items.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** the scope of the retrospective and who will attend.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 >
@@ -6173,7 +6270,7 @@ Keep the work you can defend and record the questions you still need to resolve 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Process Retrospective skill](playbook-skills.md#psk-process-retrospective--instructions) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Process Retrospective skill](playbook-skills.md#psk-process-retrospective--instructions) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 

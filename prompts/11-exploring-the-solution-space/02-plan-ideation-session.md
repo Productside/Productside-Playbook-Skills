@@ -44,7 +44,9 @@ interaction: verbatim-playbook
 > **You'll leave with:** a planned ideation session and a sharpened summary of the chosen solution.
 > This page is step 2 of 3 for this Play.
 >
-> **How:** copy the prompt in the box below into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context, then add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
+> **Have ready:** your scoped How Might We questions from step 1.
+>
+> **How:** copy the prompt in the box below (the copy button is at the box's top right) into a new chat in your AI tool, such as ChatGPT, Claude, Microsoft 365 Copilot, or Gemini. Replace anything in [brackets] with your context; if you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with. Answer the questions one at a time. You're done when you have recorded the result in your Playbook template.
 >
 > New to AI prompts? [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) takes a few minutes.
 
@@ -153,7 +155,7 @@ Build and justify the agenda yourself. The team generates and prioritizes ideas 
 
 This page is a prompt: it lasts for one conversation. The Play's **skill** runs the same Play with its full method, template, and examples. Upload it to one chat to try it, or install it in your AI tool so it is there whenever you need it.
 
-[Open the Exploring the Solution Space skill](../../skills/psk-exploring-solution-space/SKILL.md) · [Prompts and skills, explained](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
+[Open the Exploring the Solution Space skill](../../skills/psk-exploring-solution-space/SKILL.md) · [How to get and use a skill](https://github.com/Productside/Productside-Playbook-Skills/blob/main/prompts-and-skills.md#use-a-skill) · [Install steps for your tool](https://github.com/Productside/Productside-Playbook-Skills/blob/main/downloads/README.md#choose-the-route-that-fits-your-tool)
 
 If GitHub asks you to sign in, use an account with access to this project.
 

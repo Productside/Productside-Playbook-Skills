@@ -46,10 +46,12 @@ If your question is broader than one Play, such as why an initiative stalled or 
 ## Run a prompt
 
 1. [Choose a prompt](prompts/README.md) for your Play.
-2. Copy the text inside its box.
+2. Copy the text inside its box. The copy button is at the box's top right.
 3. Paste it into a new chat in your AI tool.
-4. Replace anything in [brackets] with your own context, then send it.
+4. Replace anything in [brackets] with your own context. If you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with, then send it.
 5. Answer the questions. Record what you decide to keep in your Playbook template.
+
+Some prompts improve a draft you write first, such as a positioning statement or a stakeholder list. Each prompt page says what to have ready. A rough draft is enough.
 
 ## Use a skill
 
