@@ -93,7 +93,7 @@ Facilitate a structured Product Manager-manager alignment conversation to confir
 
 ### Play 02: Stakeholder Alignment
 
-Map stakeholders by role, interest, and influence, then assign engagement strategies before discovery begins. Use also when asked to place named people on a power/interest grid.
+Map stakeholders by role, interest, and influence, then assign engagement strategies before discovery begins. Use also when asked to place named people on a power/interest grid, or to review why alignment broke down on a past initiative.
 
 **Prompt route:**
 
@@ -363,7 +363,7 @@ AI-generated customer details are hypotheses, not research. People conduct real 
 
 ## Source and updates
 
-Source snapshot: `62f7daa130700640`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
+Source snapshot: `2bf16a6de8e282ae`. November 2026 B2B work-in-progress Playbook. Not yet ratified.
 
 This kit is generated from Productside/Productside-Playbook-Skills. Changes on GitHub do not update uploaded sources. Replace all three together and update Project instructions when changed. Full decks, PDF excerpts, and external maintenance documents are outside this kit; their mentions in skill text are provenance. Test actual reference use and sharing access before wider distribution.
 
