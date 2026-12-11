@@ -62,3 +62,13 @@ Playbook-supplied prompt pages show the slide's instructions verbatim and keep o
 `projects/prompt-sources.json` records the reviewed deck filename and SHA-256, each source slide and text-box ID, and hashes of its instructions and prompt. `projects/build.py` checks source wording and punctuation while ignoring layout whitespace and Markdown heading markers. The deck stays outside Git and is not needed to build or use the library.
 
 When the source deck changes, compare its actual text boxes before deliberately updating the pages and verification manifest together. Preserve source typos unless the source is revised. Never refresh expected hashes merely to make a wording failure pass. Source checks establish fidelity to the recorded deck, not model behavior.
+
+## Keep reader guidance consistent
+
+Readers often arrive on a single prompt page from the Playbook PDF, in any AI tool, without knowing what a prompt or skill is. Keep these consistent when you change any of them:
+
+- `prompts-and-skills.md` is the one explanation of prompts versus skills, uploading versus installing, and Guided mode. Other pages link to it rather than repeating it.
+- Use "upload to a chat" for one conversation and "install in your AI tool" for every conversation. Do not use "attach" in reader-facing steps, and describe actions rather than button names.
+- Each prompt page's **Start here** note is a library addition placed above the verbatim instructions. Its "You'll leave with" line matches the "What you'll leave with" column in `skills/README.md`. Its "Have ready" line matches the prompt's [brackets]. Pages whose prompt improves a reader's draft say to write a rough one first.
+- The install table in `downloads/README.md` and the steps in `prompts-and-skills.md` carry a "checked" date. Vendor menus change often; recheck each linked guide and update the date when you do.
+- Tool examples name several assistants. Do not make any one vendor the default route.
