@@ -65,7 +65,7 @@ When the source deck changes, compare its actual text boxes before deliberately 
 
 ## Keep reader guidance consistent
 
-Readers often arrive on a single prompt page from the Playbook PDF, in any AI tool, without knowing what a prompt or skill is. Keep these consistent when you change any of them:
+Readers often arrive on a single prompt page from the Playbook PDF, in any AI tool, without knowing what a prompt or skill is. The writing principles are in [AGENTS.md](../AGENTS.md#write-for-readers-new-to-github-prompts-and-skills). Keep these consistent when you change any of them:
 
 - `prompts-and-skills.md` is the one explanation of prompts versus skills, uploading versus installing, and Guided mode. Other pages link to it rather than repeating it.
 - Use "upload to a chat" for one conversation and "install in your AI tool" for every conversation. Do not use "attach" in reader-facing steps, and describe actions rather than button names.

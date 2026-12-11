@@ -1,6 +1,6 @@
 # Claude guidance for the primary Playbook library
 
-Guidance checked November 25, 2026.
+Guidance checked December 11, 2026.
 
 Read [README.md](README.md), [LICENSE](LICENSE), and [AGENTS.md](AGENTS.md) before working. Follow AGENTS.md for the shared contributor rules, source layout, interaction contract, builds, validation, and Git authorization. Keep those rules in one place rather than maintaining a second copy here.
 
@@ -21,6 +21,7 @@ The separate [internal advanced workspace](https://github.com/Productside/produc
 
 ## Preserve the current experience
 
+- Many readers are new to GitHub, prompts, and AI skills, and arrive on a single prompt page from the Playbook PDF. Follow [Write for readers new to GitHub, prompts, and skills](AGENTS.md#write-for-readers-new-to-github-prompts-and-skills) on every reader-facing change, and walk changed pages as a newcomer before finishing.
 - Playbook-supplied pages display the PowerPoint instructions and prompt verbatim. Only the original prompt goes in the copy box. Optional Guided / Expert / Discovery tips and `{{placeholders}}` working templates are labeled library additions. Library-authored pages are labeled as such.
 - Skills contain one matching **Output Template** section, a copyable Markdown canvas, brief usage notes, examples, and quality checks in one file. Prompt pages use **Your working template** for the matching block. Keep each skill self-contained and remove overlapping template or output-format sections.
 - Keep all source instructions and prompt wording verbatim, including punctuation and typos. Do not prepend a coaching wrapper. Check the source manifest in `projects/prompt-sources.json`; never update its hashes without reviewing the actual source. Optional reader guidance and visible canvases stay outside the source instructions and copyable prompt. The shared interaction contract lives in [projects/project-instructions.md](projects/project-instructions.md); keep its copies and the compact instructions consistent.

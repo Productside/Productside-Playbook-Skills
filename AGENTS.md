@@ -4,7 +4,7 @@ Read README.md and LICENSE first. This is Productside's primary Playbook library
 
 ## Repository identity and scope
 
-Guidance checked November 25, 2026.
+Guidance checked December 11, 2026.
 
 - GitHub: `Productside/Productside-Playbook-Skills`, public during test-and-learn sessions, primary reader library.
 - Preferred local folder: `~/Code/Productside/Productside-Playbook-Skills/`.
@@ -38,6 +38,24 @@ Keep `projects/` and its upload documents tracked and available on GitHub. Reade
 - Label library-authored prompts and instructions as additions. Never imply they came from the PowerPoint or that they change the Playbook's AI-Enabled designation.
 - Compare against the actual recorded PowerPoint version before claiming verbatim fidelity. Course prompts, transcripts, and previously copied text are not substitutes for that comparison. Do not refresh expected source hashes just to make a wording change pass.
 
+## Write for readers new to GitHub, prompts, and skills
+
+Many readers are product managers who rarely use GitHub. Many have never copied text out of a box on a web page and have never installed an AI skill. Many arrive on a single prompt page from a link in the Playbook PDF and never see the README. Treat learnability and usability as requirements, as important as fidelity to the Playbook. If a newcomer cannot succeed on their own, the change is not done, even when every check passes.
+
+- **Assume a cold landing.** Every page a link can reach must say what it is for, what to do first, and what "done" looks like, without sending the reader somewhere else first.
+- **Lead with the prompt.** It needs no setup and works in any AI tool. Present a skill as the next step, for keeping a Play available, not as the way in.
+- **Name the result first.** Say what the reader will leave with before explaining how. Keep each Play's result line identical on its prompt pages and in the skills index.
+- **Say what to have ready.** When a prompt improves a draft the reader writes, say so before they paste, and invite a rough draft.
+- **Say exactly what to do with the page.** Readers copy a prompt off its page; they download a skill. Point to the copy icon inside the gray box, warn against the page's **Raw**, copy, and download buttons, and give the file-name check for skills (`SKILL.md`, not `.html`).
+- **Use the reader's words.** Define prompt, skill, upload, and install at first use, or link to [prompts-and-skills.md](prompts-and-skills.md). In reader steps, avoid "attach," "raw file," "repo," "clone," "code block," and "fence"; describe what the reader sees, such as "the gray box" or "the download button next to **Raw**." Use "upload to a chat" for one conversation and "install in your AI tool" for every conversation.
+- **Add a check after any step that often goes wrong**, so readers can tell they succeeded before moving on.
+- **Stay tool-neutral.** Name several assistants and do not make one vendor the default route. For AI tools, describe actions rather than button names, link the vendor's own guide, and date the steps; their menus change often.
+- **Prefer a simple picture.** Use a short Mermaid flow (about five boxes, one direction) or a labeled sketch in `images/`. Keep images off prompt pages and out of skills, because the reference-kit build cannot map them.
+- **Respect the reader.** Plain language is not childish. Avoid "if you are unsure," "don't worry," or wording that implies the reader is slow. Describe Guided mode by what it does. Keep a short path for experienced readers, such as "Already use AI skills?", so experts are not marched through beginner steps.
+- **Coach with the same respect inside skills.** Start from the user's goal. When reviewing past work, examine the situation, the system, and the decisions, not the person.
+- **Keep internal status out of reader text.** Do not tell readers about access, sign-in, sessions, or how the project is run. Keep developer commands and packaging details in [downloads/MAINTAINING.md](downloads/MAINTAINING.md), not the reader's setup flow.
+- **Walk it as a newcomer before committing.** Read each changed page as three people: someone arriving from the PDF who has never used GitHub, someone who uses an AI chat daily but has never installed a skill, and an expert. Note where each would stall, and fix it. Structural checks and builds do not measure this. Never record real testers' names, employers, or sessions in the repository; carry over only the general lesson.
+
 ## Preserve the reader experience
 
 - Preserve Productside frameworks, distinctions, templates, examples, guided mode, and human decision ownership.
@@ -48,7 +66,7 @@ Keep `projects/` and its upload documents tracked and available on GitHub. Reade
 - Use Guided, Expert (context dump), and Discovery (spitball) as the three interaction modes. Keep the shared capture contract in `projects/project-instructions.md` aligned with all skill Guided Mode blocks and the compact Project instructions. On prompt pages, mode tips are optional library additions outside the source instruction section and prompt copy box. Discovery never supplies invented evidence or team decisions.
 - Guided teaches while completing the work with context-relevant best-guess recommendations. Expert acts on supplied context and offers guidance on any step without restarting intake. Discovery synthesizes missing context and quickly sketches or simulates a walkthrough with just enough guidance; keep synthesized assumptions and simulated outcomes distinct from real evidence.
 - Do not invent customer evidence, quotes, or numbers.
-- Write every README for non-technical Product Managers who may find GitHub unfamiliar or intimidating. Lead with a useful task and a clear next click. Explain file downloads and unfamiliar terms. Keep developer commands and packaging details in downloads/MAINTAINING.md, not the reader's setup flow. Apply this to READMEs generated inside ZIPs too.
+- Follow [Write for readers new to GitHub, prompts, and skills](#write-for-readers-new-to-github-prompts-and-skills) for every README, prompt page, and reader-facing note, including READMEs generated inside ZIPs.
 - Do not include secrets, local configuration, private client material, or full source decks.
 - Do not use em dashes or double hyphens as dashes.
 - Preserve the Productside license and attribution.
