@@ -59,11 +59,15 @@ If your question is broader than one Play, such as why an initiative stalled or 
 
 ## Run a prompt
 
+![A prompt page has five parts: 1, Start here, which says what you will leave with, what to have ready, and how to run it; 2, the prompt in a gray box, copied with the icon inside the box; 3, an optional working template box; 4, optional mode lines for Guided, Expert, or Discovery; 5, the matching skill, for later. The Raw, copy, and download buttons at the top take the whole page.](images/prompt-page-at-a-glance.svg)
+
 1. [Choose a prompt](prompts/README.md) for your Play.
 2. Copy the text inside its gray box, using the copy icon in the box's top-right corner. Do not download the page; see [Copy a prompt, download a skill](#copy-a-prompt-download-a-skill).
 3. Paste it into a new chat in your AI tool.
 4. Replace anything in [brackets] with your own context. If you don't have something a bracket asks for, write what you know or "not yet." At the end of the same message, add a line saying what you want to leave with, then send it.
 5. Answer the questions. Record what you decide to keep in your Playbook template.
+
+![Before and after: the copied prompt has bracketed placeholders; in the message you send, each bracket is replaced with your own context, and a final line states your goal.](images/fill-in-the-brackets.svg)
 
 Some prompts improve a draft you write first, such as a positioning statement or a stakeholder list. Each prompt page says what to have ready. A rough draft is enough.
 
@@ -78,6 +82,8 @@ Some prompts improve a draft you write first, such as a positioning statement or
 
 To get every skill at once, download the [full bundle](downloads/bundles/README.md).
 
+![An unpacked bundle has a prompts folder, with one document per prompt, and a skills folder, with one psk- folder per Play containing SKILL.md. In a text editor, copy only the prompt lines between the line that starts with three backticks and text and the next line of three backticks.](images/inside-a-bundle.svg)
+
 ### Upload it to a chat (short term)
 
 1. Start a new chat in your AI tool.
@@ -86,6 +92,8 @@ To get every skill at once, download the [full bundle](downloads/bundles/README.
 4. Send a first message that names your goal:
 
    > Use this Play with me. My goal is [what I want to leave with]. Start in Guided mode and ask one question at a time.
+
+![A chat window in any AI tool: add SKILL.md with the + or paperclip next to the message box, check that SKILL.md appears before you send, then name your goal. A file named SKILL.html is the saved web page, not the skill.](images/upload-a-skill-to-a-chat.svg)
 
 ### Install it in your assistant (long term)
 

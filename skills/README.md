@@ -27,6 +27,8 @@ flowchart LR
 
    - **Install it in your AI tool** so the Play is available in every chat. Follow the [steps for your tool](../downloads/README.md#choose-the-route-that-fits-your-tool).
 
+   ![A chat window in any AI tool: add SKILL.md with the + or paperclip next to the message box, check that SKILL.md appears before you send, then name your goal. A file named SKILL.html is the saved web page, not the skill.](../images/upload-a-skill-to-a-chat.svg)
+
 To get every skill at once, download the [full bundle](../downloads/bundles/README.md).
 
 ## How the assistant works with you

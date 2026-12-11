@@ -34,6 +34,8 @@ flowchart TD
     class P,S route
 ```
 
+![An unpacked bundle has a prompts folder, with one document per prompt, and a skills folder, with one psk- folder per Play containing SKILL.md. In a text editor, copy only the prompt lines between the line that starts with three backticks and text and the next line of three backticks.](../../images/inside-a-bundle.svg)
+
 On a Mac, double-click a ZIP to unpack it. On Windows, right-click it and choose **Extract All**. An ordinary bundle is a file collection. Each Play is a `psk-...` folder containing its `SKILL.md`. To upload a skill to one chat or install it in your AI tool, follow the [steps for your tool](../README.md#choose-the-route-that-fits-your-tool).
 
 ## Use the files available today

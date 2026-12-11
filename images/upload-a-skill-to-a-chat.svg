@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="440" viewBox="0 0 980 440" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Upload a skill to one chat</title>
+  <desc id="desc">A simplified chat window from any AI tool. The add-a-file control, often a plus sign or a paperclip next to the message box, is circled in green. Above the message box, a file chip named SKILL.md has a green check: you should see this before you send. The message says: Use this Play with me. My goal is a positioning statement for our new feature. Start in Guided mode and ask one question at a time. To the right, a chip named SKILL.html is crossed out in red: that is the saved web page, not the skill.</desc>
+  <rect width="980" height="440" fill="#ffffff"/>
+  <text x="30" y="38" font-size="20" font-weight="700" fill="#111827">Upload a skill to one chat</text>
+
+  <!-- chat window -->
+  <rect x="30" y="56" width="600" height="350" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+  <rect x="30" y="56" width="600" height="40" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="2"/>
+  <text x="48" y="82" font-size="14" fill="#57606a">New chat in your AI tool</text>
+  <text x="330" y="132" font-size="15" fill="#8c959f" text-anchor="middle">ChatGPT, Claude, Microsoft 365 Copilot, Gemini, and others</text>
+  <text x="330" y="154" font-size="15" fill="#8c959f" text-anchor="middle">all have a message box like this one.</text>
+
+  <!-- file chip -->
+  <rect x="64" y="250" width="150" height="38" rx="8" fill="#f6f8fa" stroke="#1a7f37" stroke-width="2"/>
+  <rect x="74" y="258" width="18" height="22" rx="3" fill="#ffffff" stroke="#57606a"/>
+  <text x="100" y="275" font-size="14" font-weight="700" fill="#24292f">SKILL.md</text>
+  <circle cx="200" cy="252" r="11" fill="#1a7f37"/>
+  <path d="M195 252 l4 4 l7 -8" stroke="#ffffff" stroke-width="2.4" fill="none"/>
+
+  <!-- message box -->
+  <rect x="50" y="296" width="560" height="92" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="1.5"/>
+  <g font-size="14" fill="#24292f">
+    <text x="104" y="322">Use this Play with me. My goal is a positioning statement</text>
+    <text x="104" y="342">for our new feature. Start in Guided mode and ask one</text>
+    <text x="104" y="362">question at a time.</text>
+  </g>
+  <!-- plus and paperclip -->
+  <circle cx="76" cy="320" r="12" fill="#f6f8fa" stroke="#57606a"/>
+  <path d="M76 313 v14 M69 320 h14" stroke="#24292f" stroke-width="2"/>
+  <path d="M73 352 v-6 a5 5 0 0 1 10 0 v12 a3 3 0 0 1 -6 0 v-10" fill="none" stroke="#24292f" stroke-width="1.8"/>
+  <ellipse cx="78" cy="337" rx="22" ry="34" fill="none" stroke="#1a7f37" stroke-width="3"/>
+
+  <!-- callouts left/right -->
+  <g font-size="14">
+    <text x="660" y="268" font-weight="700" fill="#1a7f37">Add the file here</text>
+    <text x="660" y="288" fill="#24292f">Often a + or a paperclip next to the</text>
+    <text x="660" y="306" fill="#24292f">message box. Choose SKILL.md.</text>
+    <path d="M652 300 C 600 330, 140 410, 98 362" fill="none" stroke="#1a7f37" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+    <text x="660" y="140" font-weight="700" fill="#1a7f37">Check before you send</text>
+    <text x="660" y="160" fill="#24292f">You should see SKILL.md here.</text>
+    <path d="M652 166 C 560 190, 330 236, 218 256" fill="none" stroke="#1a7f37" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+    <text x="660" y="356" font-weight="700" fill="#4f46e5">Name your goal and send</text>
+    <text x="660" y="376" fill="#24292f">The file lasts for this conversation.</text>
+    <text x="660" y="394" fill="#24292f">Install it to keep it for every chat.</text>
+  </g>
+
+  <!-- wrong file -->
+  <rect x="660" y="60" width="160" height="38" rx="8" fill="#fff5f5" stroke="#cf222e" stroke-width="2"/>
+  <rect x="670" y="68" width="18" height="22" rx="3" fill="#ffffff" stroke="#57606a"/>
+  <text x="696" y="85" font-size="14" font-weight="700" fill="#24292f">SKILL.html</text>
+  <line x1="664" y1="64" x2="816" y2="94" stroke="#cf222e" stroke-width="3"/>
+  <text x="830" y="76" font-size="13" font-weight="700" fill="#cf222e">Wrong file:</text>
+  <text x="830" y="94" font-size="13" fill="#cf222e">the saved web page.</text>
+  <text x="660" y="116" font-size="13" fill="#57606a">Go back and use the download button.</text>
+
+  <text x="30" y="430" font-size="12" fill="#57606a">Simplified sketch. Each AI tool's chat looks a little different; look for the same controls.</text>
+</svg>

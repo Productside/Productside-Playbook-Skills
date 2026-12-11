@@ -24,6 +24,8 @@ flowchart LR
 4. Answer one question at a time. The assistant starts in **Guided** mode and suggests answers you can accept or change.
 5. Record what you decide to keep in your Playbook template.
 
+![A prompt page has five parts: 1, Start here, which says what you will leave with, what to have ready, and how to run it; 2, the prompt in a gray box, copied with the icon inside the box; 3, an optional working template box; 4, optional mode lines for Guided, Expert, or Discovery; 5, the matching skill, for later. The Raw, copy, and download buttons at the top take the whole page.](images/prompt-page-at-a-glance.svg)
+
 Nothing to install. You do the thinking, and AI pressure-tests it.
 
 ## Prompts and skills

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="640" viewBox="0 0 980 640" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">A prompt page at a glance</title>
+  <desc id="desc">A simplified prompt page with five numbered parts. 1: Start here, which says what you will leave with, what to have ready, and how to run the prompt. 2: the prompt in a gray box, copied with the copy icon inside the box. 3: an optional working template box, pasted after the prompt only if you want the Playbook layout. 4: mode lines for Guided, Expert, or Discovery. 5: the matching skill, for when you want the Play in every chat. The Raw, copy, and download buttons at the top of the page take the whole page and are crossed out.</desc>
+  <rect width="980" height="640" fill="#ffffff"/>
+  <text x="30" y="38" font-size="20" font-weight="700" fill="#111827">A prompt page at a glance</text>
+
+  <!-- page frame -->
+  <rect x="30" y="56" width="430" height="560" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+  <rect x="30" y="56" width="430" height="44" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="2"/>
+  <text x="46" y="84" font-size="13" fill="#57606a">Preview · Code · Blame</text>
+  <rect x="308" y="65" width="40" height="26" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="315" y="83" font-size="12" fill="#24292f">Raw</text>
+  <rect x="352" y="65" width="28" height="26" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="359" y="71" width="10" height="11" rx="2" fill="none" stroke="#24292f" stroke-width="1.4"/>
+  <rect x="363" y="74" width="10" height="11" rx="2" fill="#ffffff" stroke="#24292f" stroke-width="1.4"/>
+  <rect x="384" y="65" width="28" height="26" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <path d="M398 70 v10 m-4.5 -4.5 l4.5 4.5 l4.5 -4.5 M392 85 h12" fill="none" stroke="#24292f" stroke-width="1.5"/>
+  <rect x="302" y="60" width="116" height="36" rx="8" fill="none" stroke="#cf222e" stroke-width="3"/>
+  <line x1="306" y1="64" x2="414" y2="92" stroke="#cf222e" stroke-width="3"/>
+
+  <text x="48" y="128" font-size="16" font-weight="700" fill="#111827">Draft a Proto-Persona</text>
+
+  <!-- 1 start here -->
+  <rect x="48" y="140" width="394" height="74" rx="8" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+  <text x="62" y="162" font-size="13" font-weight="700" fill="#111827">Start here</text>
+  <g fill="#8c959f"><rect x="62" y="174" width="300" height="7" rx="3.5"/><rect x="62" y="190" width="250" height="7" rx="3.5"/></g>
+
+  <!-- instructions -->
+  <text x="48" y="240" font-size="13" font-weight="700" fill="#57606a">Playbook instructions</text>
+  <g fill="#c4cad1"><rect x="48" y="250" width="360" height="7" rx="3.5"/><rect x="48" y="264" width="320" height="7" rx="3.5"/></g>
+
+  <!-- 2 prompt box -->
+  <text x="48" y="298" font-size="14" font-weight="700" fill="#111827">Copy this Playbook prompt</text>
+  <rect x="48" y="308" width="394" height="92" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g fill="#8c959f"><rect x="62" y="324" width="300" height="7" rx="3.5"/><rect x="62" y="340" width="260" height="7" rx="3.5"/><rect x="62" y="356" width="290" height="7" rx="3.5"/><rect x="62" y="372" width="220" height="7" rx="3.5"/></g>
+  <rect x="412" y="316" width="10" height="11" rx="2" fill="none" stroke="#24292f" stroke-width="1.4"/>
+  <rect x="416" y="319" width="10" height="11" rx="2" fill="#f6f8fa" stroke="#24292f" stroke-width="1.4"/>
+  <circle cx="419" cy="323" r="15" fill="none" stroke="#1a7f37" stroke-width="3"/>
+
+  <!-- 3 template -->
+  <text x="48" y="428" font-size="13" font-weight="700" fill="#57606a">Your working template</text>
+  <rect x="48" y="436" width="394" height="48" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-dasharray="6 4"/>
+  <g fill="#c4cad1"><rect x="62" y="452" width="260" height="7" rx="3.5"/><rect x="62" y="466" width="200" height="7" rx="3.5"/></g>
+
+  <!-- 4 modes -->
+  <text x="48" y="510" font-size="13" font-weight="700" fill="#57606a">Choose how to work</text>
+  <g fill="#c4cad1"><rect x="48" y="520" width="110" height="18" rx="4"/><rect x="164" y="520" width="110" height="18" rx="4"/><rect x="280" y="520" width="110" height="18" rx="4"/></g>
+  <text x="62" y="533" font-size="11" fill="#24292f">Guided</text>
+  <text x="178" y="533" font-size="11" fill="#24292f">Expert</text>
+  <text x="294" y="533" font-size="11" fill="#24292f">Discovery</text>
+
+  <!-- 5 skill -->
+  <text x="48" y="568" font-size="13" font-weight="700" fill="#57606a">Want this Play available in every chat?</text>
+  <g fill="#c4cad1"><rect x="48" y="580" width="300" height="7" rx="3.5"/></g>
+  <text x="48" y="604" font-size="12" fill="#0969da">Open the skill · How to get and use a skill</text>
+
+  <!-- number markers on the page -->
+  <g font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <circle cx="448" cy="177" r="13" fill="#4f46e5"/><text x="448" y="182">1</text>
+    <circle cx="448" cy="354" r="13" fill="#1a7f37"/><text x="448" y="359">2</text>
+    <circle cx="448" cy="460" r="13" fill="#4f46e5"/><text x="448" y="465">3</text>
+    <circle cx="448" cy="529" r="13" fill="#4f46e5"/><text x="448" y="534">4</text>
+    <circle cx="448" cy="592" r="13" fill="#4f46e5"/><text x="448" y="597">5</text>
+  </g>
+
+  <!-- callouts -->
+  <g font-size="14" fill="#24292f">
+    <text x="500" y="84" font-weight="700" fill="#cf222e">Not these buttons: they take the whole page.</text>
+
+    <circle cx="512" cy="150" r="13" fill="#4f46e5"/><text x="512" y="155" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+    <text x="534" y="148" font-weight="700">Start here</text>
+    <text x="534" y="168">What you'll leave with, what to have ready,</text>
+    <text x="534" y="186">and how to run the prompt. Read this first.</text>
+
+    <circle cx="512" cy="262" r="13" fill="#1a7f37"/><text x="512" y="267" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+    <text x="534" y="260" font-weight="700" fill="#1a7f37">The prompt: the only thing you must copy</text>
+    <text x="534" y="280">Use the copy icon inside the gray box.</text>
+    <text x="534" y="298">Paste it into a new chat in your AI tool,</text>
+    <text x="534" y="316">fill in the [brackets], and add your goal.</text>
+
+    <circle cx="512" cy="378" r="13" fill="#4f46e5"/><text x="512" y="383" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+    <text x="534" y="376" font-weight="700">Optional template</text>
+    <text x="534" y="396">A second box, not the prompt. Paste it after</text>
+    <text x="534" y="414">the prompt only if you want the Playbook layout.</text>
+
+    <circle cx="512" cy="462" r="13" fill="#4f46e5"/><text x="512" y="467" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+    <text x="534" y="460" font-weight="700">How to work</text>
+    <text x="534" y="480">Optional lines to paste after the prompt:</text>
+    <text x="534" y="498">Guided, Expert, or Discovery.</text>
+
+    <circle cx="512" cy="546" r="13" fill="#4f46e5"/><text x="512" y="551" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+    <text x="534" y="544" font-weight="700">The skill, for later</text>
+    <text x="534" y="564">When you want this Play in every chat,</text>
+    <text x="534" y="582">download its skill and install it.</text>
+  </g>
+  <text x="30" y="634" font-size="12" fill="#57606a">Simplified sketch. Headings and buttons may look slightly different on your screen.</text>
+</svg>

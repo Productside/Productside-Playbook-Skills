@@ -35,6 +35,8 @@ flowchart LR
 
 **Getting the files.** For one Play, open it from the [skills list](../skills/README.md#choose-a-play) and use the download button to save `SKILL.md`. For several Plays, download the [full bundle ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/bundles/psk-bundle-full-library.zip) and unpack it: each Play is a `psk-...` folder containing its `SKILL.md`. Keep the file and folder names as they are; some tools look for the exact name `SKILL.md`.
 
+![An unpacked bundle has a prompts folder, with one document per prompt, and a skills folder, with one psk- folder per Play containing SKILL.md. In a text editor, copy only the prompt lines between the line that starts with three backticks and text and the next line of three backticks.](../images/inside-a-bundle.svg)
+
 | Your AI tool | Upload to one chat | Install for every chat |
 |---|---|---|
 | **ChatGPT** | Use the **+** next to the message box and add `SKILL.md`. | ChatGPT accepts a skill as a folder containing `SKILL.md`. Unpack a bundle and upload the Play's `psk-...` folder using the upload option in ChatGPT's skills area. Work and school workspaces may limit this. [OpenAI's skills guide](https://learn.chatgpt.com/docs/build-skills) |
@@ -43,6 +45,8 @@ flowchart LR
 | **Gemini** | Use the **+** next to the message box and add `SKILL.md`. | On Gemini's **Skills** page, create a skill by uploading `SKILL.md` or the Play's `psk-...` folder. Uploading is available in the Gemini web app and Mac app. [Google's skills guide](https://support.google.com/gemini?p=pn_skills) |
 | **Cursor** | Start with a prompt in Agent chat. | Add the Play's `psk-...` folder to your project's skills folder. [Bundle steps for Cursor](bundles/README.md#cursor) and [Cursor's skills guide](https://cursor.com/docs/skills) |
 | **Another AI tool** | If it accepts file uploads, add `SKILL.md`. Otherwise, copy a prompt. | Follow your tool's own instructions for skill folders, or use a prompt. |
+
+![A chat window in any AI tool: add SKILL.md with the + or paperclip next to the message box, check that SKILL.md appears before you send, then name your goal. A file named SKILL.html is the saved web page, not the skill.](../images/upload-a-skill-to-a-chat.svg)
 
 For a shared setup that several people use, such as a Claude or ChatGPT Project, a Microsoft 365 Copilot Notebook or Agent, or a Gemini skill with reference files, use the [shared reference kit](../projects/README.md).
 

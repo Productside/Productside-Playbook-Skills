@@ -16,6 +16,16 @@ Start with prompt 1 in a row. Continue in the same chat when the next prompt bui
 
 Playbook-supplied pages reproduce the PowerPoint's instructions and prompt verbatim. Library-authored prompts have their own clearly labeled instructions. Its **Your working template** section gives you a simple canvas to copy into your notes or chat, with `{{placeholders}}` to replace as you work. Its **Choose how to work** section includes phrases you can paste to ask for Guided coaching, use your own materials in Expert mode, or explore possibilities in Discovery mode. You can switch during the conversation.
 
+## What's on a prompt page
+
+Every prompt page has the same parts. Only the prompt in the gray box is required.
+
+![A prompt page has five parts: 1, Start here, which says what you will leave with, what to have ready, and how to run it; 2, the prompt in a gray box, copied with the icon inside the box; 3, an optional working template box; 4, optional mode lines for Guided, Expert, or Discovery; 5, the matching skill, for later. The Raw, copy, and download buttons at the top take the whole page.](../images/prompt-page-at-a-glance.svg)
+
+After you paste the prompt, fill in its brackets and add your goal in the same message.
+
+![Before and after: the copied prompt has bracketed placeholders; in the message you send, each bracket is replaced with your own context, and a final line states your goal.](../images/fill-in-the-brackets.svg)
+
 ## How a prompt helps you work
 
 ```mermaid
