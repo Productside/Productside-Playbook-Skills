@@ -33,14 +33,16 @@ flowchart LR
     I --> Every["Every conversation"]
 ```
 
+Most tools install a skill from either its `SKILL.md` file or a ZIP of its folder; use whichever your tool's upload screen asks for.
+
 **Getting the files.** For one Play, open it from the [skills list](../skills/README.md#choose-a-play) and use the download button to save `SKILL.md`. For several Plays, download the [full bundle ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/bundles/psk-bundle-full-library.zip) and unpack it: each Play is a `psk-...` folder containing its `SKILL.md`. Keep the file and folder names as they are; some tools look for the exact name `SKILL.md`.
 
 ![An unpacked bundle has a prompts folder, with one document per prompt, and a skills folder, with one psk- folder per Play containing SKILL.md. In a text editor, copy only the prompt lines between the line that starts with three backticks and text and the next line of three backticks.](../images/inside-a-bundle.svg)
 
 | Your AI tool | Upload to one chat | Install for every chat |
 |---|---|---|
-| **ChatGPT** | Use the **+** next to the message box and add `SKILL.md`. | ChatGPT accepts a skill as a folder containing `SKILL.md`. Unpack a bundle and upload the Play's `psk-...` folder using the upload option in ChatGPT's skills area. Work and school workspaces may limit this. [OpenAI's skills guide](https://learn.chatgpt.com/docs/build-skills) |
-| **Claude** | Use the **+** next to the message box and add `SKILL.md`. | Claude installs skills from a ZIP. Use a [Claude plugin ZIP](plugins/README.md), all Plays or one phase, and follow its steps. Code execution and file creation must be turned on in Claude's settings. [Claude's skills guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude) |
+| **ChatGPT** | Use the **+** next to the message box and add `SKILL.md`. | In ChatGPT's skills area, use the upload option and choose the Play's `SKILL.md`, or a ZIP of its `psk-...` folder. Work and school workspaces may limit this. [OpenAI's skills guide](https://learn.chatgpt.com/docs/build-skills) |
+| **Claude** | Use the **+** next to the message box and add `SKILL.md`. | In Claude's skills settings, upload the Play's `SKILL.md`, or a ZIP of its `psk-...` folder. To add many Plays at once, use a [Claude plugin ZIP](plugins/README.md) for one phase or all Plays. Code execution and file creation must be turned on in Claude's settings. [Claude's skills guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude) |
 | **Microsoft 365 Copilot** | Use the add-a-file option in Copilot Chat and add `SKILL.md`. | In Copilot Chat, open **Agents**, choose **Upload skill** from the **Add** menu, select `SKILL.md`, review its name and description, and save. Requires a Microsoft 365 Copilot license; your organization may restrict skills. [Microsoft's skills guide](https://support.microsoft.com/en-us/microsoft-365-copilot/create-edit-skills-copilot) |
 | **Gemini** | Use the **+** next to the message box and add `SKILL.md`. | On Gemini's **Skills** page, create a skill by uploading `SKILL.md` or the Play's `psk-...` folder. Uploading is available in the Gemini web app and Mac app. [Google's skills guide](https://support.google.com/gemini?p=pn_skills) |
 | **Cursor** | Start with a prompt in Agent chat. | Add the Play's `psk-...` folder to your project's skills folder. [Bundle steps for Cursor](bundles/README.md#cursor) and [Cursor's skills guide](https://cursor.com/docs/skills) |

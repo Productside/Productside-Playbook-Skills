@@ -2,7 +2,7 @@
 
 Guidance checked December 11, 2026.
 
-Read [README.md](README.md), [LICENSE](LICENSE), and [AGENTS.md](AGENTS.md) before working. Follow AGENTS.md for the shared contributor rules, source layout, interaction contract, builds, validation, and Git authorization. Keep those rules in one place rather than maintaining a second copy here.
+Read [README.md](README.md), [LICENSE](LICENSE), [AGENTS.md](AGENTS.md), and [HANDOFF.md](HANDOFF.md) before working. HANDOFF.md records what we learned about how readers use this library and why the reader-facing rules exist. Follow AGENTS.md for the shared contributor rules, source layout, interaction contract, builds, validation, and Git authorization. Keep those rules in one place rather than maintaining a second copy here.
 
 ## Confirm the repository
 

@@ -40,6 +40,8 @@ Keep `projects/` and its upload documents tracked and available on GitHub. Reade
 
 ## Write for readers new to GitHub, prompts, and skills
 
+The reasoning behind these rules, and the lessons they came from, are in [HANDOFF.md](HANDOFF.md#what-we-learned-and-why-it-matters).
+
 Many readers are product managers who rarely use GitHub. Many have never copied text out of a box on a web page and have never installed an AI skill. Many arrive on a single prompt page from a link in the Playbook PDF and never see the README. Treat learnability and usability as requirements, as important as fidelity to the Playbook. If a newcomer cannot succeed on their own, the change is not done, even when every check passes.
 
 - **Assume a cold landing.** Every page a link can reach must say what it is for, what to do first, and what "done" looks like, without sending the reader somewhere else first.
