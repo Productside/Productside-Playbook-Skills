@@ -2,7 +2,7 @@
 
 Practical help for product discovery, strategy, planning, and learning, based on the Productside Playbook. Works with ChatGPT, Claude, Microsoft 365 Copilot, Gemini, and other AI chat tools.
 
-**This is Productside's primary Playbook library.** It is open to everyone during Productside's test-and-learn sessions. You can use everything here from your browser; you do not need a GitHub account or GitHub experience.
+You can use everything here from your browser. No GitHub account or experience needed.
 
 **Already use AI skills?** Go straight to the [install steps for your tool](downloads/README.md#choose-the-route-that-fits-your-tool), the [full bundle ZIP](https://github.com/Productside/Productside-Playbook-Skills/raw/main/downloads/bundles/psk-bundle-full-library.zip), or the [skills list](skills/README.md#choose-a-play).
 
